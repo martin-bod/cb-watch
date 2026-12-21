@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:16:45+00:00",
+ "generated": "2026-12-21T21:35:11+00:00",
  "date": "2026-12-21",
  "markets": [
   {
@@ -39,34 +39,34 @@
    "name": "VIX",
    "kind": "yahoo",
    "symbol": "^VIX",
-   "value": 16.92,
+   "value": 17.0,
    "decimals": 2,
    "date": "2026-12-21",
    "unit": "",
-   "change": -0.47,
-   "change_pct": -2.7
+   "change": -0.39,
+   "change_pct": -2.24
   },
   {
    "name": "EUR/USD",
    "kind": "yahoo",
    "symbol": "EURUSD=X",
-   "value": 1.0699,
+   "value": 1.0701,
    "decimals": 4,
    "date": "2026-12-21",
    "unit": "",
-   "change": -0.0032,
-   "change_pct": -0.3
+   "change": -0.003,
+   "change_pct": -0.28
   },
   {
    "name": "Bitcoin",
    "kind": "yahoo",
    "symbol": "BTC-USD",
-   "value": 44890.0,
+   "value": 44807.0,
    "decimals": 0,
    "date": "2026-12-21",
    "unit": "",
-   "change": -1517.0,
-   "change_pct": -3.27
+   "change": -1600.0,
+   "change_pct": -3.45
   },
   {
    "name": "Or",
@@ -77,18 +77,18 @@
    "date": "2026-12-21",
    "unit": "",
    "change": -42.0,
-   "change_pct": -1.14
+   "change_pct": -1.13
   },
   {
    "name": "Brent",
    "kind": "yahoo",
    "symbol": "BZ=F",
-   "value": 88.66,
+   "value": 88.71,
    "decimals": 2,
    "date": "2026-12-21",
    "unit": "",
-   "change": -1.36,
-   "change_pct": -1.51
+   "change": -1.31,
+   "change_pct": -1.46
   },
   {
    "name": "High yield (HYG)",
@@ -252,12 +252,12 @@
    "coupon": 0.0,
    "snapshot_date": "2026-12-21",
    "spot_date": "2026-12-21",
-   "spot": 84.83,
-   "spot_change_pct": 1.42,
-   "model_price": 87.7,
-   "parity": 44.32,
-   "delta": 0.323,
-   "premium_pct": 97.9,
+   "spot": 84.72,
+   "spot_change_pct": 1.29,
+   "model_price": 87.68,
+   "parity": 44.26,
+   "delta": 0.307,
+   "premium_pct": 98.1,
    "volatility": 0.4317,
    "credit_spread": 0.008,
    "market_price": null,
@@ -318,40 +318,6 @@
   }
  ],
  "deals": [
-  {
-   "key": "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
-   "source": "Presse",
-   "category": "offering",
-   "label": "Émission annoncée",
-   "company": "KoMiCo Ltd.",
-   "ticker": "183300.KQ",
-   "title": "KoMiCo Decides to Issue KRW 150 Billion Convertible Bonds Maturing Dec. 29, 2031",
-   "date": "2026-12-21",
-   "tracked": false,
-   "terms": {
-    "amount": "KRW 150 md"
-   },
-   "pitch": "KoMiCo Ltd. provides semiconductor equipment cleaning and coating products in South Korea, the United States, China, Taiwan, and Singapore. The company serves semiconductors, displays, and solar-photovoltaic industries.",
-   "sector": "Technology",
-   "market_cap_usd": 618631287.2755201,
-   "website": "https://www.komico.com",
-   "ticker_yahoo": "183300.KQ",
-   "links": [
-    {
-     "label": "Article (TipRanks)",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5"
-    },
-    {
-     "label": "Site de l'entreprise",
-     "url": "https://www.komico.com"
-    },
-    {
-     "label": "Plus de presse",
-     "url": "https://news.google.com/search?q=KoMiCo+Ltd.+convertible"
-    }
-   ],
-   "new": false
-  },
   {
    "key": "press:https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaXZqeEdaNHlBWFpKMmYzNTZfUHBfN0JMUWtTUHJKRjhnQkNFb1hmZEpvbTcyd2RPODR5d3YxX0FPN2J2QmlNMDRZLXF3a1ZZbmMwQmVOZHdIUXJvaE5xdHBWWU9DRlNrU2tMLVJrRDRVS2dnZFlrMDNZdTJsbFZ6azJuVXZmcl9STTN1bWROQ2Iwb0YwSkNaQ1c4V3l5TUlpVUNBd3NJcml2am9QQ3g3UVZPaWRIMTYtT1QzSzhOazNSR1FRa3dRb2kyeTM3LV9XTW0xMW1xT2F1M1oyZHpXZm5pSllLY0lzU0dQNHR3RQ?oc=5",
    "source": "Presse",
@@ -421,7 +387,7 @@
    "new": false
   }
  ],
- "edgar": "désactivée : définir SEC_USER_AGENT",
+ "edgar": "erreur",
  "quotes": [
   [
    "A",
@@ -1379,7 +1345,7 @@
    "CNC",
    "Centene Corporation",
    "USD",
-   64.14,
+   64.15,
    62.35,
    "2026-12-21"
   ],
@@ -1555,7 +1521,7 @@
    "CVNA",
    "Carvana",
    "USD",
-   81.06,
+   81.05,
    79.66,
    "2026-12-21"
   ],
@@ -1571,7 +1537,7 @@
    "CVX",
    "Chevron Corporation",
    "USD",
-   204.25,
+   204.29,
    200.57,
    "2026-12-21"
   ],
@@ -1619,7 +1585,7 @@
    "DD",
    "DuPont",
    "USD",
-   150.66,
+   150.61,
    154.17,
    "2026-12-21"
   ],
@@ -1651,7 +1617,7 @@
    "DELL",
    "Dell Technologies",
    "USD",
-   355.41,
+   355.68,
    354.25,
    "2026-12-21"
   ],
@@ -1659,7 +1625,7 @@
    "DG",
    "Dollar General",
    "USD",
-   139.05,
+   138.99,
    141.21,
    "2026-12-21"
   ],
@@ -1675,7 +1641,7 @@
    "DGX",
    "Quest Diagnostics",
    "USD",
-   268.51,
+   268.34,
    271.81,
    "2026-12-21"
   ],
@@ -1699,7 +1665,7 @@
    "DHR",
    "Danaher Corporation",
    "USD",
-   238.34,
+   238.5,
    233.17,
    "2026-12-21"
   ],
@@ -1763,7 +1729,7 @@
    "DRI",
    "Darden Restaurants",
    "USD",
-   241.65,
+   241.8,
    245.37,
    "2026-12-21"
   ],
@@ -1843,7 +1809,7 @@
    "ECL",
    "Ecolab",
    "USD",
-   303.31,
+   303.39,
    302.02,
    "2026-12-21"
   ],
@@ -1915,7 +1881,7 @@
    "EMR",
    "Emerson Electric",
    "USD",
-   162.55,
+   162.6,
    162.52,
    "2026-12-21"
   ],
@@ -2091,7 +2057,7 @@
    "EXR",
    "Extra Space Storage",
    "USD",
-   155.27,
+   155.2,
    155.89,
    "2026-12-21"
   ],
@@ -2363,7 +2329,7 @@
    "GLW",
    "Corning Inc.",
    "USD",
-   110.74,
+   110.73,
    111.62,
    "2026-12-21"
   ],
@@ -2539,7 +2505,7 @@
    "HPE",
    "Hewlett Packard Enterprise",
    "USD",
-   48.45,
+   48.46,
    48.32,
    "2026-12-21"
   ],
@@ -2595,7 +2561,7 @@
    "HUM",
    "Humana",
    "USD",
-   439.94,
+   439.91,
    431.75,
    "2026-12-21"
   ],
@@ -2603,7 +2569,7 @@
    "HWM",
    "Howmet Aerospace",
    "USD",
-   246.5,
+   246.51,
    240.38,
    "2026-12-21"
   ],
@@ -2731,7 +2697,7 @@
    "IQV",
    "IQVIA",
    "USD",
-   271.995,
+   272.0,
    268.91,
    "2026-12-21"
   ],
@@ -2739,7 +2705,7 @@
    "IR",
    "Ingersoll Rand",
    "USD",
-   85.06,
+   85.04,
    83.48,
    "2026-12-21"
   ],
@@ -2883,7 +2849,7 @@
    "KEYS",
    "Keysight Technologies",
    "USD",
-   328.93,
+   329.13,
    332.78,
    "2026-12-21"
   ],
@@ -3043,7 +3009,7 @@
    "LOW",
    "Lowe's",
    "USD",
-   215.62,
+   215.68,
    218.2,
    "2026-12-21"
   ],
@@ -3179,7 +3145,7 @@
    "MCO",
    "Moody's Corporation",
    "USD",
-   479.25,
+   479.14,
    471.27,
    "2026-12-21"
   ],
@@ -3251,7 +3217,7 @@
    "MMM",
    "3M",
    "USD",
-   185.27,
+   185.23,
    185.43,
    "2026-12-21"
   ],
@@ -3299,7 +3265,7 @@
    "MRK",
    "Merck & Co.",
    "USD",
-   136.1,
+   136.08,
    136.02,
    "2026-12-21"
   ],
@@ -3547,7 +3513,7 @@
    "NVR",
    "NVR, Inc.",
    "USD",
-   4836.7798,
+   4834.7202,
    4857.2002,
    "2026-12-21"
   ],
@@ -3675,7 +3641,7 @@
    "P",
    "Everpure",
    "USD",
-   137.13,
+   137.17,
    133.66,
    "2026-12-21"
   ],
@@ -3715,7 +3681,7 @@
    "PEG",
    "Public Service Enterprise Group",
    "USD",
-   73.79,
+   73.77,
    73.47,
    "2026-12-21"
   ],
@@ -3787,7 +3753,7 @@
    "PLD",
    "Prologis",
    "USD",
-   128.78,
+   128.76,
    128.86,
    "2026-12-21"
   ],
@@ -3827,7 +3793,7 @@
    "PNW",
    "Pinnacle West Capital",
    "USD",
-   98.88,
+   98.85,
    98.59,
    "2026-12-21"
   ],
@@ -3947,7 +3913,7 @@
    "RCL",
    "Royal Caribbean Group",
    "USD",
-   318.16,
+   318.11,
    325.23,
    "2026-12-21"
   ],
@@ -3955,7 +3921,7 @@
    "RDDT",
    "Reddit",
    "USD",
-   113.39,
+   113.44,
    107.84,
    "2026-12-21"
   ],
@@ -4003,7 +3969,7 @@
    "RJF",
    "Raymond James Financial",
    "USD",
-   152.77,
+   152.81,
    151.6,
    "2026-12-21"
   ],
@@ -4251,7 +4217,7 @@
    "SO",
    "Southern Company",
    "USD",
-   92.12,
+   92.14,
    91.78,
    "2026-12-21"
   ],
@@ -4283,7 +4249,7 @@
    "SRE",
    "Sempra",
    "USD",
-   78.03,
+   78.05,
    78.0,
    "2026-12-21"
   ],
@@ -4427,7 +4393,7 @@
    "TEL",
    "TE Connectivity",
    "USD",
-   217.88,
+   217.94,
    214.4,
    "2026-12-21"
   ],
@@ -4451,7 +4417,7 @@
    "TGT",
    "Target Corporation",
    "USD",
-   159.23,
+   159.19,
    166.83,
    "2026-12-21"
   ],
@@ -4459,7 +4425,7 @@
    "TJX",
    "TJX Companies",
    "USD",
-   136.34,
+   136.33,
    140.01,
    "2026-12-21"
   ],
@@ -4499,7 +4465,7 @@
    "TPR",
    "Tapestry, Inc.",
    "USD",
-   123.19,
+   123.14,
    121.13,
    "2026-12-21"
   ],
@@ -4563,7 +4529,7 @@
    "TT",
    "Trane Technologies",
    "USD",
-   395.65,
+   395.77,
    396.3,
    "2026-12-21"
   ],
@@ -4683,7 +4649,7 @@
    "UPS",
    "United Parcel Service",
    "USD",
-   112.31,
+   112.34,
    109.9,
    "2026-12-21"
   ],
@@ -4819,7 +4785,7 @@
    "VTR",
    "Ventas",
    "USD",
-   90.3,
+   90.31,
    89.71,
    "2026-12-21"
   ],
@@ -4835,7 +4801,7 @@
    "VYLR",
    "Vylor",
    "USD",
-   68.19,
+   68.18,
    66.88,
    "2026-12-21"
   ],
@@ -4851,7 +4817,7 @@
    "WAB",
    "Wabtec",
    "USD",
-   284.14,
+   284.15,
    282.62,
    "2026-12-21"
   ],
@@ -4891,7 +4857,7 @@
    "WELL",
    "Welltower",
    "USD",
-   255.48,
+   255.56,
    253.47,
    "2026-12-21"
   ],
@@ -4899,7 +4865,7 @@
    "WFC",
    "Wells Fargo",
    "USD",
-   78.24,
+   78.25,
    78.4,
    "2026-12-21"
   ],
@@ -5003,7 +4969,7 @@
    "XYZ",
    "Block, Inc.",
    "USD",
-   73.5,
+   73.52,
    73.85,
    "2026-12-21"
   ],
@@ -5051,7 +5017,7 @@
    "BABA",
    "BABA",
    "USD",
-   84.83,
+   84.72,
    83.64,
    "2026-12-21"
   ],
@@ -5066,8 +5032,10 @@
  ],
  "fx_to_eur": {
   "EUR": 1.0,
-  "USD": 0.9347000122070312
+  "USD": 0.934499979019165
  },
- "errors": [],
+ "errors": [
+  "EDGAR: HTTP Error 500: Internal Server Error"
+ ],
  "notified": 0
 }
