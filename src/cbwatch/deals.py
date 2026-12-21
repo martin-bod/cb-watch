@@ -122,6 +122,10 @@ def build(
     deals: list[Deal] = []
     sec_by_ticker: dict[tuple[str, str], Deal] = {}
     for f in filings:
+        prof = companies.profile(f.company, f.ticker, profile_cache, lookup)
+        cap = (prof or {}).get("market_cap_usd")
+        if not f.tracked and cap is not None and cap < min_market_cap_usd:
+            continue  # micro-capitalisation ou coquille (SPAC) : bruit, pas une CB institutionnelle
         details = details_cache.get(f.adsh)
         if details is None and fetch_doc is not None and f.document:
             try:
@@ -131,7 +135,6 @@ def build(
             else:
                 details_cache[f.adsh] = details
             time.sleep(edgar.PAUSE)
-        prof = companies.profile(f.company, f.ticker, profile_cache, lookup)
         deal = sec_deal(f, details or {}, prof)
         deals.append(deal)
         if f.ticker:

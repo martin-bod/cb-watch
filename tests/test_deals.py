@@ -126,6 +126,21 @@ def test_build_reads_the_release_and_merges_the_press_twin() -> None:
     assert len(fetched) == 1
 
 
+def test_small_sec_issuers_are_dropped_unless_tracked() -> None:
+    tiny = {"name": "Tiny", "ticker": "ACME", "market_cap_usd": 1e7}
+    common: dict[str, Any] = dict(details_cache={}, profile_cache={}, lookup=lambda n, t: tiny)
+    assert deals.build([_filing()], [], **common) == []
+    tracked = edgar.Filing(**{**_filing().as_dict(), "tracked": True})
+    assert [d["company"] for d in deals.build([tracked], [], **common)] == ["Acme Corp"]
+
+
+def test_title_must_be_about_notes() -> None:
+    html = (
+        "<p>2.2 Initial Exercise Price; Exercise of Rights</p><p>Acme Announces Notes Offering</p>"
+    )
+    assert edgar.document_details(html)["title"] == "Acme Announces Notes Offering"
+
+
 def test_build_drops_small_or_unknown_issuers() -> None:
     small = _article(url="https://n/s", company="Small", ticker="SML", amount_usd_m=500.0)
     unknown_small = _article(

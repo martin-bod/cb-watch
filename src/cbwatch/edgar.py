@@ -247,6 +247,7 @@ def document_details(raw_html: str) -> dict[str, str]:
         if (
             20 < len(line) < 220
             and re.search(r"announc|pric|offering|redemption|repurchase|exchange", line, re.I)
+            and re.search(r"convertible|exchangeable|notes|debentures", line, re.I)
             and not re.match(r"(exhibit|item|form|date of report|check the)", line, re.I)
         ):
             out["title"] = line
