@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:35:11+00:00",
+ "generated": "2026-12-21T21:38:27+00:00",
  "date": "2026-12-21",
  "markets": [
   {
@@ -61,12 +61,12 @@
    "name": "Bitcoin",
    "kind": "yahoo",
    "symbol": "BTC-USD",
-   "value": 44807.0,
+   "value": 44732.0,
    "decimals": 0,
    "date": "2026-12-21",
    "unit": "",
-   "change": -1600.0,
-   "change_pct": -3.45
+   "change": -1674.0,
+   "change_pct": -3.61
   },
   {
    "name": "Or",
@@ -77,7 +77,7 @@
    "date": "2026-12-21",
    "unit": "",
    "change": -42.0,
-   "change_pct": -1.13
+   "change_pct": -1.14
   },
   {
    "name": "Brent",
@@ -319,6 +319,148 @@
  ],
  "deals": [
   {
+   "key": "sec:0000876523-26-000117",
+   "source": "SEC",
+   "category": "redemption",
+   "label": "Remboursement anticipé",
+   "company": "EZCORP INC",
+   "ticker": "EZPW",
+   "title": "EZCORP Announces Full Redemption of Its 3.75% Convertible Senior Notes due 2029",
+   "date": "2026-12-21",
+   "tracked": false,
+   "terms": {
+    "amount": "$230.0 million",
+    "coupon": "3.75%",
+    "maturity": "2029"
+   },
+   "pitch": "Formed in 1989, EZCORP is a leading provider of pawn transactions in the United States, Latin America and the Caribbean. We also sell pre-owned and recycled merchandise, primarily collateral forfeited from pawn lending operations and merchandise purchased from customers.",
+   "sector": "Financial Services",
+   "market_cap_usd": 1434323840.0,
+   "website": "https://www.ezcorp.com",
+   "ticker_yahoo": "EZPW",
+   "links": [
+    {
+     "label": "Communiqué officiel (pièce du 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/876523/000087652326000117/ezcorppressrelease-redempt.htm"
+    },
+    {
+     "label": "Dépôt 8-K à la SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/876523/000087652326000117/0000876523-26-000117-index.htm"
+    },
+    {
+     "label": "Site de l'entreprise",
+     "url": "https://www.ezcorp.com"
+    },
+    {
+     "label": "Presse",
+     "url": "https://news.google.com/search?q=EZCORP+INC+convertible"
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "sec:0001104659-26-139388",
+   "source": "SEC",
+   "category": "redemption",
+   "label": "Remboursement anticipé",
+   "company": "Vision Marine Technologies Inc.",
+   "ticker": "VMAR",
+   "title": "2.2 Initial Exercise Price; Exercise of Rights; Detachment of Rights 17",
+   "date": "2026-12-21",
+   "tracked": false,
+   "terms": {},
+   "pitch": "Vision Marine Technologies Inc., together with its subsidiaries, designs, develops, manufactures, rents, distributes, and sells electric boats and electric propulsion systems in Canada and the United States.",
+   "sector": "Consumer Cyclical",
+   "market_cap_usd": 3864409.0,
+   "website": "https://visionmarinetechnologies.com",
+   "ticker_yahoo": "VMAR",
+   "links": [
+    {
+     "label": "Communiqué officiel (pièce du 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926139388/tm2632427d2_ex4-1.htm"
+    },
+    {
+     "label": "Dépôt 8-K à la SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/1813783/000110465926139388/0001104659-26-139388-index.htm"
+    },
+    {
+     "label": "Site de l'entreprise",
+     "url": "https://visionmarinetechnologies.com"
+    },
+    {
+     "label": "Presse",
+     "url": "https://news.google.com/search?q=Vision+Marine+Technologies+Inc.+convertible"
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "sec:0001104659-26-139636",
+   "source": "SEC",
+   "category": "redemption",
+   "label": "Remboursement anticipé",
+   "company": "Fairmount Biotech Opportunities Corp.",
+   "ticker": "FFM",
+   "title": "Fairmount Biotech Opportunities Corp. : remboursement anticipé",
+   "date": "2026-12-21",
+   "tracked": false,
+   "terms": {},
+   "pitch": "Fairmount Biotech Opportunities Corp. does not have significant operations. It intends to effect a merger, capital stock exchange, asset acquisition, stock purchase, reorganization, or other similar business combination with one or more operating businesses or assets.",
+   "sector": "Financial Services",
+   "market_cap_usd": 92976000.0,
+   "website": "",
+   "ticker_yahoo": "FFM",
+   "links": [
+    {
+     "label": "Communiqué officiel (pièce du 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139636/tm2632364d1_ex3-1.htm"
+    },
+    {
+     "label": "Dépôt 8-K à la SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160342/000110465926139636/0001104659-26-139636-index.htm"
+    },
+    {
+     "label": "Presse",
+     "url": "https://news.google.com/search?q=Fairmount+Biotech+Opportunities+Corp.+convertible"
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
+   "source": "Presse",
+   "category": "offering",
+   "label": "Émission annoncée",
+   "company": "KoMiCo Ltd.",
+   "ticker": "183300.KQ",
+   "title": "KoMiCo Decides to Issue KRW 150 Billion Convertible Bonds Maturing Dec. 29, 2031",
+   "date": "2026-12-21",
+   "tracked": false,
+   "terms": {
+    "amount": "KRW 150 md"
+   },
+   "pitch": "KoMiCo Ltd. provides semiconductor equipment cleaning and coating products in South Korea, the United States, China, Taiwan, and Singapore. The company serves semiconductors, displays, and solar-photovoltaic industries.",
+   "sector": "Technology",
+   "market_cap_usd": 618631287.2755201,
+   "website": "https://www.komico.com",
+   "ticker_yahoo": "183300.KQ",
+   "links": [
+    {
+     "label": "Article (TipRanks)",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5"
+    },
+    {
+     "label": "Site de l'entreprise",
+     "url": "https://www.komico.com"
+    },
+    {
+     "label": "Plus de presse",
+     "url": "https://news.google.com/search?q=KoMiCo+Ltd.+convertible"
+    }
+   ],
+   "new": false
+  },
+  {
    "key": "press:https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaXZqeEdaNHlBWFpKMmYzNTZfUHBfN0JMUWtTUHJKRjhnQkNFb1hmZEpvbTcyd2RPODR5d3YxX0FPN2J2QmlNMDRZLXF3a1ZZbmMwQmVOZHdIUXJvaE5xdHBWWU9DRlNrU2tMLVJrRDRVS2dnZFlrMDNZdTJsbFZ6azJuVXZmcl9STTN1bWROQ2Iwb0YwSkNaQ1c4V3l5TUlpVUNBd3NJcml2am9QQ3g3UVZPaWRIMTYtT1QzSzhOazNSR1FRa3dRb2kyeTM3LV9XTW0xMW1xT2F1M1oyZHpXZm5pSllLY0lzU0dQNHR3RQ?oc=5",
    "source": "Presse",
    "category": "pricing",
@@ -387,7 +529,7 @@
    "new": false
   }
  ],
- "edgar": "erreur",
+ "edgar": "ok",
  "quotes": [
   [
    "A",
@@ -5034,8 +5176,6 @@
   "EUR": 1.0,
   "USD": 0.934499979019165
  },
- "errors": [
-  "EDGAR: HTTP Error 500: Internal Server Error"
- ],
+ "errors": [],
  "notified": 0
 }

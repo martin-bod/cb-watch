@@ -6,7 +6,10 @@
  "seen": [
   "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
   "press:https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaXZqeEdaNHlBWFpKMmYzNTZfUHBfN0JMUWtTUHJKRjhnQkNFb1hmZEpvbTcyd2RPODR5d3YxX0FPN2J2QmlNMDRZLXF3a1ZZbmMwQmVOZHdIUXJvaE5xdHBWWU9DRlNrU2tMLVJrRDRVS2dnZFlrMDNZdTJsbFZ6azJuVXZmcl9STTN1bWROQ2Iwb0YwSkNaQ1c4V3l5TUlpVUNBd3NJcml2am9QQ3g3UVZPaWRIMTYtT1QzSzhOazNSR1FRa3dRb2kyeTM3LV9XTW0xMW1xT2F1M1oyZHpXZm5pSllLY0lzU0dQNHR3RQ?oc=5",
-  "press:https://news.google.com/rss/articles/CBMidkFVX3lxTE9nZFlLZmp5UzQ5SHlWWnJ4OWZHcjZWWi1wMlh4M2xxTHBkTnpnY2UtdWMwVU81UEY4X2Mza3Fuc2s2cXJSbW5GYV94VV8tZy05U01nUFBYdV9STFZ2cnFkS2stUmg5WG8yOUw5bTQ0YzNxY0plTlE?oc=5"
+  "press:https://news.google.com/rss/articles/CBMidkFVX3lxTE9nZFlLZmp5UzQ5SHlWWnJ4OWZHcjZWWi1wMlh4M2xxTHBkTnpnY2UtdWMwVU81UEY4X2Mza3Fuc2s2cXJSbW5GYV94VV8tZy05U01nUFBYdV9STFZ2cnFkS2stUmg5WG8yOUw5bTQ0YzNxY0plTlE?oc=5",
+  "sec:0000876523-26-000117",
+  "sec:0001104659-26-139388",
+  "sec:0001104659-26-139636"
  ],
  "profiles": {
   "komico": {
@@ -32,7 +35,43 @@
    "sector": "Technology",
    "market_cap_usd": 9315398189.056,
    "website": "https://www.sas-globalwafers.com"
+  },
+  "ezpw": {
+   "name": "EZCORP, Inc.",
+   "ticker": "EZPW",
+   "pitch": "EZCORP, Inc. provides pawn services in the United States, Mexico, other Latin America, and the Caribbean. It operates through three segments: U.S. Pawn, Latin America Pawn, and SMG.",
+   "sector": "Financial Services",
+   "market_cap_usd": 1434323840.0,
+   "website": "https://www.ezcorp.com"
+  },
+  "vmar": {
+   "name": "Vision Marine Technologies Inc.",
+   "ticker": "VMAR",
+   "pitch": "Vision Marine Technologies Inc., together with its subsidiaries, designs, develops, manufactures, rents, distributes, and sells electric boats and electric propulsion systems in Canada and the United States.",
+   "sector": "Consumer Cyclical",
+   "market_cap_usd": 3864409.0,
+   "website": "https://visionmarinetechnologies.com"
+  },
+  "ffm": {
+   "name": "Fairmount Biotech Opportunities Corp. Class A Ordinary Shares",
+   "ticker": "FFM",
+   "pitch": "Fairmount Biotech Opportunities Corp. does not have significant operations. It intends to effect a merger, capital stock exchange, asset acquisition, stock purchase, reorganization, or other similar business combination with one or more operating businesses or assets.",
+   "sector": "Financial Services",
+   "market_cap_usd": 92976000.0,
+   "website": ""
   }
  },
- "documents": {}
+ "documents": {
+  "0000876523-26-000117": {
+   "title": "EZCORP Announces Full Redemption of Its 3.75% Convertible Senior Notes due 2029",
+   "about": "Formed in 1989, EZCORP is a leading provider of pawn transactions in the United States, Latin America and the Caribbean. We also sell pre-owned and recycled merchandise, primarily collateral forfeited from pawn lending operations and merchandise purchased from customers. We are dedicated to satisfying the short-term cash needs of consumers who are both cash and credit constrained, focusing on an industry-leading customer experience. EZCORP is traded on NASDAQ under the symbol EZPW.",
+   "amount": "$230.0 million",
+   "coupon": "3.75%",
+   "maturity": "2029"
+  },
+  "0001104659-26-139388": {
+   "title": "2.2 Initial Exercise Price; Exercise of Rights; Detachment of Rights 17"
+  },
+  "0001104659-26-139636": {}
+ }
 }
