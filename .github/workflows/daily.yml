@@ -1,0 +1,70 @@
+# Brief quotidien : calcule site/data/brief.json, notifie les nouveautés et publie l'app.
+name: cb-watch daily
+
+on:
+  schedule:
+    - cron: "15 6 * * 1-5"    # 7 h 15 à Paris (heure d'hiver) : résumé du matin
+    - cron: "30 21 * * 1-5"   # après la clôture américaine
+  workflow_dispatch:          # bouton « Run workflow » dans l'onglet Actions
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: cb-watch
+  cancel-in-progress: false
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: cb-watch
+
+      - name: Récupérer cbresearch (dépôt public)
+        uses: actions/checkout@v4
+        with:
+          repository: martin-bod/Convertible_Bonds_Research
+          path: cbresearch
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Installer
+        run: |
+          pip install -e "cbresearch[market]"
+          pip install -e cb-watch
+
+      - name: Construire le brief
+        working-directory: cb-watch
+        env:
+          CBWATCH_CBRESEARCH_ROOT: ${{ github.workspace }}/cbresearch
+          CBWATCH_SITE_URL: ${{ vars.SITE_URL }}
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          DIGEST=""
+          if [ "${{ github.event.schedule }}" = "15 6 * * 1-5" ]; then DIGEST="--digest"; fi
+          python -m cbwatch run $DIGEST
+
+      - name: Sauvegarder l'état et le brief
+        working-directory: cb-watch
+        run: |
+          git config user.name "cb-watch bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/state.json site/data/brief.json
+          git diff --cached --quiet || git commit -m "brief $(date -u +%F-%H%M)"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: cb-watch/site
+      - uses: actions/deploy-pages@v4

@@ -1,0 +1,94 @@
+# Configuration de cb-watch. Chemins relatifs à ce fichier.
+
+# Dossier du projet cbresearch (term sheets dans library/, snapshots dans data/market/).
+# Dans GitHub Actions, la variable d'environnement CBWATCH_CBRESEARCH_ROOT le remplace.
+cbresearch_root = "../CONVERTIBLE_BOND_RESEARCH"
+
+# Adresse publique de l'app (lien ouvert quand on touche une notification). Vide : pas de lien.
+site_url = ""
+
+# Seuils des alertes.
+[alerts]
+index_move_pct = 2.0        # variation journalière d'un indice qui déclenche une alerte
+vix_level = 25.0            # VIX au-dessus de ce niveau
+stock_move_pct = 5.0        # variation journalière d'un sous-jacent suivi
+soft_call_near = 0.90       # alerte « proche » à 90 % du seuil de soft call
+event_days = 90             # put / maturité / début du call dans moins de N jours
+rich_cheap_points = 2.0     # écart marché − modèle (points) pour « cher / bon marché »
+
+# Veille EDGAR (annonces de CB des émetteurs US). Nécessite SEC_USER_AGENT.
+[edgar]
+lookback_days = 3
+max_items = 25
+
+# Marchés affichés (environ 10 lignes, pas plus).
+# kind = "yahoo" (symbole Yahoo Finance), "ust" (taux Treasury, tenor de la courbe par)
+# ou "ecb" (courbe BCE AAA Svensson, maturité en années).
+[[markets]]
+name = "S&P 500"
+kind = "yahoo"
+symbol = "^GSPC"
+
+[[markets]]
+name = "Nasdaq 100"
+kind = "yahoo"
+symbol = "^NDX"
+
+[[markets]]
+name = "Euro Stoxx 50"
+kind = "yahoo"
+symbol = "^STOXX50E"
+
+[[markets]]
+name = "VIX"
+kind = "yahoo"
+symbol = "^VIX"
+
+[[markets]]
+name = "EUR/USD"
+kind = "yahoo"
+symbol = "EURUSD=X"
+decimals = 4
+
+[[markets]]
+name = "Bitcoin"
+kind = "yahoo"
+symbol = "BTC-USD"
+decimals = 0
+
+[[markets]]
+name = "High yield (HYG)"
+kind = "yahoo"
+symbol = "HYG"
+
+[[markets]]
+name = "US 2 ans"
+kind = "ust"
+tenor = "2 Yr"
+
+[[markets]]
+name = "US 10 ans"
+kind = "ust"
+tenor = "10 Yr"
+
+[[markets]]
+name = "EUR 10 ans (AAA)"
+kind = "ecb"
+maturity = 10.0
+
+# Obligations suivies : identifiants de la bibliothèque cbresearch (library/terms).
+# market_price (optionnel) : prix clean observé, pour le verdict cher / bon marché.
+[[bonds]]
+id = "MSTR_0_2030"
+
+[[bonds]]
+id = "AMZN_0.75_2030"
+
+[[bonds]]
+id = "BABA_0_2032"
+
+[[bonds]]
+id = "ASTS_1.625_2034"
+
+[[bonds]]
+id = "DG_0.70_2030"

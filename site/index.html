@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1117">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="cb-watch">
+<title>cb-watch</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>cb-watch</h1>
+    <p id="stamp" class="muted">Chargement…</p>
+  </div>
+  <button id="refresh" type="button" aria-label="Actualiser">↻</button>
+</header>
+
+<main>
+  <section id="alerts-section">
+    <h2>Alertes</h2>
+    <div id="alerts"></div>
+  </section>
+
+  <section>
+    <h2>Marchés</h2>
+    <div id="markets" class="list"></div>
+  </section>
+
+  <section>
+    <h2>Mes CB</h2>
+    <div id="bonds"></div>
+  </section>
+
+  <section>
+    <h2>Veille CB <span class="muted small">(annonces SEC)</span></h2>
+    <div id="filings" class="list"></div>
+  </section>
+
+  <details id="errors-box" hidden>
+    <summary>Sources en erreur</summary>
+    <ul id="errors"></ul>
+  </details>
+</main>
+
+<footer class="muted small">
+  Prix modèle TF indicatifs (cbresearch) — pas un conseil d'investissement.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

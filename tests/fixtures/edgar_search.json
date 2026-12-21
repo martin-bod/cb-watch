@@ -1,0 +1,37 @@
+{
+  "hits": {
+    "total": {"value": 3},
+    "hits": [
+      {
+        "_id": "0001050446-26-000210:ex99-1.htm",
+        "_source": {
+          "ciks": ["0001050446"],
+          "display_names": ["Strategy Inc  (MSTR)  (CIK 0001050446)"],
+          "file_date": "2026-12-18",
+          "form": "8-K",
+          "adsh": "0001050446-26-000210"
+        }
+      },
+      {
+        "_id": "0000999999-26-000042:pr.htm",
+        "_source": {
+          "ciks": ["0000999999"],
+          "display_names": ["Example Widgets Corp  (EXWD, EXWDW)  (CIK 0000999999)"],
+          "file_date": "2026-12-19",
+          "form": "8-K",
+          "adsh": "0000999999-26-000042"
+        }
+      },
+      {
+        "_id": "0000888888-26-000007:pr.htm",
+        "_source": {
+          "ciks": ["0000888888"],
+          "display_names": ["Private Holdings LLC  (CIK 0000888888)"],
+          "file_date": "2026-12-17",
+          "form": "8-K",
+          "adsh": "0000888888-26-000007"
+        }
+      }
+    ]
+  }
+}

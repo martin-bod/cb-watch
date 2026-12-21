@@ -1,0 +1,261 @@
+{
+ "generated": "2026-12-21T20:03:18+00:00",
+ "date": "2026-12-21",
+ "markets": [
+  {
+   "name": "S&P 500",
+   "kind": "yahoo",
+   "symbol": "^GSPC",
+   "value": 7337.9,
+   "decimals": 2,
+   "date": "2026-12-21",
+   "unit": "",
+   "change": 36.57,
+   "change_pct": 0.5
+  },
+  {
+   "name": "Nasdaq 100",
+   "kind": "yahoo",
+   "symbol": "^NDX",
+   "value": 27811.07,
+   "decimals": 2,
+   "date": "2026-12-21",
+   "unit": "",
+   "change": -15.69,
+   "change_pct": -0.06
+  },
+  {
+   "name": "Euro Stoxx 50",
+   "kind": "yahoo",
+   "symbol": "^STOXX50E",
+   "value": 6160.26,
+   "decimals": 2,
+   "date": "2026-12-21",
+   "unit": "",
+   "change": 39.67,
+   "change_pct": 0.65
+  },
+  {
+   "name": "VIX",
+   "kind": "yahoo",
+   "symbol": "^VIX",
+   "value": 17.06,
+   "decimals": 2,
+   "date": "2026-12-21",
+   "unit": "",
+   "change": -0.33,
+   "change_pct": -1.9
+  },
+  {
+   "name": "EUR/USD",
+   "kind": "yahoo",
+   "symbol": "EURUSD=X",
+   "value": 1.0703,
+   "decimals": 4,
+   "date": "2026-12-21",
+   "unit": "",
+   "change": -0.0027,
+   "change_pct": -0.26
+  },
+  {
+   "name": "Bitcoin",
+   "kind": "yahoo",
+   "symbol": "BTC-USD",
+   "value": 44723.0,
+   "decimals": 0,
+   "date": "2026-12-21",
+   "unit": "",
+   "change": -1683.0,
+   "change_pct": -3.63
+  },
+  {
+   "name": "High yield (HYG)",
+   "kind": "yahoo",
+   "symbol": "HYG",
+   "value": 76.14,
+   "decimals": 2,
+   "date": "2026-12-21",
+   "unit": "",
+   "change": 0.1,
+   "change_pct": 0.14
+  },
+  {
+   "name": "US 2 ans",
+   "kind": "ust",
+   "value": 4.81,
+   "decimals": 2,
+   "unit": "%",
+   "date": "2026-12-18",
+   "change_bp": 0.0
+  },
+  {
+   "name": "US 10 ans",
+   "kind": "ust",
+   "value": 4.98,
+   "decimals": 2,
+   "unit": "%",
+   "date": "2026-12-18",
+   "change_bp": -1.0
+  },
+  {
+   "name": "EUR 10 ans (AAA)",
+   "kind": "ecb",
+   "value": 3.235,
+   "decimals": 2,
+   "unit": "%",
+   "date": "2026-12-18",
+   "change_bp": 2.1
+  }
+ ],
+ "alerts": [
+  {
+   "key": "stock-move:ASTS_1.625_2034:2026-12-21",
+   "level": "warn",
+   "title": "ASTS 1.625 % 2034 : action +17.2 %",
+   "body": "Mouvement du sous-jacent supérieur à 5 % sur la séance.",
+   "group": "CB",
+   "url": "",
+   "new": true
+  },
+  {
+   "key": "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
+   "level": "info",
+   "title": "MSTR 0 % 2030 : ouverture du soft call dans 74 j",
+   "body": "Ouverture du soft call le 2027-03-05.",
+   "group": "CB",
+   "url": "",
+   "new": true
+  }
+ ],
+ "bonds": [
+  {
+   "id": "MSTR_0_2030",
+   "short": "MSTR 0 % 2030",
+   "name": "Strategy Inc 0% Convertible Senior Notes due 2030 (2030B)",
+   "ticker": "MSTR",
+   "currency": "USD",
+   "conversion_price": 433.43,
+   "maturity": "2030-03-01",
+   "coupon": 0.0,
+   "snapshot_date": "2026-12-11",
+   "spot_date": "2026-12-21",
+   "spot": 58.4,
+   "spot_change_pct": -1.27,
+   "model_price": 90.42,
+   "parity": 13.47,
+   "delta": 0.026,
+   "premium_pct": 571.1,
+   "volatility": 0.8574,
+   "credit_spread": 0.0417,
+   "market_price": null,
+   "next_event": {
+    "date": "2027-03-05",
+    "label": "Ouverture du soft call"
+   }
+  },
+  {
+   "id": "AMZN_0.75_2030",
+   "short": "AMZN 0.75 % 2030",
+   "name": "Amazon.com, Inc. 0.75% Convertible Senior Notes due 2030",
+   "ticker": "AMZN",
+   "currency": "USD",
+   "conversion_price": 341.23,
+   "maturity": "2030-01-15",
+   "coupon": 0.0075,
+   "snapshot_date": "2026-12-11",
+   "spot_date": "2026-12-21",
+   "spot": 268.92,
+   "spot_change_pct": 1.72,
+   "model_price": 104.78,
+   "parity": 78.81,
+   "delta": 0.582,
+   "premium_pct": 32.9,
+   "volatility": 0.3709,
+   "credit_spread": 0.0069,
+   "market_price": null,
+   "next_event": {
+    "date": "2029-10-15",
+    "label": "Début de la conversion libre"
+   }
+  },
+  {
+   "id": "BABA_0_2032",
+   "short": "BABA 0 % 2032",
+   "name": "Alibaba Group Holding Limited Zero Coupon Convertible Senior Notes due 2032",
+   "ticker": "BABA",
+   "currency": "USD",
+   "conversion_price": 191.39,
+   "maturity": "2032-09-15",
+   "coupon": 0.0,
+   "snapshot_date": "2026-12-11",
+   "spot_date": "2026-12-21",
+   "spot": 85.03,
+   "spot_change_pct": 1.66,
+   "model_price": 88.44,
+   "parity": 44.43,
+   "delta": 0.317,
+   "premium_pct": 99.1,
+   "volatility": 0.4429,
+   "credit_spread": 0.008,
+   "market_price": null,
+   "next_event": {
+    "date": "2030-09-15",
+    "label": "Put porteur à 100 %"
+   }
+  },
+  {
+   "id": "ASTS_1.625_2034",
+   "short": "ASTS 1.625 % 2034",
+   "name": "AST SpaceMobile, Inc. 1.625% Convertible Senior Notes due 2034",
+   "ticker": "ASTS",
+   "currency": "USD",
+   "conversion_price": 79.57,
+   "maturity": "2034-02-01",
+   "coupon": 0.01625,
+   "snapshot_date": "2026-12-11",
+   "spot_date": "2026-12-21",
+   "spot": 32.95,
+   "spot_change_pct": 17.18,
+   "model_price": 93.7,
+   "parity": 41.41,
+   "delta": 0.885,
+   "premium_pct": 126.3,
+   "volatility": 0.9869,
+   "credit_spread": 0.0417,
+   "market_price": null,
+   "next_event": {
+    "date": "2033-11-01",
+    "label": "Début de la conversion libre"
+   }
+  },
+  {
+   "id": "DG_0.70_2030",
+   "short": "DG 0.7 % 2030",
+   "name": "VINCI 0.70% Cash-Settled Synthetic Convertible Bonds due 2030",
+   "ticker": "DG.PA",
+   "currency": "EUR",
+   "conversion_price": 130.13,
+   "maturity": "2030-02-18",
+   "coupon": 0.007,
+   "snapshot_date": "2026-12-10",
+   "spot_date": "2026-12-21",
+   "spot": 113.0,
+   "spot_change_pct": -3.75,
+   "model_price": 100.02,
+   "parity": 86.84,
+   "delta": 0.443,
+   "premium_pct": 15.2,
+   "volatility": 0.2358,
+   "credit_spread": 0.008,
+   "market_price": null,
+   "next_event": {
+    "date": "2030-02-18",
+    "label": "Maturité"
+   }
+  }
+ ],
+ "filings": [],
+ "edgar": "désactivée : définir SEC_USER_AGENT",
+ "errors": [],
+ "notified": 0
+}
