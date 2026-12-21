@@ -3,5 +3,36 @@
   "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
   "stock-move:ASTS_1.625_2034:2026-12-21"
  ],
- "seen_filings": []
+ "seen": [
+  "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
+  "press:https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaXZqeEdaNHlBWFpKMmYzNTZfUHBfN0JMUWtTUHJKRjhnQkNFb1hmZEpvbTcyd2RPODR5d3YxX0FPN2J2QmlNMDRZLXF3a1ZZbmMwQmVOZHdIUXJvaE5xdHBWWU9DRlNrU2tMLVJrRDRVS2dnZFlrMDNZdTJsbFZ6azJuVXZmcl9STTN1bWROQ2Iwb0YwSkNaQ1c4V3l5TUlpVUNBd3NJcml2am9QQ3g3UVZPaWRIMTYtT1QzSzhOazNSR1FRa3dRb2kyeTM3LV9XTW0xMW1xT2F1M1oyZHpXZm5pSllLY0lzU0dQNHR3RQ?oc=5",
+  "press:https://news.google.com/rss/articles/CBMidkFVX3lxTE9nZFlLZmp5UzQ5SHlWWnJ4OWZHcjZWWi1wMlh4M2xxTHBkTnpnY2UtdWMwVU81UEY4X2Mza3Fuc2s2cXJSbW5GYV94VV8tZy05U01nUFBYdV9STFZ2cnFkS2stUmg5WG8yOUw5bTQ0YzNxY0plTlE?oc=5"
+ ],
+ "profiles": {
+  "komico": {
+   "name": "KoMiCo Ltd.",
+   "ticker": "183300.KQ",
+   "pitch": "KoMiCo Ltd. provides semiconductor equipment cleaning and coating products in South Korea, the United States, China, Taiwan, and Singapore. The company serves semiconductors, displays, and solar-photovoltaic industries.",
+   "sector": "Technology",
+   "market_cap_usd": 618631287.2755201,
+   "website": "https://www.komico.com"
+  },
+  "mtu aero engines": {
+   "name": "MTU Aero Engines AG",
+   "ticker": "MTX.DE",
+   "pitch": "MTU Aero Engines AG, together with its subsidiaries, engages in the development, manufacture, sale, and maintenance of commercial and military aircraft engines, and aero-derivative industrial gas turbines in Germany, other European countries, North America, Asia, and internationally.",
+   "sector": "Industrials",
+   "market_cap_usd": 19146155212.800003,
+   "website": "https://www.mtu.de"
+  },
+  "globalwafers": {
+   "name": "GlobalWafers Co., Ltd.",
+   "ticker": "6488.TWO",
+   "pitch": "GlobalWafers Co., Ltd., together with its subsidiaries, researches, develops, designs, manufactures and sells semiconductor ingots/wafers in Taiwan and internationally.",
+   "sector": "Technology",
+   "market_cap_usd": 9315398189.056,
+   "website": "https://www.sas-globalwafers.com"
+  }
+ },
+ "documents": {}
 }

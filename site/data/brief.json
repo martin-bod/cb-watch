@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T21:08:50+00:00",
+ "generated": "2026-12-21T21:12:44+00:00",
  "date": "2026-12-21",
  "markets": [
   {
@@ -39,34 +39,34 @@
    "name": "VIX",
    "kind": "yahoo",
    "symbol": "^VIX",
-   "value": 16.98,
+   "value": 16.93,
    "decimals": 2,
    "date": "2026-12-21",
    "unit": "",
-   "change": -0.41,
-   "change_pct": -2.36
+   "change": -0.46,
+   "change_pct": -2.65
   },
   {
    "name": "EUR/USD",
    "kind": "yahoo",
    "symbol": "EURUSD=X",
-   "value": 1.0699,
+   "value": 1.0697,
    "decimals": 4,
    "date": "2026-12-21",
    "unit": "",
-   "change": -0.0032,
-   "change_pct": -0.3
+   "change": -0.0033,
+   "change_pct": -0.31
   },
   {
    "name": "Bitcoin",
    "kind": "yahoo",
    "symbol": "BTC-USD",
-   "value": 44849.0,
+   "value": 44896.0,
    "decimals": 0,
    "date": "2026-12-21",
    "unit": "",
-   "change": -1557.0,
-   "change_pct": -3.36
+   "change": -1510.0,
+   "change_pct": -3.25
   },
   {
    "name": "Or",
@@ -77,18 +77,18 @@
    "date": "2026-12-21",
    "unit": "",
    "change": -43.0,
-   "change_pct": -1.16
+   "change_pct": -1.17
   },
   {
    "name": "Brent",
    "kind": "yahoo",
    "symbol": "BZ=F",
-   "value": 88.66,
+   "value": 88.64,
    "decimals": 2,
    "date": "2026-12-21",
    "unit": "",
-   "change": -1.36,
-   "change_pct": -1.51
+   "change": -1.38,
+   "change_pct": -1.53
   },
   {
    "name": "High yield (HYG)",
@@ -178,7 +178,7 @@
    "body": "Mouvement du sous-jacent supérieur à 5 % sur la séance.",
    "group": "CB",
    "url": "",
-   "new": true
+   "new": false
   },
   {
    "key": "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
@@ -187,7 +187,7 @@
    "body": "Ouverture du soft call le 2027-03-05.",
    "group": "CB",
    "url": "",
-   "new": true
+   "new": false
   }
  ],
  "bonds": [
@@ -2880,14 +2880,6 @@
    "2026-12-21"
   ],
   [
-   "KEYS",
-   "Keysight Technologies",
-   "USD",
-   329.12,
-   332.78,
-   "2026-12-21"
-  ],
-  [
    "KHC",
    "Kraft Heinz",
    "USD",
@@ -3707,7 +3699,7 @@
    "PCG",
    "PG&E Corporation",
    "USD",
-   14.67,
+   14.675,
    14.72,
    "2026-12-21"
   ],
@@ -4259,7 +4251,7 @@
    "SOLV",
    "Solventum",
    "USD",
-   87.81,
+   87.85,
    88.56,
    "2026-12-21"
   ],
@@ -4795,7 +4787,7 @@
    "VRT",
    "Vertiv",
    "USD",
-   195.01,
+   195.03,
    191.81,
    "2026-12-21"
   ],
@@ -4891,7 +4883,7 @@
    "WELL",
    "Welltower",
    "USD",
-   255.51,
+   255.47,
    253.47,
    "2026-12-21"
   ],
@@ -4931,7 +4923,7 @@
    "WRB",
    "W. R. Berkley Corporation",
    "USD",
-   72.7,
+   72.695,
    72.42,
    "2026-12-21"
   ],
