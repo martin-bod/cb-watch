@@ -21,6 +21,22 @@ rich_cheap_points = 2.0     # écart marché − modèle (points) pour « cher /
 lookback_days = 3
 max_items = 25
 
+# Veille presse des opérations sur convertibles (Google News) et titres macro.
+[news]
+enabled = true
+lookback_days = 3
+min_market_cap_usd = 5e8     # émetteurs plus petits ignorés (micro-émissions)
+min_amount_usd_m = 100.0     # émetteur inconnu de Yahoo : montant minimal de l'opération
+max_deals = 30
+macro_headlines = 5
+
+# Onglet Portefeuille : les positions restent sur le téléphone ; on publie seulement les
+# cours de l'univers (data/universe.csv : S&P 500, CAC 40, Euro Stoxx 50) et de ces ajouts
+# (symboles Yahoo Finance, par exemple "SOI.PA", "NOVO-B.CO", "SHOP.TO").
+[portfolio]
+universe = "data/universe.csv"
+extra = []
+
 # Marchés affichés (environ 10 lignes, pas plus).
 # kind = "yahoo" (symbole Yahoo Finance), "ust" (taux Treasury, tenor de la courbe par)
 # ou "ecb" (courbe BCE AAA Svensson, maturité en années).
@@ -57,6 +73,17 @@ symbol = "BTC-USD"
 decimals = 0
 
 [[markets]]
+name = "Or"
+kind = "yahoo"
+symbol = "GC=F"
+decimals = 0
+
+[[markets]]
+name = "Brent"
+kind = "yahoo"
+symbol = "BZ=F"
+
+[[markets]]
 name = "High yield (HYG)"
 kind = "yahoo"
 symbol = "HYG"
@@ -70,6 +97,11 @@ tenor = "2 Yr"
 name = "US 10 ans"
 kind = "ust"
 tenor = "10 Yr"
+
+[[markets]]
+name = "Pente US 2-10 ans"
+kind = "ust"
+tenor = "10 Yr-2 Yr"
 
 [[markets]]
 name = "EUR 10 ans (AAA)"

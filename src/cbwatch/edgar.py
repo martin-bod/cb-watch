@@ -6,6 +6,7 @@ chaque dépôt par la première requête qui le trouve. La SEC exige un User-Age
 identifie l'expéditeur (nom et adresse e-mail) : variable ``SEC_USER_AGENT``.
 """
 
+import html
 import json
 import re
 import time
@@ -53,6 +54,8 @@ class Filing:
     filed: str
     url: str
     tracked: bool = False
+    document: str = ""
+    """Adresse du document trouvé par la recherche (souvent le communiqué, pièce 99.1)."""
 
     def as_dict(self) -> dict[str, Any]:
         """Forme JSON."""
@@ -73,6 +76,14 @@ def filing_url(cik: str, adsh: str) -> str:
     return (
         f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh.replace('-', '')}/"
         f"{adsh}-index.htm"
+    )
+
+
+def document_url(cik: str, adsh: str, filename: str) -> str:
+    """Adresse d'un document d'un dépôt."""
+    return (
+        f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{adsh.replace('-', '')}/"
+        f"{urllib.parse.quote(filename)}"
     )
 
 
@@ -102,6 +113,7 @@ def parse_hits(
         if not adsh or not ciks[0]:
             continue
         company, ticker = split_display_name(names[0])
+        doc = str(hit.get("_id", "")).partition(":")[2]
         out.append(
             Filing(
                 adsh=adsh,
@@ -114,6 +126,7 @@ def parse_hits(
                 filed=str(src.get("file_date", "")),
                 url=filing_url(ciks[0], adsh),
                 tracked=any(c.lstrip("0") in tracked for c in ciks),
+                document=document_url(ciks[0], adsh, doc) if doc else "",
             )
         )
     return out
@@ -158,3 +171,64 @@ def search(
         groups.append(parse_hits(json.loads(data), category, ciks))
         time.sleep(PAUSE if fetch is None else 0)
     return merge(groups, limit)
+
+
+# --------------------------------------------------------- lecture du communiqué
+
+_BLOCK = re.compile(r"<\s*(br|/p|/div|/tr|/h\d|/li|/table|p|div|tr|h\d|li)\b[^>]*>", re.I)
+_TAG = re.compile(r"<[^>]+>")
+_SCRIPT = re.compile(r"<(script|style)\b.*?</\1>", re.I | re.S)
+
+TERMS: dict[str, tuple[re.Pattern[str], ...]] = {
+    "amount": (
+        re.compile(r"(\$\s?[\d,.]+\s(?:million|billion))\s+aggregate principal amount", re.I),
+    ),
+    "coupon": (
+        re.compile(r"(?:interest|accrue)[^.]{0,60}?rate of ([\d.]+%)", re.I),
+        re.compile(r"([\d.]+%) convertible senior notes", re.I),
+    ),
+    "maturity": (
+        re.compile(r"mature on ([A-Z][a-z]+ \d{1,2}, \d{4})", re.I),
+        re.compile(r"notes due (20\d\d)", re.I),
+    ),
+    "premium": (re.compile(r"premium of (?:approximately )?([\d.]+%)", re.I),),
+    "conversion_price": (
+        re.compile(r"conversion price of (?:approximately )?(\$\s?[\d,.]*\d)", re.I),
+    ),
+}
+"""Motifs des modalités, du plus précis au plus général."""
+
+
+def html_to_text(raw: str) -> str:
+    """Texte d'un document HTML, un paragraphe par ligne."""
+    text = re.sub(r"\s+", " ", _SCRIPT.sub(" ", raw))  # les retours à la ligne du source
+    text = _BLOCK.sub("\n", text)
+    text = html.unescape(_TAG.sub(" ", text)).replace("\xa0", " ")
+    lines = [" ".join(line.split()) for line in text.split("\n")]
+    return "\n".join(line for line in lines if line)
+
+
+def document_details(raw_html: str) -> dict[str, str]:
+    """Titre, présentation de l'émetteur (« About … ») et modalités lus dans un communiqué."""
+    text = html_to_text(raw_html)
+    lines = text.split("\n")
+    out: dict[str, str] = {}
+    for line in lines[:40]:
+        if (
+            20 < len(line) < 220
+            and re.search(r"announc|pric|offering|redemption|repurchase|exchange", line, re.I)
+            and not re.match(r"(exhibit|item|form|date of report|check the)", line, re.I)
+        ):
+            out["title"] = line
+            break
+    for i, line in enumerate(lines):
+        if re.fullmatch(r"about [^.]{2,80}", line, re.I) and i + 1 < len(lines):
+            out["about"] = lines[i + 1][:600]
+            break
+    for name, patterns in TERMS.items():
+        for pattern in patterns:
+            m = pattern.search(text)
+            if m:
+                out[name] = m.group(1).replace("$ ", "$")
+                break
+    return out

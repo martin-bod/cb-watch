@@ -97,3 +97,83 @@ main { padding-bottom: 12px; }
 details { margin: 20px 16px 0; color: var(--muted); font-size: 13px; }
 footer { padding: 16px; text-align: center; }
 a { color: var(--accent); }
+
+/* ------------------------------------------------------------- onglets */
+main { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
+footer { padding-bottom: calc(80px + env(safe-area-inset-bottom)); }
+.tabbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 3;
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  background: rgba(22, 27, 34, 0.96); backdrop-filter: blur(8px);
+  border-top: 1px solid var(--line);
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.tabbar a {
+  display: flex; flex-direction: column; align-items: center; gap: 2px;
+  padding: 8px 0 6px; color: var(--muted); text-decoration: none; font-size: 11px;
+}
+.tabbar a span { font-size: 20px; line-height: 1; }
+.tabbar a.active { color: var(--accent); }
+
+/* ------------------------------------------------------- portefeuille */
+.summary {
+  margin: 12px 12px 0; padding: 14px; background: var(--card);
+  border: 1px solid var(--line); border-radius: 14px;
+}
+.summary .big { font-size: 28px; font-weight: 700; }
+.summary .k { color: var(--muted); font-size: 12px; }
+.summary .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.summary .grid2 .v { font-size: 16px; font-weight: 600; }
+.pos { padding: 10px 16px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.pos:last-child { border-bottom: 0; }
+.pos .l1, .pos .l2 { display: flex; justify-content: space-between; gap: 8px; }
+.pos .l1 .t { font-weight: 600; }
+.pos .l2 { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.pos .warn { color: var(--warn); }
+.form { margin: 0 12px; display: grid; gap: 10px; }
+.form label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+.form .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.form input[type=number], .form input:not([type]), textarea {
+  width: 100%; padding: 10px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--card); color: var(--text); font-size: 16px;
+}
+.form .check { display: flex; gap: 8px; align-items: center; font-size: 13px; }
+button.primary, .row-buttons button {
+  padding: 11px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--card); color: var(--text); font-size: 15px;
+}
+button.primary { background: var(--accent); color: #0d1117; font-weight: 600; border: 0; }
+.row-buttons { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 10px 12px; }
+textarea { margin: 0 12px; width: calc(100% - 24px); font-size: 13px; }
+.hint { margin: 6px 16px; color: var(--muted); font-size: 12px; }
+.form .hint { margin: 0; }
+
+/* ------------------------------------------------------------ titres */
+.headline { display: block; padding: 10px 16px; border-bottom: 1px solid var(--line); color: var(--text); text-decoration: none; }
+.headline:last-child { border-bottom: 0; }
+.headline .meta { color: var(--muted); font-size: 12px; margin-top: 2px; }
+
+/* -------------------------------------------------------- opérations CB */
+.chips { display: flex; gap: 6px; flex-wrap: wrap; margin: 0 12px 10px; }
+.chips button {
+  border: 1px solid var(--line); background: var(--card); color: var(--muted);
+  border-radius: 999px; padding: 5px 10px; font-size: 13px;
+}
+.chips button.on { color: #0d1117; background: var(--accent); border-color: var(--accent); }
+.deal {
+  margin: 0 12px 10px; background: var(--card); border: 1px solid var(--line);
+  border-radius: 12px; padding: 12px;
+}
+.deal .who { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
+.deal .company { font-weight: 600; font-size: 16px; }
+.deal .date { color: var(--muted); font-size: 12px; white-space: nowrap; }
+.deal .title { margin-top: 4px; font-size: 14px; }
+.deal .terms { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.deal .terms span { background: var(--bg); border-radius: 6px; padding: 2px 8px; font-size: 12px; }
+.deal .pitch { margin-top: 8px; color: var(--muted); font-size: 13px; }
+.deal .facts { margin-top: 4px; color: var(--muted); font-size: 12px; }
+.deal .links { display: flex; flex-wrap: wrap; gap: 6px 12px; margin-top: 10px; font-size: 13px; }
+.tag.cat-offering { background: #1f6feb33; }
+.tag.cat-pricing { background: #23863633; }
+.tag.cat-redemption { background: #d2992233; }
+.tag.cat-repurchase { background: #8957e533; }

@@ -17,42 +17,93 @@
 <body>
 <header class="top">
   <div>
-    <h1>cb-watch</h1>
+    <h1 id="page-title">Marché</h1>
     <p id="stamp" class="muted">Chargement…</p>
   </div>
   <button id="refresh" type="button" aria-label="Actualiser">↻</button>
 </header>
 
 <main>
-  <section id="alerts-section">
-    <h2>Alertes</h2>
-    <div id="alerts"></div>
-  </section>
+  <!-- Onglet Marché : veille de marché et macro -->
+  <div class="tab" id="tab-market">
+    <section>
+      <h2>Alertes</h2>
+      <div id="alerts"></div>
+    </section>
+    <section>
+      <h2>Marchés</h2>
+      <div id="markets" class="list"></div>
+    </section>
+    <section>
+      <h2>À la une — macro</h2>
+      <div id="headlines" class="list"></div>
+    </section>
+    <details id="errors-box" hidden>
+      <summary>Sources en erreur</summary>
+      <ul id="errors"></ul>
+    </details>
+  </div>
 
-  <section>
-    <h2>Marchés</h2>
-    <div id="markets" class="list"></div>
-  </section>
+  <!-- Onglet Portefeuille : positions gardées sur ce téléphone uniquement -->
+  <div class="tab" id="tab-portfolio" hidden>
+    <section>
+      <div id="ptf-summary" class="summary"></div>
+    </section>
+    <section>
+      <h2>Positions</h2>
+      <div id="positions" class="list"></div>
+    </section>
+    <section>
+      <h2>Ajouter ou modifier une position</h2>
+      <form id="ptf-form" class="form" autocomplete="off">
+        <label>Action (ticker ou nom)
+          <input id="f-ticker" list="universe" placeholder="ex. AAPL, MC.PA, LVMH" required autocapitalize="characters">
+        </label>
+        <datalist id="universe"></datalist>
+        <p id="f-hint" class="hint"></p>
+        <div class="two">
+          <label>Quantité
+            <input id="f-qty" type="number" inputmode="decimal" step="any" min="0" required>
+          </label>
+          <label>Prix de revient unitaire
+            <input id="f-cost" type="number" inputmode="decimal" step="any" min="0" required>
+          </label>
+        </div>
+        <label class="check"><input id="f-replace" type="checkbox"> Remplacer la position existante (sinon l'achat s'ajoute et le PRU est recalculé)</label>
+        <button type="submit" class="primary">Enregistrer</button>
+      </form>
+      <p class="hint">Tes positions restent sur ce téléphone (stockage de l'app) et ne sont envoyées nulle part. Cours : clôture du dernier calcul (7 h 15 et 22 h 30). Total en euros au change du jour.</p>
+      <div class="row-buttons">
+        <button type="button" id="ptf-export">Exporter (sauvegarde)</button>
+        <button type="button" id="ptf-import">Importer</button>
+      </div>
+      <textarea id="ptf-io" hidden rows="5" placeholder="Colle ici une sauvegarde, puis touche « Importer » à nouveau"></textarea>
+    </section>
+  </div>
 
-  <section>
-    <h2>Mes CB</h2>
-    <div id="bonds"></div>
-  </section>
-
-  <section>
-    <h2>Veille CB <span class="muted small">(annonces SEC)</span></h2>
-    <div id="filings" class="list"></div>
-  </section>
-
-  <details id="errors-box" hidden>
-    <summary>Sources en erreur</summary>
-    <ul id="errors"></ul>
-  </details>
+  <!-- Onglet CB : veille des opérations et CB suivies -->
+  <div class="tab" id="tab-cb" hidden>
+    <section>
+      <h2>Opérations sur convertibles</h2>
+      <div id="filters" class="chips" role="group" aria-label="Filtrer les opérations"></div>
+      <div id="deals"></div>
+    </section>
+    <section>
+      <h2>Mes CB</h2>
+      <div id="bonds"></div>
+    </section>
+  </div>
 </main>
 
 <footer class="muted small">
   Prix modèle TF indicatifs (cbresearch) — pas un conseil d'investissement.
 </footer>
+
+<nav class="tabbar" aria-label="Onglets">
+  <a href="#market" data-tab="market"><span aria-hidden="true">◎</span>Marché</a>
+  <a href="#portfolio" data-tab="portfolio"><span aria-hidden="true">◫</span>Portefeuille</a>
+  <a href="#cb" data-tab="cb"><span aria-hidden="true">◇</span>CB</a>
+</nav>
 <script src="app.js"></script>
 </body>
 </html>

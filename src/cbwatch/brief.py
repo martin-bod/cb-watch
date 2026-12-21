@@ -10,16 +10,18 @@ from pathlib import Path
 from typing import Any
 
 from cbwatch import alerts as rules
-from cbwatch import edgar, notify
+from cbwatch import deals as deal_feed
+from cbwatch import edgar, net, news, notify, portfolio
 from cbwatch.alerts import Alert
+from cbwatch.companies import Lookup
 from cbwatch.config import Config
 from cbwatch.markets import Closes, fetch_closes, market_rows
 from cbwatch.state import State
 
 NOTIFIED_LEVELS = frozenset({"high", "warn"})
 """Niveaux d'alerte poussés sur le téléphone ; ``info`` reste dans l'app."""
-NOTIFIED_CATEGORIES = frozenset({"pricing", "redemption"})
-"""Dépôts EDGAR poussés même quand l'émetteur n'est pas suivi."""
+NOTIFIED_CATEGORIES = frozenset({"offering", "pricing", "redemption"})
+"""Opérations CB poussées même quand l'émetteur n'est pas suivi."""
 
 
 @dataclass(slots=True)
@@ -31,8 +33,38 @@ class Sources:
     bond: Callable[..., tuple[dict[str, Any], list[Alert]]] | None = None
     ticker: Callable[[str, Config], str | None] | None = None
     filings: Callable[..., list[edgar.Filing]] = edgar.search
+    articles: Callable[..., list[news.Article]] = news.cb_articles
+    headlines: Callable[..., list[news.Article]] = news.macro_headlines
+    lookup: Lookup | None = None
+    """Fiche d'un émetteur (Yahoo par défaut)."""
+    fetch_doc: Callable[[str, str], bytes] | None = None
+    """Lecture d'un document SEC ``(url, user_agent)``."""
     post: notify.Poster | None = None
     env: dict[str, str] = field(default_factory=lambda: dict(os.environ))
+
+
+def _sec_get(url: str, user_agent: str) -> bytes:
+    return net.get(url, headers={"User-Agent": user_agent})
+
+
+def fx_symbols(currencies: set[str]) -> dict[str, str]:
+    """Symbole Yahoo du taux de change vers l'euro de chaque devise (``USD`` → ``USDEUR=X``)."""
+    out = {}
+    for cur in sorted(currencies):
+        base = "GBP" if cur == "GBp" else cur
+        if base != "EUR":
+            out[cur] = f"{base}EUR=X"
+    return out
+
+
+def fx_to_eur(fx: dict[str, str], closes: dict[str, Closes]) -> dict[str, float]:
+    """Euros pour une unité de chaque devise (pence : 1/100 de livre)."""
+    out = {"EUR": 1.0}
+    for cur, sym in fx.items():
+        series = closes.get(sym) or []
+        if series:
+            out[cur] = series[-1][1] / (100.0 if cur == "GBp" else 1.0)
+    return out
 
 
 def _bond_ticker(bond_id: str, cfg: Config) -> str | None:
@@ -103,13 +135,21 @@ def build(
                 tickers[spec.id] = t
         except Exception as exc:
             errors.append(f"{spec.id}: {exc}")
+    names = portfolio.load_universe(cfg.universe)
+    stock_symbols = portfolio.symbols(names, [*tickers.values(), *cfg.portfolio_extra])
+    fx = fx_symbols({portfolio.currency_of(s) for s in stock_symbols})
     symbols = [m.symbol for m in cfg.markets if m.kind == "yahoo"]
-    symbols += [t for t in tickers.values() if t not in symbols]
+    seen = set(symbols)
+    for sym in [*fx.values(), *stock_symbols]:
+        if sym not in seen:
+            symbols.append(sym)
+            seen.add(sym)
     try:
         closes = src.closes(symbols)
     except Exception as exc:
         errors.append(f"cotations Yahoo: {exc}")
         closes = {}
+    quotes = portfolio.quote_rows(names, stock_symbols, closes)
 
     markets = src.markets(cfg.markets, closes, today, errors)
     all_alerts: list[Alert] = rules.market_alerts(markets, cfg.alerts)
@@ -144,19 +184,59 @@ def build(
 
     first_run = not state_path.exists()
     state = State.load(state_path)
+
+    articles: list[news.Article] = []
+    headlines: list[news.Article] = []
+    if cfg.news.enabled:
+        try:
+            articles = src.articles(cfg.news.lookback_days, cfg.news.min_amount_usd_m)
+        except Exception as exc:
+            errors.append(f"presse CB: {exc}")
+        try:
+            headlines = src.headlines(cfg.news.macro_headlines)
+        except Exception as exc:
+            errors.append(f"titres macro: {exc}")
+
+    fetch_doc = None
+    if user_agent:
+        sec_get = src.fetch_doc or _sec_get
+
+        def fetch_doc(url: str) -> bytes:
+            return sec_get(url, user_agent)
+
+    deal_list = deal_feed.build(
+        filings,
+        articles,
+        details_cache=state.documents,
+        profile_cache=state.profiles,
+        fetch_doc=fetch_doc,
+        lookup=src.lookup,
+        min_market_cap_usd=cfg.news.min_market_cap_usd,
+        min_amount_usd_m=cfg.news.min_amount_usd_m,
+        limit=cfg.news.max_deals,
+    )
+
     alert_list = rules.sort_alerts(all_alerts)
     new_keys = state.new_alert_keys({a.key for a in alert_list})
-    new_adsh = state.new_filings([f.adsh for f in filings])
+    new_deals = state.new_items([d["key"] for d in deal_list])
     state.save(state_path)
+    for d in deal_list:
+        d["new"] = d["key"] in new_deals
 
     brief: dict[str, Any] = {
         "generated": datetime.now(UTC).isoformat(timespec="seconds"),
         "date": today.isoformat(),
         "markets": markets,
+        "headlines": [
+            {"title": a.title, "source": a.source, "url": a.url, "published": a.published}
+            for a in headlines
+        ],
         "alerts": [{**a.as_dict(), "new": a.key in new_keys} for a in alert_list],
         "bonds": bonds,
-        "filings": [{**f.as_dict(), "new": f.adsh in new_adsh} for f in filings],
+        "deals": deal_list,
         "edgar": edgar_status,
+        "quotes": quotes,
+        "fx_to_eur": fx_to_eur(fx, closes),
         "errors": errors,
     }
 
@@ -169,12 +249,12 @@ def build(
             push_alerts = [
                 a for a in alert_list if a.key in new_keys and a.level in NOTIFIED_LEVELS
             ]
-            push_filings = [
-                f
-                for f in filings
-                if f.adsh in new_adsh and (f.tracked or f.category in NOTIFIED_CATEGORIES)
+            push_deals = [
+                d
+                for d in deal_list
+                if d["new"] and (d["tracked"] or d["category"] in NOTIFIED_CATEGORIES)
             ]
-            messages = notify.build_messages(topic, push_alerts, push_filings, cfg.site_url)
+            messages = notify.build_messages(topic, push_alerts, push_deals, cfg.site_url)
         if digest:
             messages.append(
                 notify.digest_message(topic, digest_line(markets), len(alert_list), cfg.site_url)

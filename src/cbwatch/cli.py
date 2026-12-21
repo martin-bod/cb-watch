@@ -45,7 +45,8 @@ def cmd_run(args: argparse.Namespace) -> int:
         f"brief écrit : {args.out}\n"
         f"  {len(brief['markets'])} marchés, {len(brief['bonds'])} CB, "
         f"{len(brief['alerts'])} alertes ({n_new} nouvelles), "
-        f"{len(brief['filings'])} dépôts EDGAR (veille {brief['edgar']}), "
+        f"{len(brief['deals'])} opérations CB (SEC : {brief['edgar']}), "
+        f"{len(brief['quotes'])} cours, {len(brief['headlines'])} titres macro, "
         f"{brief['notified']} notification(s)"
     )
     for err in brief["errors"]:

@@ -7,7 +7,7 @@ from cbwatch.config import DEFAULT_CONFIG, load_config, parse_config
 
 def test_default_config_reads() -> None:
     cfg = load_config(DEFAULT_CONFIG)
-    assert len(cfg.markets) == 10
+    assert len(cfg.markets) == 13
     assert {m.kind for m in cfg.markets} == {"yahoo", "ust", "ecb"}
     assert cfg.bonds and cfg.library.name == "library"
 

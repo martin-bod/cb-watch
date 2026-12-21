@@ -84,6 +84,31 @@ def treasury_rows(specs: Sequence[MarketSpec], today: date) -> list[dict[str, An
         _, prev = treasury_par_yields(day - timedelta(days=1))
     rows = []
     for spec in specs:
+        long_leg, _, short_leg = spec.tenor.partition("-")
+        if short_leg:  # pente, par exemple "10 Yr-2 Yr", en points de base
+            if long_leg not in last or short_leg not in last:
+                rows.append(
+                    {"name": spec.name, "kind": spec.kind, "value": None, "error": "absent"}
+                )
+                continue
+            now = 100.0 * (last[long_leg] - last[short_leg])
+            before = (
+                100.0 * (prev[long_leg] - prev[short_leg])
+                if long_leg in prev and short_leg in prev
+                else None
+            )
+            row = {
+                "name": spec.name,
+                "kind": spec.kind,
+                "value": round(now, 1),
+                "decimals": 0,
+                "unit": "bp",
+                "date": day.isoformat(),
+            }
+            if before is not None:
+                row["change_bp"] = round(now - before, 1)
+            rows.append(row)
+            continue
         if spec.tenor not in last:
             rows.append({"name": spec.name, "kind": spec.kind, "value": None, "error": "absent"})
             continue

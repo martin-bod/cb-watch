@@ -9,7 +9,6 @@ from collections.abc import Callable, Sequence
 from typing import Any
 
 from cbwatch.alerts import Alert
-from cbwatch.edgar import Filing
 
 NTFY_SERVER = "https://ntfy.sh"
 MAX_SINGLE = 5
@@ -33,18 +32,26 @@ def alert_message(topic: str, alert: Alert, click: str = "") -> dict[str, Any]:
     return msg
 
 
-def filing_message(topic: str, filing: Filing) -> dict[str, Any]:
-    """Message ntfy d'un dépôt EDGAR."""
-    who = f"{filing.company} ({filing.ticker})" if filing.ticker else filing.company
-    return {
+def deal_message(topic: str, deal: dict[str, Any]) -> dict[str, Any]:
+    """Message ntfy d'une opération sur convertibles."""
+    who = f"{deal['company']} ({deal['ticker']})" if deal.get("ticker") else deal["company"]
+    terms = deal.get("terms") or {}
+    detail = " · ".join(str(terms[k]) for k in ("amount", "coupon", "maturity") if terms.get(k))
+    body = deal.get("title", "")
+    if detail:
+        body += f"\n{detail}"
+    if deal.get("pitch"):
+        body += f"\n{deal['pitch']}"
+    msg: dict[str, Any] = {
         "topic": topic,
-        "title": f"CB · {filing.label} : {who}",
-        "message": f"{filing.form} déposé le {filing.filed}"
-        + (" · émetteur suivi" if filing.tracked else ""),
-        "priority": 4 if filing.tracked else 3,
+        "title": f"CB · {deal['label']} : {who}",
+        "message": body,
+        "priority": 4 if deal.get("tracked") else 3,
         "tags": ["page_facing_up"],
-        "click": filing.url,
     }
+    if deal.get("links"):
+        msg["click"] = deal["links"][0]["url"]
+    return msg
 
 
 def digest_message(topic: str, line: str, n_alerts: int, click: str = "") -> dict[str, Any]:
@@ -64,12 +71,12 @@ def digest_message(topic: str, line: str, n_alerts: int, click: str = "") -> dic
 def build_messages(
     topic: str,
     alerts: Sequence[Alert],
-    filings: Sequence[Filing],
+    deals: Sequence[dict[str, Any]],
     click: str = "",
 ) -> list[dict[str, Any]]:
     """Messages des nouveautés : au plus :data:`MAX_SINGLE` individuels, le reste résumé."""
     items: list[dict[str, Any]] = [alert_message(topic, a, click) for a in alerts]
-    items += [filing_message(topic, f) for f in filings]
+    items += [deal_message(topic, d) for d in deals]
     if len(items) <= MAX_SINGLE:
         return items
     rest = items[MAX_SINGLE - 1 :]

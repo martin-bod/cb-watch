@@ -1,26 +1,35 @@
 # cb-watch
 
-Une web app pour iPhone, sobre, qui fait le point sur le marché chaque jour, avec un accent sur les obligations convertibles (CB) :
+Une web app pour iPhone, sobre, en trois onglets.
 
+**Marché** (onglet principal)
 - **Alertes** : seulement ce qui mérite l'attention.
   - Un indice bouge de plus de 2 %, ou le VIX dépasse 25.
-  - Le seuil de soft call d'une CB suivie est proche ou franchi.
-  - La conversion contingente s'ouvre.
+  - Le seuil de soft call d'une CB suivie est proche ou franchi, ou sa conversion contingente s'ouvre.
   - Un put, l'ouverture d'un call ou la maturité arrive dans moins de 90 jours.
-  - Le sous-jacent bouge de plus de 5 %.
-  - Une CB est chère ou bon marché contre le modèle.
-- **Marchés** : une dizaine de lignes.
-  - S&P 500, Nasdaq 100, Euro Stoxx 50, VIX, EUR/USD, Bitcoin, HYG.
-  - Taux US 2 ans et 10 ans (courbe officielle du Trésor) et taux EUR 10 ans AAA (courbe BCE).
+  - Le sous-jacent d'une CB suivie bouge de plus de 5 %.
+- **Marchés** : S&P 500, Nasdaq 100, Euro Stoxx 50, VIX, EUR/USD, Bitcoin, or, Brent, HYG ; taux US 2 et 10 ans et pente 2-10 ans (courbe officielle du Trésor) ; taux EUR 10 ans AAA (courbe BCE).
+- **À la une — macro** : cinq grands titres du jour, uniquement de sources reconnues (Reuters, Bloomberg, FT, WSJ, CNBC, AP, Les Echos…).
+
+**Portefeuille**
+- Tu saisis le ticker (avec autocomplétion sur environ 580 actions : S&P 500, CAC 40, Euro Stoxx 50), la quantité et le prix de revient unitaire.
+- L'app calcule la valeur, la plus- ou moins-value latente et la variation du jour, par ligne et pour le total en euros, au change du jour.
+- Un nouvel achat sur une ligne existante recalcule le PRU.
+- **Tes positions ne quittent jamais le téléphone** : elles sont gardées dans le stockage de l'app, et seuls les cours sont publiés.
+
+**CB**
+- **Opérations sur convertibles** : émissions annoncées ou placées, remboursements anticipés, rachats et échanges, filtrables. Chaque fiche donne :
+  - l'entreprise et un **court pitch** : le paragraphe « About » du communiqué officiel, sinon la description Yahoo Finance ;
+  - le secteur et la capitalisation ;
+  - les **modalités** lisibles : montant, coupon, échéance, prime, prix de conversion ;
+  - des **liens** : communiqué officiel, dépôt auprès du régulateur (SEC), articles de presse, site de l'entreprise.
+
+  Sources : la presse (Google News, en anglais et en français, ce qui couvre aussi l'Europe et l'Asie) et, avec `SEC_USER_AGENT`, les 8-K déposés à la SEC.
+
+  Les petites opérations sont écartées : capitalisation sous 500 M$, ou montant sous 100 M$ quand l'émetteur est inconnu.
 - **Mes CB** : pour chaque obligation de la bibliothèque `cbresearch`, le cours frais du sous-jacent, le prix modèle TF, la parité, la prime, le delta et la prochaine échéance contractuelle.
-- **Veille CB** : les annonces de convertibles déposées à la SEC (8-K) ces trois derniers jours.
-  - Émissions annoncées ou placées.
-  - Remboursements anticipés.
-  - Rachats et échanges.
 
-  Les émetteurs suivis apparaissent en tête.
-
-Les nouveautés importantes arrivent en **notification push** par l'app gratuite **ntfy**. Un **widget** d'écran d'accueil est possible avec l'app gratuite **Scriptable**. Il n'y a pas d'app native, donc aucun compte développeur Apple n'est nécessaire.
+Les nouveautés importantes arrivent en **notification push** par l'app gratuite **ntfy** : nouvelles alertes, nouvelles émissions, placements et remboursements de CB. Un **widget** d'écran d'accueil est possible avec l'app gratuite **Scriptable**. Il n'y a pas d'app native, donc aucun compte développeur Apple n'est nécessaire.
 
 ```
 python -m cbwatch run      →  site/data/brief.json  →  la web app (site/) le lit
@@ -43,10 +52,10 @@ python -m cbwatch serve            # affiche l'adresse à ouvrir depuis l'iPhone
 
 Ce mode local sert à tester. L'app ne fonctionne que si le Mac est allumé et sur le même réseau. Pour l'avoir partout, voir l'étape 4.
 
-Si l'environnement est à recréer :
+Si l'environnement est à recréer, garde-le **hors du dossier Documents** : la synchronisation iCloud y cache les fichiers `.pth`, que Python 3.14 ignore alors (« No module named cbwatch »). `.venv` est un lien vers `~/venvs/cb-watch`, comme pour cbresearch.
 
 ```bash
-python3.14 -m venv .venv
+python3.14 -m venv ~/venvs/cb-watch && ln -sfn ~/venvs/cb-watch .venv
 .venv/bin/pip install -e "../CONVERTIBLE_BOND_RESEARCH[market]" -e ".[dev]"
 ```
 
@@ -112,6 +121,16 @@ Le workflow récupère `cbresearch` depuis le dépôt public `martin-bod/Convert
 
 Le widget affiche cinq marchés et l'alerte la plus importante. Un toucher ouvre l'app.
 
+## Portefeuille : sauvegarde
+
+Les positions sont gardées dans le stockage de l'app installée sur l'écran d'accueil, qui est séparé de celui de Safari. Saisis-les donc dans l'app installée.
+
+Pour ne rien perdre, par exemple en cas de réinstallation ou de changement de téléphone, touche **Exporter** et colle le texte copié dans Notes. **Importer** restaure une sauvegarde.
+
+Une action absente de l'univers (une valeur suisse, britannique ou canadienne, par exemple) s'ajoute dans `config.toml`, section `[portfolio]`, clé `extra`, avec son symbole Yahoo : `"NESN.SW"`, `"SHOP.TO"`. Ces cours deviennent publics avec le brief. Les quantités et prix de revient ne le deviennent jamais.
+
+La liste des indices se régénère avec `scripts/build_universe.py`, à partir des pages Wikipedia des indices (voir l'en-tête du script).
+
 ## Réglages (`config.toml`)
 
 - `[[markets]]` : les lignes du tableau. Elles sont de trois sortes :
@@ -121,7 +140,9 @@ Le widget affiche cinq marchés et l'alerte la plus importante. Un toucher ouvre
 - `[[bonds]]` : les CB suivies, par identifiant de `library/terms` dans cbresearch.
   - `market_price` (facultatif) est le prix clean observé. Il active le verdict cher ou bon marché.
 - `[alerts]` : les seuils.
-- `[edgar]` : la fenêtre de recherche et le nombre maximal d'annonces.
+- `[edgar]` : la fenêtre de recherche et le nombre maximal d'annonces SEC.
+- `[news]` : la veille presse (fenêtre, capitalisation et montant minimaux, nombre de fiches) et le nombre de titres macro.
+- `[portfolio]` : l'univers d'actions et les tickers ajoutés.
 
 ## Limites
 
@@ -129,6 +150,9 @@ Le widget affiche cinq marchés et l'alerte la plus importante. Un toucher ouvre
   - Seul le cours de l'action est rafraîchi. La volatilité, les taux et le spread de crédit viennent du **dernier snapshot** sauvegardé dans cbresearch.
   - Pour les mettre à jour, télécharge un nouveau snapshot dans la GUI cbresearch, puis pousse-le.
 - Les données Yahoo Finance sont gratuites, sans garantie et parfois en retard.
+- Les cours du portefeuille sont ceux du dernier calcul (7 h 15 et 22 h 30), pas du temps réel. Le total en euros convertit aussi le prix de revient au change du jour : la performance affichée ne contient donc pas l'effet de change.
+- Les flux Google News sont réservés à un usage de lecteur personnel : l'app n'en reprend que les titres et les liens.
+- La veille presse repose sur des mots-clés et des titres : une opération peut manquer, ou un titre être mal classé. Les liens permettent de vérifier.
 - Les heures du cron sont en UTC. GitHub peut décaler un lancement de quelques minutes.
 
 ## Développement
@@ -144,7 +168,11 @@ python scripts/make_icons.py      # régénère les icônes
 | `markets.py` | tableau des marchés (yfinance, Trésor US, BCE) |
 | `holdings.py` | valorisation des CB suivies (cbresearch) |
 | `alerts.py` | règles d'alerte (fonctions pures) |
-| `edgar.py` | recherche plein texte EDGAR |
+| `edgar.py` | recherche plein texte EDGAR et lecture des communiqués |
+| `news.py` | presse : opérations CB et titres macro (Google News) |
+| `companies.py` | fiche courte d'un émetteur (Yahoo Finance) |
+| `deals.py` | fiches des opérations CB (SEC et presse réunies) |
+| `portfolio.py` | cours publiés pour l'onglet Portefeuille |
 | `state.py` | ce qui a déjà été notifié |
 | `notify.py` | messages ntfy |
 | `brief.py` | assemblage du brief |

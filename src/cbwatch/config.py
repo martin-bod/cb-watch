@@ -45,6 +45,18 @@ class Thresholds:
 
 
 @dataclass(frozen=True, slots=True)
+class NewsSettings:
+    """Veille presse (Google News) et titres macro."""
+
+    enabled: bool = True
+    lookback_days: int = 3
+    min_market_cap_usd: float = 5e8
+    min_amount_usd_m: float = 100.0
+    max_deals: int = 30
+    macro_headlines: int = 5
+
+
+@dataclass(frozen=True, slots=True)
 class Config:
     """Configuration complète."""
 
@@ -55,6 +67,9 @@ class Config:
     alerts: Thresholds = field(default_factory=Thresholds)
     edgar_lookback_days: int = 3
     edgar_max_items: int = 25
+    news: NewsSettings = field(default_factory=NewsSettings)
+    universe: Path = PROJECT / "data" / "universe.csv"
+    portfolio_extra: list[str] = field(default_factory=list)
 
     @property
     def library(self) -> Path:
@@ -76,6 +91,10 @@ def parse_config(raw: dict[str, Any], base: Path) -> Config:
     if not root.is_absolute():
         root = (base / root).resolve()
     edgar = raw.get("edgar", {})
+    portfolio = raw.get("portfolio", {})
+    universe = Path(portfolio.get("universe", "data/universe.csv"))
+    if not universe.is_absolute():
+        universe = (base / universe).resolve()
     return Config(
         cbresearch_root=root,
         site_url=str(os.environ.get("CBWATCH_SITE_URL") or raw.get("site_url", "")),
@@ -84,6 +103,9 @@ def parse_config(raw: dict[str, Any], base: Path) -> Config:
         alerts=Thresholds(**raw.get("alerts", {})),
         edgar_lookback_days=int(edgar.get("lookback_days", 3)),
         edgar_max_items=int(edgar.get("max_items", 25)),
+        news=NewsSettings(**raw.get("news", {})),
+        universe=universe,
+        portfolio_extra=[str(t) for t in portfolio.get("extra", [])],
     )
 
 

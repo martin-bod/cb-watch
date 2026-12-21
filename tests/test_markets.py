@@ -48,3 +48,26 @@ def test_market_rows_keep_order_and_survive_source_failure() -> None:
     assert [r["name"] for r in rows] == ["US 10 ans", "S&P 500"]
     assert rows[0]["value"] is None and rows[1]["change_pct"] == 100.0
     assert errors and "hors ligne" in errors[0]
+
+
+def test_slope_row_in_basis_points(monkeypatch: "object") -> None:
+    import cbwatch.markets as m
+
+    days = iter(
+        [
+            (date(2026, 12, 18), {"2 Yr": 4.0, "10 Yr": 4.3}),
+            (date(2026, 12, 17), {"2 Yr": 4.1, "10 Yr": 4.3}),
+        ]
+    )
+
+    import cbresearch.market.rate_curves as rc
+
+    original = rc.treasury_par_yields
+    rc.treasury_par_yields = lambda on: next(days)  # type: ignore[assignment]
+    try:
+        (row,) = m.treasury_rows(
+            [MarketSpec("Pente", "ust", tenor="10 Yr-2 Yr")], date(2026, 12, 21)
+        )
+    finally:
+        rc.treasury_par_yields = original
+    assert row["unit"] == "bp" and row["value"] == 30.0 and row["change_bp"] == 10.0

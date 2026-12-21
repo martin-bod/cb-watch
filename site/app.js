@@ -1,17 +1,36 @@
 // cb-watch : affiche site/data/brief.json produit par `python -m cbwatch run`.
+// Trois onglets : Marché (veille et macro), Portefeuille (positions gardées sur ce
+// téléphone uniquement), CB (opérations sur convertibles et CB suivies).
 "use strict";
 
 const LEVEL_LABEL = { high: "Important", warn: "À surveiller", info: "Info" };
 const LEVEL_ICON = { high: "▲", warn: "●", info: "i" };
+const TITLES = { market: "Marché", portfolio: "Portefeuille", cb: "Convertibles" };
+const STORE = "cbwatch.positions.v1";
+const FILTERS = [
+  ["all", "Tout"],
+  ["issue", "Émissions"],
+  ["redemption", "Remboursements"],
+  ["repurchase", "Rachats"],
+  ["tracked", "Mes émetteurs"],
+];
 
+let brief = null;
+let dealFilter = "all";
+
+// ---------------------------------------------------------------- utilitaires
+
+const $ = (id) => document.getElementById(id);
 const esc = (v) =>
   String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-
+const safeUrl = (u) => (/^https:\/\//i.test(String(u || "")) ? esc(u) : "#");
 const fmt = (v, d = 2) =>
-  v == null || Number.isNaN(v) ? "—" : Number(v).toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
+  v == null || Number.isNaN(Number(v))
+    ? "—"
+    : Number(v).toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
 
 function signed(v, d, suffix) {
-  if (v == null) return { text: "—", cls: "flat" };
+  if (v == null || Number.isNaN(v)) return { text: "—", cls: "flat" };
   const cls = v > 0 ? "up" : v < 0 ? "down" : "flat";
   const arrow = v > 0 ? "▲ " : v < 0 ? "▼ " : "";
   return { text: arrow + (v > 0 ? "+" : "") + fmt(v, d) + suffix, cls };
@@ -26,8 +45,27 @@ function ago(iso) {
   return `il y a ${Math.round(h / 24)} j`;
 }
 
+const shortDate = (iso) =>
+  iso ? new Date(iso.length <= 10 ? `${iso}T12:00:00Z` : iso).toLocaleDateString("fr-FR", { day: "numeric", month: "short" }) : "";
+
+const money = (v, cur) => `${fmt(v, 2)} ${cur === "EUR" ? "€" : cur === "USD" ? "$" : cur}`;
+
+// ------------------------------------------------------------------- onglets
+
+function showTab(name) {
+  if (!TITLES[name]) name = "market";
+  for (const t of Object.keys(TITLES)) $(`tab-${t}`).hidden = t !== name;
+  document.querySelectorAll(".tabbar a").forEach((a) => a.classList.toggle("active", a.dataset.tab === name));
+  $("page-title").textContent = TITLES[name];
+  window.scrollTo(0, 0);
+}
+
+window.addEventListener("hashchange", () => showTab(location.hash.slice(1)));
+
+// --------------------------------------------------------------- onglet Marché
+
 function renderAlerts(alerts) {
-  const box = document.getElementById("alerts");
+  const box = $("alerts");
   if (!alerts.length) {
     box.innerHTML = '<p class="calm">Rien à signaler.</p>';
     return;
@@ -45,21 +83,115 @@ function renderAlerts(alerts) {
 }
 
 function renderMarkets(rows) {
-  document.getElementById("markets").innerHTML = rows
+  $("markets").innerHTML = rows
     .map((m) => {
       if (m.value == null) {
         return `<div class="row"><span>${esc(m.name)}</span><span class="value muted">—</span><span class="chg flat">${esc(m.error || "")}</span></div>`;
       }
-      const isRate = m.unit === "%";
-      const value = fmt(m.value, isRate ? 2 : m.decimals ?? 2) + (isRate ? " %" : "");
-      const chg = isRate ? signed(m.change_bp, 0, " bp") : signed(m.change_pct, 2, " %");
+      let value, chg;
+      if (m.unit === "%") {
+        value = `${fmt(m.value, 2)} %`;
+        chg = signed(m.change_bp, 0, " bp");
+      } else if (m.unit === "bp") {
+        value = `${fmt(m.value, 0)} bp`;
+        chg = signed(m.change_bp, 0, " bp");
+      } else {
+        value = fmt(m.value, m.decimals ?? 2);
+        chg = signed(m.change_pct, 2, " %");
+      }
       return `<div class="row"><span>${esc(m.name)}</span><span class="value">${value}</span><span class="chg ${chg.cls}">${chg.text}</span></div>`;
     })
     .join("");
 }
 
+function renderHeadlines(items) {
+  const box = $("headlines");
+  if (!items.length) {
+    box.innerHTML = '<div class="empty">Pas de titre macro disponible.</div>';
+    return;
+  }
+  box.innerHTML = items
+    .map(
+      (h) => `<a class="headline" href="${safeUrl(h.url)}" target="_blank" rel="noopener">
+        <div>${esc(h.title)}</div>
+        <div class="meta">${esc(h.source)} · ${esc(shortDate(h.published))}</div>
+      </a>`
+    )
+    .join("");
+}
+
+function renderErrors(errors) {
+  $("errors-box").hidden = !errors.length;
+  $("errors").innerHTML = errors.map((e) => `<li>${esc(e)}</li>`).join("");
+}
+
+// ---------------------------------------------------------------- onglet CB
+
+function renderFilters() {
+  $("filters").innerHTML = FILTERS.map(
+    ([key, label]) => `<button type="button" data-f="${key}" class="${key === dealFilter ? "on" : ""}">${label}</button>`
+  ).join("");
+  $("filters").querySelectorAll("button").forEach((b) =>
+    b.addEventListener("click", () => {
+      dealFilter = b.dataset.f;
+      renderFilters();
+      renderDeals(brief ? brief.deals || [] : [], brief ? brief.edgar : "");
+    })
+  );
+}
+
+function keepDeal(d) {
+  if (dealFilter === "all") return true;
+  if (dealFilter === "issue") return d.category === "offering" || d.category === "pricing";
+  if (dealFilter === "tracked") return d.tracked;
+  return d.category === dealFilter;
+}
+
+function capText(v) {
+  if (v == null) return "";
+  return v >= 1e9 ? `capitalisation ≈ ${fmt(v / 1e9, 1)} Md$` : `capitalisation ≈ ${fmt(v / 1e6, 0)} M$`;
+}
+
+const TERM_LABEL = { amount: "", coupon: "coupon ", maturity: "échéance ", premium: "prime ", conversion_price: "conversion " };
+
+function renderDeals(deals, edgarStatus) {
+  const box = $("deals");
+  const shown = deals.filter(keepDeal);
+  let html = shown
+    .map((d) => {
+      const terms = Object.entries(d.terms || {})
+        .filter(([, v]) => v)
+        .map(([k, v]) => `<span>${esc((TERM_LABEL[k] ?? "") + v)}</span>`)
+        .join("");
+      const facts = [d.sector, capText(d.market_cap_usd), d.source === "SEC" ? "source : SEC" : ""].filter(Boolean).join(" · ");
+      const links = (d.links || [])
+        .map((l) => `<a href="${safeUrl(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`)
+        .join("");
+      return `<article class="deal">
+        <div class="who">
+          <span class="company">${esc(d.company)}${d.ticker ? ` <span class="muted small">${esc(d.ticker)}</span>` : ""}</span>
+          <span class="date">${esc(shortDate(d.date))}</span>
+        </div>
+        <div><span class="tag cat-${esc(d.category)}">${esc(d.label)}</span>${d.new ? '<span class="tag new">Nouveau</span>' : ""}${
+          d.tracked ? '<span class="tag">Émetteur suivi</span>' : ""
+        }</div>
+        <div class="title">${esc(d.title)}</div>
+        ${terms ? `<div class="terms">${terms}</div>` : ""}
+        ${d.pitch ? `<div class="pitch">${esc(d.pitch)}</div>` : ""}
+        ${facts ? `<div class="facts">${esc(facts)}</div>` : ""}
+        <div class="links">${links}</div>
+      </article>`;
+    })
+    .join("");
+  if (!shown.length) html = '<p class="calm">Aucune opération dans ce filtre ces derniers jours.</p>';
+  if (edgarStatus && edgarStatus !== "ok") {
+    html += `<p class="hint">Dépôts SEC : ${esc(edgarStatus)}. Les opérations viennent de la presse.</p>`;
+  }
+  box.innerHTML = html;
+}
+
 function renderBonds(bonds) {
-  const box = document.getElementById("bonds");
+  const box = $("bonds");
   if (!bonds.length) {
     box.innerHTML = '<p class="calm">Aucune CB suivie (config.toml).</p>';
     return;
@@ -104,55 +236,229 @@ function renderBonds(bonds) {
   });
 }
 
-function renderFilings(filings, status) {
-  const box = document.getElementById("filings");
-  if (status !== "ok") {
-    box.innerHTML = `<div class="empty">Veille ${esc(status)}.</div>`;
-    return;
+// --------------------------------------------------------- onglet Portefeuille
+
+function loadPositions() {
+  try {
+    const raw = JSON.parse(localStorage.getItem(STORE) || "[]");
+    return Array.isArray(raw) ? raw.filter((p) => p && p.t && p.q > 0 && p.c >= 0) : [];
+  } catch {
+    return [];
   }
-  if (!filings.length) {
-    box.innerHTML = '<div class="empty">Aucune annonce de convertible ces derniers jours.</div>';
-    return;
-  }
-  box.innerHTML = filings
-    .map(
-      (f) => `<a class="filing" href="${esc(f.url)}" target="_blank" rel="noopener">
-        <div>${f.new ? '<span class="tag new">Nouveau</span>' : ""}<span class="tag">${esc(f.label)}</span>${esc(f.company)}${f.ticker ? ` (${esc(f.ticker)})` : ""}</div>
-        <div class="meta">${esc(f.form)} · ${esc(f.filed)}${f.tracked ? ' · <span class="tracked">émetteur suivi</span>' : ""}</div>
-      </a>`
-    )
+}
+
+function savePositions(list) {
+  localStorage.setItem(STORE, JSON.stringify(list));
+}
+
+function quoteMap() {
+  const out = {};
+  for (const [sym, name, cur, last, prev, day] of (brief && brief.quotes) || []) out[sym] = { sym, name, cur, last, prev, day };
+  return out;
+}
+
+/** Ticker saisi → symbole de l'univers (ticker exact, ou « TICKER — Nom » choisi dans la liste, ou nom). */
+function resolveTicker(text, quotes) {
+  const raw = text.trim();
+  if (!raw) return "";
+  const head = raw.split(" — ")[0].trim().toUpperCase();
+  if (quotes[head]) return head;
+  const lower = raw.toLowerCase();
+  const byName = Object.values(quotes).find((q) => q.name.toLowerCase() === lower);
+  return byName ? byName.sym : head;
+}
+
+function renderPortfolio() {
+  const quotes = quoteMap();
+  const fx = (brief && brief.fx_to_eur) || { EUR: 1 };
+  const positions = loadPositions();
+  let value = 0, cost = 0, dayMove = 0, missing = 0;
+  const rows = positions.map((p) => {
+    const q = quotes[p.t];
+    if (!q) {
+      missing += 1;
+      return { p, q: null };
+    }
+    const rate = fx[q.cur];
+    const v = p.q * q.last;
+    const c = p.q * p.c;
+    const day = q.prev ? p.q * (q.last - q.prev) : 0;
+    if (rate != null) {
+      value += v * rate;
+      cost += c * rate;
+      dayMove += day * rate;
+    } else missing += 1;
+    return { p, q, v, c, day, rate, valueEur: rate != null ? v * rate : null };
+  });
+  rows.sort((a, b) => (b.valueEur ?? -1) - (a.valueEur ?? -1));
+
+  const pnl = value - cost;
+  const pnlPct = cost > 0 ? (100 * pnl) / cost : null;
+  const dayPct = value - dayMove > 0 ? (100 * dayMove) / (value - dayMove) : null;
+  const sp = signed(pnl, 2, " €"), spp = signed(pnlPct, 2, " %"), sd = signed(dayMove, 2, " €"), sdp = signed(dayPct, 2, " %");
+  $("ptf-summary").innerHTML = positions.length
+    ? `<div class="k">Valeur du portefeuille</div>
+       <div class="big">${fmt(value, 2)} €</div>
+       <div class="grid2">
+         <div><div class="k">Plus/moins-value latente</div><div class="v ${sp.cls}">${sp.text}</div><div class="${spp.cls}">${spp.text}</div></div>
+         <div><div class="k">Variation du jour</div><div class="v ${sd.cls}">${sd.text}</div><div class="${sdp.cls}">${sdp.text}</div></div>
+       </div>
+       <div class="k" style="margin-top:8px">Investi : ${fmt(cost, 2)} € · ${positions.length} ligne(s)${missing ? ` · ${missing} sans cours` : ""}</div>`
+    : '<div class="k">Aucune position. Ajoute ta première ligne ci-dessous.</div>';
+
+  $("positions").innerHTML = rows.length
+    ? rows
+        .map(({ p, q, v, c, day, valueEur }) => {
+          if (!q) {
+            return `<div class="pos" data-t="${esc(p.t)}"><div class="l1"><span class="t">${esc(p.t)}</span><span>${fmt(p.q, 0)} × PRU ${fmt(p.c)}</span></div>
+              <div class="l2"><span class="warn">Cours non publié : ajoute « ${esc(p.t)} » dans [portfolio] extra de config.toml</span></div></div>`;
+          }
+          const perf = signed(c > 0 ? (100 * (v - c)) / c : null, 2, " %");
+          const pl = signed(v - c, 2, q.cur === "EUR" ? " €" : ` ${q.cur}`);
+          const d = signed(q.prev ? (100 * (q.last / q.prev - 1)) : null, 2, " %");
+          const weight = value > 0 && valueEur != null ? ` · ${fmt((100 * valueEur) / value, 1)} % du ptf` : "";
+          return `<div class="pos" data-t="${esc(p.t)}">
+            <div class="l1"><span class="t">${esc(q.name)} <span class="muted small">${esc(p.t)}</span></span><span>${valueEur != null ? fmt(valueEur, 0) + " €" : money(v, q.cur)}</span></div>
+            <div class="l2"><span>${fmt(p.q, p.q % 1 ? 2 : 0)} × ${money(q.last, q.cur)} (PRU ${fmt(p.c)})${weight}</span><span class="${perf.cls}">${perf.text}</span></div>
+            <div class="l2"><span>P/L ${esc(pl.text)} · jour <span class="${d.cls}">${d.text}</span></span><span>${esc(shortDate(q.day))}</span></div>
+          </div>`;
+        })
+        .join("")
+    : "";
+
+  $("positions").querySelectorAll(".pos").forEach((el) =>
+    el.addEventListener("click", () => {
+      const p = loadPositions().find((x) => x.t === el.dataset.t);
+      if (!p) return;
+      $("f-ticker").value = p.t;
+      $("f-qty").value = p.q;
+      $("f-cost").value = p.c;
+      $("f-replace").checked = true;
+      updateHint();
+      const del = confirm(`Position ${p.t} chargée dans le formulaire pour la modifier.\n\nLa supprimer plutôt ?`);
+      if (del) {
+        savePositions(loadPositions().filter((x) => x.t !== p.t));
+        $("ptf-form").reset();
+        renderPortfolio();
+      } else {
+        $("ptf-form").scrollIntoView({ behavior: "smooth" });
+      }
+    })
+  );
+}
+
+function fillUniverse() {
+  const quotes = quoteMap();
+  $("universe").innerHTML = Object.values(quotes)
+    .sort((a, b) => a.name.localeCompare(b.name))
+    .map((q) => `<option value="${esc(q.sym)} — ${esc(q.name)}"></option>`)
     .join("");
 }
 
-function renderErrors(errors) {
-  const box = document.getElementById("errors-box");
-  box.hidden = !errors.length;
-  document.getElementById("errors").innerHTML = errors.map((e) => `<li>${esc(e)}</li>`).join("");
+function updateHint() {
+  const quotes = quoteMap();
+  const sym = resolveTicker($("f-ticker").value, quotes);
+  const q = quotes[sym];
+  $("f-hint").textContent = !sym
+    ? ""
+    : q
+      ? `${q.name} · dernier cours ${money(q.last, q.cur)} (${shortDate(q.day)}) · prix de revient en ${q.cur}`
+      : `« ${sym} » n'est pas dans l'univers publié : la ligne sera gardée mais sans cours (à ajouter dans config.toml).`;
 }
 
+$("f-ticker").addEventListener("input", updateHint);
+
+$("ptf-form").addEventListener("submit", (e) => {
+  e.preventDefault();
+  const quotes = quoteMap();
+  const t = resolveTicker($("f-ticker").value, quotes);
+  const q = Number($("f-qty").value);
+  const c = Number($("f-cost").value);
+  if (!t || !(q > 0) || !(c >= 0)) return;
+  const list = loadPositions();
+  const old = list.find((x) => x.t === t);
+  if (old && !$("f-replace").checked) {
+    const total = old.q + q;
+    old.c = (old.q * old.c + q * c) / total; // PRU pondéré
+    old.q = total;
+  } else if (old) {
+    old.q = q;
+    old.c = c;
+  } else list.push({ t, q, c });
+  savePositions(list);
+  $("ptf-form").reset();
+  $("f-hint").textContent = `${t} enregistré.`;
+  renderPortfolio();
+});
+
+$("ptf-export").addEventListener("click", async () => {
+  const text = JSON.stringify(loadPositions());
+  const io = $("ptf-io");
+  io.hidden = false;
+  io.value = text;
+  io.select();
+  try {
+    await navigator.clipboard.writeText(text);
+    $("f-hint").textContent = "Sauvegarde copiée dans le presse-papiers (colle-la dans Notes, par exemple).";
+  } catch {
+    $("f-hint").textContent = "Copie la sauvegarde affichée ci-dessous.";
+  }
+});
+
+$("ptf-import").addEventListener("click", () => {
+  const io = $("ptf-io");
+  if (io.hidden || !io.value.trim()) {
+    io.hidden = false;
+    io.value = "";
+    io.focus();
+    return;
+  }
+  try {
+    const list = JSON.parse(io.value);
+    if (!Array.isArray(list)) throw new Error("format");
+    const clean = list
+      .filter((p) => p && typeof p.t === "string" && Number(p.q) > 0 && Number(p.c) >= 0)
+      .map((p) => ({ t: p.t.toUpperCase(), q: Number(p.q), c: Number(p.c) }));
+    if (!confirm(`Remplacer tes positions par les ${clean.length} ligne(s) importée(s) ?`)) return;
+    savePositions(clean);
+    io.hidden = true;
+    renderPortfolio();
+  } catch {
+    alert("Sauvegarde illisible : colle le texte exporté tel quel.");
+  }
+});
+
+// ------------------------------------------------------------------ chargement
+
 async function load() {
-  const btn = document.getElementById("refresh");
+  const btn = $("refresh");
   btn.classList.add("spin");
   try {
     const resp = await fetch(`data/brief.json?t=${Date.now()}`, { cache: "no-store" });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const b = await resp.json();
-    document.getElementById("stamp").textContent = `Mis à jour ${ago(b.generated)} · ${new Date(b.generated).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}`;
-    renderAlerts(b.alerts || []);
-    renderMarkets(b.markets || []);
-    renderBonds(b.bonds || []);
-    renderFilings(b.filings || [], b.edgar || "indisponible");
-    renderErrors(b.errors || []);
+    brief = await resp.json();
+    $("stamp").textContent = `Mis à jour ${ago(brief.generated)} · ${new Date(brief.generated).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}`;
+    renderAlerts(brief.alerts || []);
+    renderMarkets(brief.markets || []);
+    renderHeadlines(brief.headlines || []);
+    renderErrors(brief.errors || []);
+    renderFilters();
+    renderDeals(brief.deals || [], brief.edgar || "");
+    renderBonds(brief.bonds || []);
+    fillUniverse();
+    renderPortfolio();
   } catch (err) {
-    document.getElementById("stamp").textContent = `Brief introuvable (${err.message})`;
+    $("stamp").textContent = `Brief introuvable (${err.message})`;
+    renderPortfolio();
   } finally {
     btn.classList.remove("spin");
   }
 }
 
-document.getElementById("refresh").addEventListener("click", load);
+$("refresh").addEventListener("click", load);
 document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && load());
 if ("serviceWorker" in navigator && window.isSecureContext) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
 }
+showTab(location.hash.slice(1));
 load();
