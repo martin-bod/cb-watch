@@ -24,7 +24,7 @@ def make_sources(
             Alert(f"softcall-crossed:{spec.id}", "high", "t", "b")
         ]
 
-    def filings(*_: Any) -> list[Filing]:
+    def filings(*_: Any, **__: Any) -> list[Filing]:
         return [
             Filing("A1", "pricing", "Émission placée", "Ex", "EX", "9", "8-K", "2026-12-19", "u"),
             Filing("A2", "repurchase", "Rachat", "Ex", "EX", "9", "8-K", "2026-12-19", "u"),

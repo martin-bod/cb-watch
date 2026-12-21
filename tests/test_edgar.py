@@ -57,8 +57,35 @@ def test_search_builds_queries_and_merges(edgar_payload: dict[str, Any]) -> None
     assert q["forms"] == ["8-K"] and q["startdt"] == ["2026-12-18"] and q["enddt"] == ["2026-12-21"]
 
 
+def test_one_failing_query_does_not_stop_the_others(edgar_payload: dict[str, Any]) -> None:
+    import io
+    import urllib.error
+    from email.message import Message
+
+    calls: list[str] = []
+
+    def fetch(url: str) -> bytes:
+        calls.append(url)
+        if len(calls) == 1:
+            raise urllib.error.HTTPError(
+                url, 500, "Internal Server Error", Message(), io.BytesIO(b"<h1>Oops</h1>")
+            )
+        return json.dumps(edgar_payload).encode()
+
+    errors: list[str] = []
+    out = edgar.search("x", date(2026, 12, 21), 3, fetch=fetch, errors=errors)
+    assert len(out) == 3 and len(calls) == len(edgar.QUERIES)
+    assert len(errors) == 1 and "pricing" in errors[0] and "HTTP 500 (Oops)" in errors[0]
+
+    def always_fail(url: str) -> bytes:
+        raise OSError("hors ligne")
+
+    with pytest.raises(RuntimeError, match="toutes les requêtes"):
+        edgar.search("x", date(2026, 12, 21), 3, fetch=always_fail)
+
+
 def test_search_detects_sec_refusal() -> None:
-    with pytest.raises(RuntimeError, match="SEC_USER_AGENT"):
+    with pytest.raises(PermissionError, match="SEC_USER_AGENT"):
         edgar.search(
             "x", date(2026, 12, 21), 3, fetch=lambda _: b"<html>Undeclared Automated Tool</html>"
         )

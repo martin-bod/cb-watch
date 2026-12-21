@@ -176,6 +176,7 @@ def build(
                 cfg.edgar_lookback_days,
                 tracked_ciks(cfg),
                 cfg.edgar_max_items,
+                errors=errors,
             )
             edgar_status = "ok"
         except Exception as exc:

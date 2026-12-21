@@ -10,6 +10,7 @@ import html
 import json
 import re
 import time
+import urllib.error
 import urllib.parse
 from collections.abc import Callable, Iterable, Mapping
 from dataclasses import asdict, dataclass
@@ -146,6 +147,20 @@ def merge(groups: Iterable[list[Filing]], limit: int) -> list[Filing]:
 Fetcher = Callable[[str], bytes]
 
 
+def describe(exc: Exception) -> str:
+    """Message d'erreur lisible ; pour une erreur HTTP, le code et le début de la réponse."""
+    if isinstance(exc, urllib.error.HTTPError):
+        try:
+            body = exc.read()[:400].decode("utf-8", "replace")
+        except Exception:
+            body = ""
+        finally:
+            exc.close()
+        body = " ".join(re.sub(r"<[^>]+>", " ", body).split())[:200]
+        return f"HTTP {exc.code}" + (f" ({body})" if body else "")
+    return str(exc)
+
+
 def search(
     user_agent: str,
     today: date,
@@ -153,8 +168,13 @@ def search(
     tracked_ciks: Iterable[str] = (),
     limit: int = 25,
     fetch: Fetcher | None = None,
+    errors: list[str] | None = None,
 ) -> list[Filing]:
-    """Interroge EDGAR pour chaque requête de :data:`QUERIES` et fusionne les résultats."""
+    """Interroge EDGAR pour chaque requête de :data:`QUERIES` et fusionne les résultats.
+
+    Une requête en échec est notée dans ``errors`` sans arrêter les autres ; si toutes
+    échouent (ou si la SEC refuse l'identification), une erreur est levée.
+    """
     from cbwatch import net
 
     def default_fetch(url: str) -> bytes:
@@ -164,12 +184,22 @@ def search(
     ciks = list(tracked_ciks)
     start = today - timedelta(days=lookback_days)
     groups = []
+    failures = []
     for category, query in QUERIES:
-        data = get(search_url(query, start, today))
-        if b"Undeclared Automated Tool" in data[:5000]:
-            raise RuntimeError("la SEC a refusé la requête : vérifier SEC_USER_AGENT")
-        groups.append(parse_hits(json.loads(data), category, ciks))
+        try:
+            data = get(search_url(query, start, today))
+            if b"Undeclared Automated Tool" in data[:5000]:
+                raise PermissionError("la SEC a refusé la requête : vérifier SEC_USER_AGENT")
+            groups.append(parse_hits(json.loads(data), category, ciks))
+        except PermissionError:
+            raise
+        except Exception as exc:
+            failures.append(f"EDGAR, requête {category} {query!r} : {describe(exc)}")
         time.sleep(PAUSE if fetch is None else 0)
+    if errors is not None:
+        errors.extend(failures)
+    if not groups and failures:
+        raise RuntimeError(f"toutes les requêtes ont échoué ({len(failures)})")
     return merge(groups, limit)
 
 
