@@ -1,7 +1,8 @@
 {
  "active_alerts": [
   "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
-  "stock-move:ASTS_1.625_2034:2026-12-22"
+  "stock-move:ASTS_1.625_2034:2026-12-22",
+  "stock-move:MSTR_0_2030:2026-12-22"
  ],
  "seen": [
   "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
@@ -16,7 +17,8 @@
   "press:https://news.google.com/rss/articles/CBMi8AFBVV95cUxObm5ONHYtN091anI2NTdWbEg4UXJ5NjRNS1JwYkZZaDRRaGVHMkpFZFNIU1RLdHpmajBwOXp2TWcwVU14Y3kwTnhGM3JmQ2xZQXZhNGpON2FIaWVUeUdTeElLWjZLU3duQlN3cHE3OXVocVpyeUlXaV9HU2hBR2FFOTViTVBlSW5ORndRdVBjeFRsdm9Rcl93V1RHbHJPdlo5TmZLS3FjeDZIaVFoU0NCQU1fUFJxWnZzWFpobUt0YWRYbHFiM0xxZkZnREsyWkpQSlg4eVNSTC1QZUhQVHFHaHJQV2NHX21QbEtFMTM2Q1E?oc=5",
   "press:https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFNaWlU1SjcwWEdjalBNSlA0cl9uamNINkRPbjh5eXNiMjB1aWtVUklScDJuUzFINElGTDRTTkFlS2UyQnNNdWNKekwyMkFPTlFUbDVqRTI2TnZSVE96WEpjdE8xRXEyZjBQRWxQV280SGFZMXhKb00zdDMxT0Y0Qk5xMjVUYjk2MVFBd3JzTGFwUzNrdUlSRG9BSnpfWUdtbWFV?oc=5",
   "sec:0001213900-26-131621",
-  "sec:0001552781-26-000582"
+  "sec:0001552781-26-000582",
+  "sec:0001193125-26-506831"
  ],
  "profiles": {
   "komico": {
@@ -108,6 +110,22 @@
    "sector": "Healthcare",
    "market_cap_usd": 1076743168.0,
    "website": "https://www.omeros.com"
+  },
+  "byd": {
+   "name": "Boyd Gaming Corporation",
+   "ticker": "BYD",
+   "pitch": "Boyd Gaming Corporation operates as a multi-jurisdictional gaming and hospitality company in the United States. The company operates through four segments: Las Vegas Locals, Downtown Las Vegas, Midwest & South, and Online.",
+   "sector": "Consumer Cyclical",
+   "market_cap_usd": 5369234432.0,
+   "website": "https://www.boydgaming.com"
+  },
+  "crnc": {
+   "name": "Cerence Inc.",
+   "ticker": "CRNC",
+   "pitch": "Cerence Inc. provides AI-powered assistants for the mobility/transportation market in the United States, the rest of the Americas, Germany, the rest of Europe, the Middle East, Africa, Japan, and the rest of the Asia-Pacific.",
+   "sector": "Technology",
+   "market_cap_usd": 394324512.0,
+   "website": "https://www.cerence.com"
   }
  },
  "documents": {
@@ -128,6 +146,9 @@
    "amount": "$7.5 million",
    "coupon": "9.50%",
    "maturity": "2029"
+  },
+  "0001193125-26-506831": {
+   "maturity": "2034"
   }
  }
 }
