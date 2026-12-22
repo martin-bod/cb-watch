@@ -112,6 +112,20 @@ Il enregistre l'état, publie l'app sur GitHub Pages et envoie les notifications
 
 Le workflow récupère `cbresearch` depuis le dépôt public `martin-bod/Convertible_Bonds_Research`. Il utilise donc les term sheets et les derniers snapshots **poussés** sur GitHub.
 
+GitHub ne garantit pas les horaires planifiés : un passage peut être retardé de plusieurs heures, voire sauté (22/12 : le passage du soir est parti à 2 h 49 UTC, celui du matin n'est jamais parti). La publication est réessayée une fois après une minute si l'API GitHub échoue.
+
+### Lancer un calcul depuis l'app (bouton ↻)
+
+Sans réglage, le bouton ↻ relit seulement le dernier brief publié. Avec un jeton GitHub, il lance aussi un calcul, puis guette le nouveau brief et l'affiche dès qu'il est publié (3 à 4 minutes, « calcul en cours… » sous le titre).
+
+1. Sur GitHub : **Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token**.
+   - *Repository access* : **Only select repositories** → `cb-watch`.
+   - *Permissions → Repository permissions → Actions* : **Read and write**. Rien d'autre.
+   - Une date d'expiration, par exemple un an.
+2. Dans l'app, **appui long** sur ↻, colle le jeton, valide. Un nouvel appui long, champ vide, l'efface.
+
+Le jeton reste dans le stockage de l'app sur le téléphone, comme les positions. Il ne permet que de lancer et lire les workflows de `cb-watch`. Chaque calcul envoie ses notifications, comme un passage planifié.
+
 ## 5. Widget d'écran d'accueil (Scriptable)
 
 1. Installe **Scriptable** (gratuit).

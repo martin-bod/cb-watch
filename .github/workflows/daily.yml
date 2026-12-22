@@ -68,3 +68,12 @@ jobs:
         with:
           path: cb-watch/site
       - uses: actions/deploy-pages@v4
+        id: deploy
+        continue-on-error: true   # l'API GitHub échoue parfois un instant (22/12 : « artifact metadata »)
+
+      - name: Réessayer la publication
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+
+      - uses: actions/deploy-pages@v4
+        if: steps.deploy.outcome == 'failure'

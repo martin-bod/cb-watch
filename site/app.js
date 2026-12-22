@@ -7,6 +7,10 @@ const LEVEL_LABEL = { high: "Important", warn: "À surveiller", info: "Info" };
 const LEVEL_ICON = { high: "▲", warn: "●", info: "i" };
 const TITLES = { market: "Marché", portfolio: "Portefeuille", cb: "Convertibles" };
 const STORE = "cbwatch.positions.v1";
+const TOKEN = "cbwatch.github-token.v1"; // jeton GitHub, gardé sur ce téléphone uniquement
+const REPO = "martin-bod/cb-watch";
+const RUN_WAIT_MS = 8 * 60 * 1000; // calcul (2 min) + publication (1 à 2 min), avec marge
+const POLL_MS = 20 * 1000;
 const FILTERS = [
   ["all", "Tout"],
   ["issue", "Émissions"],
@@ -17,6 +21,7 @@ const FILTERS = [
 
 let brief = null;
 let dealFilter = "all";
+let computing = false; // un calcul lancé depuis le bouton est en cours
 
 // ---------------------------------------------------------------- utilitaires
 
@@ -437,7 +442,9 @@ async function load() {
     const resp = await fetch(`data/brief.json?t=${Date.now()}`, { cache: "no-store" });
     if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
     brief = await resp.json();
-    $("stamp").textContent = `Mis à jour ${ago(brief.generated)} · ${new Date(brief.generated).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}`;
+    $("stamp").textContent =
+      `Mis à jour ${ago(brief.generated)} · ${new Date(brief.generated).toLocaleString("fr-FR", { dateStyle: "short", timeStyle: "short" })}` +
+      (computing ? " · calcul en cours…" : "");
     renderAlerts(brief.alerts || []);
     renderMarkets(brief.markets || []);
     renderHeadlines(brief.headlines || []);
@@ -451,11 +458,100 @@ async function load() {
     $("stamp").textContent = `Brief introuvable (${err.message})`;
     renderPortfolio();
   } finally {
-    btn.classList.remove("spin");
+    btn.classList.toggle("spin", computing);
   }
 }
 
-$("refresh").addEventListener("click", load);
+// ------------------------------------------------- calcul à la demande (bouton ↻)
+// Appui court : relit le brief et, si un jeton GitHub est enregistré, lance le
+// workflow de calcul puis guette le nouveau brief. Appui long : saisir le jeton.
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function dispatchRun(token) {
+  const resp = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/daily.yml/dispatches`, {
+    method: "POST",
+    headers: {
+      Accept: "application/vnd.github+json",
+      Authorization: `Bearer ${token}`,
+      "X-GitHub-Api-Version": "2022-11-28",
+    },
+    body: JSON.stringify({ ref: "main" }),
+  });
+  if (resp.status === 401) throw new Error("jeton refusé : appui long sur ↻ pour le remplacer");
+  if (resp.status === 403 || resp.status === 404) throw new Error("jeton sans droit Actions sur cb-watch");
+  if (resp.status !== 204) throw new Error(`GitHub ${resp.status}`);
+}
+
+async function refresh() {
+  await load();
+  const token = localStorage.getItem(TOKEN);
+  if (!token || computing) return;
+  const before = brief && brief.generated;
+  try {
+    await dispatchRun(token);
+  } catch (err) {
+    $("stamp").textContent += ` · calcul non lancé (${err.message})`;
+    return;
+  }
+  computing = true;
+  $("refresh").classList.add("spin");
+  $("stamp").textContent += " · calcul lancé (3 min environ)…";
+  const start = Date.now();
+  let fresh = false;
+  while (Date.now() - start < RUN_WAIT_MS) {
+    await sleep(POLL_MS);
+    await load();
+    if (brief && brief.generated !== before) {
+      fresh = true;
+      break;
+    }
+  }
+  computing = false;
+  await load();
+  if (!fresh) $("stamp").textContent += " · nouveau brief pas encore publié, réessaie plus tard";
+}
+
+function setToken() {
+  const has = Boolean(localStorage.getItem(TOKEN));
+  const text = prompt(
+    "Jeton GitHub pour lancer le calcul depuis le bouton ↻ " +
+      "(jeton à portée fine, dépôt cb-watch, Actions : lecture et écriture). " +
+      "Il reste sur ce téléphone." +
+      (has ? " Un jeton est enregistré : laisse vide pour l'effacer." : ""),
+    "",
+  );
+  if (text === null) return;
+  if (text.trim()) {
+    localStorage.setItem(TOKEN, text.trim());
+    alert("Jeton enregistré : le bouton ↻ lancera désormais un calcul.");
+  } else if (has) {
+    localStorage.removeItem(TOKEN);
+    alert("Jeton effacé : le bouton ↻ relit seulement le dernier brief.");
+  }
+}
+
+let pressTimer = null;
+let longPress = false;
+const btn = $("refresh");
+btn.addEventListener("pointerdown", () => {
+  longPress = false;
+  pressTimer = setTimeout(() => {
+    longPress = true;
+    setToken();
+  }, 700);
+});
+for (const ev of ["pointerup", "pointerleave", "pointercancel"]) {
+  btn.addEventListener(ev, () => clearTimeout(pressTimer));
+}
+btn.addEventListener("contextmenu", (e) => e.preventDefault());
+btn.addEventListener("click", () => {
+  if (longPress) {
+    longPress = false;
+    return;
+  }
+  refresh();
+});
 document.addEventListener("visibilitychange", () => document.visibilityState === "visible" && load());
 if ("serviceWorker" in navigator && window.isSecureContext) {
   navigator.serviceWorker.register("sw.js").catch(() => {});

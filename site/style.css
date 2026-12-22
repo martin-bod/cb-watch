@@ -41,6 +41,7 @@ main { padding-bottom: 12px; }
 #refresh {
   background: var(--card); color: var(--text); border: 1px solid var(--line);
   border-radius: 10px; width: 40px; height: 40px; font-size: 20px; cursor: pointer;
+  -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; touch-action: manipulation;
 }
 #refresh.spin { animation: spin 0.8s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }

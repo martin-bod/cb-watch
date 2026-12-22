@@ -1,5 +1,5 @@
 // Service worker : l'app s'ouvre hors connexion avec le dernier brief reçu.
-const CACHE = "cbwatch-v2";
+const CACHE = "cbwatch-v3";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon-192.png"];
 
 self.addEventListener("install", (e) => {
