@@ -1,7 +1,7 @@
 {
  "active_alerts": [
   "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
-  "stock-move:ASTS_1.625_2034:2026-12-21"
+  "stock-move:ASTS_1.625_2034:2026-12-22"
  ],
  "seen": [
   "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
@@ -9,7 +9,11 @@
   "press:https://news.google.com/rss/articles/CBMidkFVX3lxTE9nZFlLZmp5UzQ5SHlWWnJ4OWZHcjZWWi1wMlh4M2xxTHBkTnpnY2UtdWMwVU81UEY4X2Mza3Fuc2s2cXJSbW5GYV94VV8tZy05U01nUFBYdV9STFZ2cnFkS2stUmg5WG8yOUw5bTQ0YzNxY0plTlE?oc=5",
   "sec:0000876523-26-000117",
   "sec:0001104659-26-139388",
-  "sec:0001104659-26-139636"
+  "sec:0001104659-26-139636",
+  "press:https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWkyTVZ5Z2h3V2lHcE45WHJ0bm8wZW1vdmp2NVNrRWhQeTNzdjh4TVowellZT191NWlSaGJpc28zanFqeTcxbUNlWEJvWTNPeE04a3EtQkFHcURfaFZGXzFHM2lBTUU2dHhaQ0d2eFpvMWMyU2lPNzZPMmhsWmRoUVRRUXVtY0Y3eldZVlIzaEFleTFRY0tnX09NWkpWUHo5VktQVVVjeEZSeDhBbVVyclRoMWlwT1pZMVR0U29xVExMRVJiYlB4bw?oc=5",
+  "sec:0001104659-26-139729",
+  "press:https://news.google.com/rss/articles/CBMigAJBVV95cUxPTzNHb0hIWVVsbzhXRXpfYVlvdWp1VU9pdTdXbDBmR2lHQ3ptMThNcTRfTUtlbldudjk5YUotc29zR1lsRzJ1OExHNWE1N2JfOGM4aTBmc3JJMW9LdTJrQm9pN2dpS1NmN1J5TnJsQnlTRFZ3dTBIc1BaZndIVkt2QkxMaGdPU2ItY1Q3ejF2eXR3cnNJYVNZdnJDcWVuM1FKVUNSUXJqaElvdXpES3NzM0RPTjNzNnJhcFNoc1JDeVZ4bDFRWDRLazhDWk1XWnpDa0x5aEFKQXZrT0tmV2JfT3o2R2U1d2c0Y05SU2V6cGxKQ0E4T3FMa2J4SXpqdWRn?oc=5",
+  "press:https://news.google.com/rss/articles/CBMi8AFBVV95cUxObm5ONHYtN091anI2NTdWbEg4UXJ5NjRNS1JwYkZZaDRRaGVHMkpFZFNIU1RLdHpmajBwOXp2TWcwVU14Y3kwTnhGM3JmQ2xZQXZhNGpON2FIaWVUeUdTeElLWjZLU3duQlN3cHE3OXVocVpyeUlXaV9HU2hBR2FFOTViTVBlSW5ORndRdVBjeFRsdm9Rcl93V1RHbHJPdlo5TmZLS3FjeDZIaVFoU0NCQU1fUFJxWnZzWFpobUt0YWRYbHFiM0xxZkZnREsyWkpQSlg4eVNSTC1QZUhQVHFHaHJQV2NHX21QbEtFMTM2Q1E?oc=5"
  ],
  "profiles": {
   "komico": {
@@ -59,6 +63,31 @@
    "sector": "Financial Services",
    "market_cap_usd": 92976000.0,
    "website": ""
+  },
+  "kacq": {},
+  "amzn": {
+   "name": "Amazon.com, Inc.",
+   "ticker": "AMZN",
+   "pitch": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally.",
+   "sector": "Consumer Cyclical",
+   "market_cap_usd": 2915438166016.0,
+   "website": "https://www.amazon.com"
+  },
+  "ezcorp": {
+   "name": "EZCORP, Inc.",
+   "ticker": "EZPW",
+   "pitch": "EZCORP, Inc. provides pawn services in the United States, Mexico, other Latin America, and the Caribbean. It operates through three segments: U.S. Pawn, Latin America Pawn, and SMG.",
+   "sector": "Financial Services",
+   "market_cap_usd": 1434323840.0,
+   "website": "https://www.ezcorp.com"
+  },
+  "jcdecaux": {
+   "name": "JCDecaux SE",
+   "ticker": "DEC.PA",
+   "pitch": "JCDecaux SE operates as an outdoor advertising company worldwide. It operates through three segments: Street Furniture, Transport, and Billboard.",
+   "sector": "Communication Services",
+   "market_cap_usd": 6332379750.400001,
+   "website": "https://www.jcdecaux.com"
   }
  },
  "documents": {
@@ -72,6 +101,7 @@
   "0001104659-26-139388": {
    "title": "2.2 Initial Exercise Price; Exercise of Rights; Detachment of Rights 17"
   },
-  "0001104659-26-139636": {}
+  "0001104659-26-139636": {},
+  "0001104659-26-139729": {}
  }
 }

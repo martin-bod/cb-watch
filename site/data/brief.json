@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T21:44:13+00:00",
- "date": "2026-12-21",
+ "generated": "2026-12-22T02:50:41+00:00",
+ "date": "2026-12-22",
  "markets": [
   {
    "name": "S&P 500",
@@ -50,45 +50,45 @@
    "name": "EUR/USD",
    "kind": "yahoo",
    "symbol": "EURUSD=X",
-   "value": 1.0702,
+   "value": 1.0692,
    "decimals": 4,
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "unit": "",
-   "change": -0.0029,
-   "change_pct": -0.27
+   "change": 0.0011,
+   "change_pct": 0.1
   },
   {
    "name": "Bitcoin",
    "kind": "yahoo",
    "symbol": "BTC-USD",
-   "value": 44764.0,
+   "value": 45453.0,
    "decimals": 0,
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "unit": "",
-   "change": -1642.0,
-   "change_pct": -3.54
+   "change": -954.0,
+   "change_pct": -2.06
   },
   {
    "name": "Or",
    "kind": "yahoo",
    "symbol": "GC=F",
-   "value": 3634.0,
+   "value": 3630.0,
    "decimals": 0,
    "date": "2026-12-21",
    "unit": "",
-   "change": -44.0,
-   "change_pct": -1.19
+   "change": -48.0,
+   "change_pct": -1.32
   },
   {
    "name": "Brent",
    "kind": "yahoo",
    "symbol": "BZ=F",
-   "value": 88.73,
+   "value": 88.51,
    "decimals": 2,
    "date": "2026-12-21",
    "unit": "",
-   "change": -1.29,
-   "change_pct": -1.43
+   "change": -1.51,
+   "change_pct": -1.68
   },
   {
    "name": "High yield (HYG)",
@@ -140,50 +140,50 @@
  ],
  "headlines": [
   {
-   "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
-   "published": "2026-12-21T21:01+00:00"
+   "title": "South Korea Raises Growth, Inflation Forecasts for 2026, 2027",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3R0ODVMUUtGdHVLME9DOHQ0NjdvdkJrQktrdkVEc2xuYk5DSXZ6TWVtbjBDeGFnMEtHdUQzRWNvYllzNjNtMnNVWV9nMXA4V29lbWlfWkFoaGVaLWUxMFJzcFk1cERqZlVNcVh3VzBldTllSUdSSXB3R1VwWVJ5SHdFUTRBaTRWX19KWW1RZGVxaHRCbnpZcDFuSFg?oc=5",
+   "published": "2026-12-22T02:04+00:00"
   },
   {
-   "title": "RBNZ’s Breman Says Weak Kiwi Dollar Problematic in Inflation Fight",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdDQtOS1aQzVlWEEtVW1Vc2Yxd3pWMll0azlfZ3NfcHhNWkZzSy15ajJnZm1WaDZsUnpTMUdCRjRiSm91UDJydDQ2LVJXTm9lMmRrRTZlcmxZQ3hWbmw4RHJlMEQ2WXAzNEVXdlJFTWh2bXVnOXB2M2dtSmRpYUxEcnJrZWN3VHQwYXE2bk5vZEZRWGxrMjdCR1BBaEhZQm8zQ2pMUmlUaERJaFRxUWtZT1pXNy1IcHM5?oc=5",
-   "published": "2026-12-21T20:50+00:00"
-  },
-  {
-   "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+   "title": "Dollar holds ground ahead of key US inflation reading",
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-   "published": "2026-12-21T20:35+00:00"
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbXdoV0F4MER1Y2RROHMxRjRlY2R2VGhDTVlDMFQzMEdXclVDWDdiUEU0a2lHVTlDdFI4LUN6OUZjWTZUcFRjWnhQY3p5VGQ1dmwtVVk2LUJPa0RReW51UXdiQVlYdE5zYXRNY3d5T2lkbTVPWjFzUDBHaUpoVm40aE43aG1NR1NfaWFwWHQ3emw3Wm1JcmpqSEFsOGR2a0lp?oc=5",
+   "published": "2026-12-22T01:07+00:00"
   },
   {
-   "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
+   "title": "Gold Drops; Fed Rate Hike Expectations Continue to Weigh",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbndwZDZ0bXozYVpJVkg4OExHQzc5ZXFBMnducGd2cjNhZFdkSm1rU05iUExZWTIwbjh4QmZCN2hKcWVtV2pxT0xBZXh1N19zUG5ZbWFCOHM5dUsyeldKM3ZCMkhGcTZZTGRjcmFtSk5mUGJHanptU2ZtdkVfR0F2ME5faVdzeUdIeEltMGtCVlZLaVFkS2VHSDRiaXhPTFJJY25jOUZpYm5sSjZiaUk5R3h3?oc=5",
+   "published": "2026-12-22T01:01+00:00"
+  },
+  {
+   "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
    "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
-   "published": "2026-12-21T20:17+00:00"
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
+   "published": "2026-12-22T00:32+00:00"
   },
   {
-   "title": "Nothing underlying that says flashing recession, says Payne Capital's Courtney Garcia",
-   "source": "CNBC",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaG84OE1XeWpWVjJwSlE1VlNKRTlDa1N1WGNqYmtQY2lXSU9Kb2Zhd0llbkp1X1ozYjVrZU1CVHYzblVRZGNKMVZ3d3lQaDFySHNrR2UxdHlISHZrRVhKVjZ4YXF0c0YwTXQxUG1DWWpwNFRXQUk0eHAzUDdWNFVIM3ZJdUJZaFdWTThlUFBQNUdURnN6SlBUOGk3dHdrT2dKU081bF85SkprWXN5Z09Fd1drSGdUQ05nT2RUMWoxWnhKalFm?oc=5",
-   "published": "2026-12-21T20:09+00:00"
+   "title": "Wall Street and oil gain as investors eye AI, inflation risks",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+   "published": "2026-12-21T23:16+00:00"
   }
  ],
  "alerts": [
   {
-   "key": "stock-move:ASTS_1.625_2034:2026-12-21",
+   "key": "stock-move:ASTS_1.625_2034:2026-12-22",
    "level": "warn",
    "title": "ASTS 1.625 % 2034 : action +16.7 %",
    "body": "Mouvement du sous-jacent supérieur à 5 % sur la séance.",
    "group": "CB",
    "url": "",
-   "new": false
+   "new": true
   },
   {
    "key": "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
    "level": "info",
-   "title": "MSTR 0 % 2030 : ouverture du soft call dans 74 j",
+   "title": "MSTR 0 % 2030 : ouverture du soft call dans 73 j",
    "body": "Ouverture du soft call le 2027-03-05.",
    "group": "CB",
    "url": "",
@@ -204,12 +204,12 @@
    "spot_date": "2026-12-21",
    "spot": 57.98,
    "spot_change_pct": -1.98,
-   "model_price": 90.3,
+   "model_price": 90.56,
    "parity": 13.38,
-   "delta": 0.025,
-   "premium_pct": 575.0,
+   "delta": 0.023,
+   "premium_pct": 577.0,
    "volatility": 0.8591,
-   "credit_spread": 0.0417,
+   "credit_spread": 0.0395,
    "market_price": null,
    "next_event": {
     "date": "2027-03-05",
@@ -229,12 +229,12 @@
    "spot_date": "2026-12-21",
    "spot": 269.62,
    "spot_change_pct": 1.98,
-   "model_price": 103.76,
+   "model_price": 103.95,
    "parity": 79.01,
-   "delta": 0.577,
-   "premium_pct": 31.3,
+   "delta": 0.575,
+   "premium_pct": 31.6,
    "volatility": 0.3532,
-   "credit_spread": 0.0069,
+   "credit_spread": 0.0059,
    "market_price": null,
    "next_event": {
     "date": "2029-10-15",
@@ -254,12 +254,12 @@
    "spot_date": "2026-12-21",
    "spot": 84.72,
    "spot_change_pct": 1.29,
-   "model_price": 87.68,
+   "model_price": 87.62,
    "parity": 44.26,
    "delta": 0.307,
-   "premium_pct": 98.1,
+   "premium_pct": 98.0,
    "volatility": 0.4317,
-   "credit_spread": 0.008,
+   "credit_spread": 0.0082,
    "market_price": null,
    "next_event": {
     "date": "2030-09-15",
@@ -279,12 +279,12 @@
    "spot_date": "2026-12-21",
    "spot": 32.83,
    "spot_change_pct": 16.75,
-   "model_price": 92.61,
+   "model_price": 92.49,
    "parity": 41.26,
    "delta": 0.876,
-   "premium_pct": 124.5,
+   "premium_pct": 124.2,
    "volatility": 0.9558,
-   "credit_spread": 0.0417,
+   "credit_spread": 0.042,
    "market_price": null,
    "next_event": {
     "date": "2033-11-01",
@@ -301,15 +301,15 @@
    "maturity": "2030-02-18",
    "coupon": 0.007,
    "snapshot_date": "2026-12-21",
-   "spot_date": "2026-12-21",
-   "spot": 113.0,
-   "spot_change_pct": -3.75,
-   "model_price": 100.08,
-   "parity": 86.84,
-   "delta": 0.442,
-   "premium_pct": 15.3,
+   "spot_date": "2026-12-18",
+   "spot": 117.4,
+   "spot_change_pct": 0.69,
+   "model_price": 101.86,
+   "parity": 90.22,
+   "delta": 0.479,
+   "premium_pct": 12.9,
    "volatility": 0.2393,
-   "credit_spread": 0.008,
+   "credit_spread": 0.0069,
    "market_price": null,
    "next_event": {
     "date": "2030-02-18",
@@ -318,6 +318,42 @@
   }
  ],
  "deals": [
+  {
+   "key": "press:https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWkyTVZ5Z2h3V2lHcE45WHJ0bm8wZW1vdmp2NVNrRWhQeTNzdjh4TVowellZT191NWlSaGJpc28zanFqeTcxbUNlWEJvWTNPeE04a3EtQkFHcURfaFZGXzFHM2lBTUU2dHhaQ0d2eFpvMWMyU2lPNzZPMmhsWmRoUVRRUXVtY0Y3eldZVlIzaEFleTFRY0tnX09NWkpWUHo5VktQVVVjeEZSeDhBbVVyclRoMWlwT1pZMVR0U29xVExMRVJiYlB4bw?oc=5",
+   "source": "Presse",
+   "category": "offering",
+   "label": "Émission annoncée",
+   "company": "Amazon.com, Inc.",
+   "ticker": "AMZN",
+   "title": "Amazon (NASDAQ:AMZN) Proposes a Very Large Convertible Notes Offering to Fund Spending",
+   "date": "2026-12-22",
+   "tracked": false,
+   "terms": {},
+   "pitch": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally.",
+   "sector": "Consumer Cyclical",
+   "market_cap_usd": 2915438166016.0,
+   "website": "https://www.amazon.com",
+   "ticker_yahoo": "AMZN",
+   "links": [
+    {
+     "label": "Article (Kalkine Media)",
+     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWkyTVZ5Z2h3V2lHcE45WHJ0bm8wZW1vdmp2NVNrRWhQeTNzdjh4TVowellZT191NWlSaGJpc28zanFqeTcxbUNlWEJvWTNPeE04a3EtQkFHcURfaFZGXzFHM2lBTUU2dHhaQ0d2eFpvMWMyU2lPNzZPMmhsWmRoUVRRUXVtY0Y3eldZVlIzaEFleTFRY0tnX09NWkpWUHo5VktQVVVjeEZSeDhBbVVyclRoMWlwT1pZMVR0U29xVExMRVJiYlB4bw?oc=5"
+    },
+    {
+     "label": "Site de l'entreprise",
+     "url": "https://www.amazon.com"
+    },
+    {
+     "label": "Dépôts SEC",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&type=8-K&CIK=AMZN"
+    },
+    {
+     "label": "Plus de presse",
+     "url": "https://news.google.com/search?q=Amazon.com%2C+Inc.+convertible"
+    }
+   ],
+   "new": true
+  },
   {
    "key": "sec:0000876523-26-000117",
    "source": "SEC",
@@ -344,6 +380,10 @@
      "url": "https://www.sec.gov/Archives/edgar/data/876523/000087652326000117/ezcorppressrelease-redempt.htm"
     },
     {
+     "label": "Article (Nasdaq)",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNclZ2X3owNVQ3WjJ1ZEw0ZnpRNnZHZ1pIUExMclZla1JWRG1jVzFUd28zN0lVRXJNNXg3cU5UekhtckVCRmFwRVBySmlCMW9ScTRJcGRZTTBwSExUTHFSSkVaUzc1b3U1UUljbHY0RWo5M0NMaE9Mc0lNUndxYURVWHU3UmFoUmhib1gyaUw0RjROTFozVnpKbEV3akxPbW1uczVCZGlnNHZFQQ?oc=5"
+    },
+    {
      "label": "Dépôt 8-K à la SEC",
      "url": "https://www.sec.gov/Archives/edgar/data/876523/000087652326000117/0000876523-26-000117-index.htm"
     },
@@ -359,7 +399,66 @@
    "new": false
   },
   {
-   "key": "press:https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaXZqeEdaNHlBWFpKMmYzNTZfUHBfN0JMUWtTUHJKRjhnQkNFb1hmZEpvbTcyd2RPODR5d3YxX0FPN2J2QmlNMDRZLXF3a1ZZbmMwQmVOZHdIUXJvaE5xdHBWWU9DRlNrU2tMLVJrRDRVS2dnZFlrMDNZdTJsbFZ6azJuVXZmcl9STTN1bWROQ2Iwb0YwSkNaQ1c4V3l5TUlpVUNBd3NJcml2am9QQ3g3UVZPaWRIMTYtT1QzSzhOazNSR1FRa3dRb2kyeTM3LV9XTW0xMW1xT2F1M1oyZHpXZm5pSllLY0lzU0dQNHR3RQ?oc=5",
+   "key": "sec:0001104659-26-139729",
+   "source": "SEC",
+   "category": "redemption",
+   "label": "Remboursement anticipé",
+   "company": "Kartoon Studios Acquisition Corp",
+   "ticker": "KACQ",
+   "title": "Kartoon Studios Acquisition Corp : remboursement anticipé",
+   "date": "2026-12-21",
+   "tracked": false,
+   "terms": {},
+   "links": [
+    {
+     "label": "Communiqué officiel (pièce du 8-K)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926139729/tm2627415d25_ex4-1.htm"
+    },
+    {
+     "label": "Dépôt 8-K à la SEC",
+     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926139729/0001104659-26-139729-index.htm"
+    },
+    {
+     "label": "Presse",
+     "url": "https://news.google.com/search?q=Kartoon+Studios+Acquisition+Corp+convertible"
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "press:https://news.google.com/rss/articles/CBMigAJBVV95cUxPTzNHb0hIWVVsbzhXRXpfYVlvdWp1VU9pdTdXbDBmR2lHQ3ptMThNcTRfTUtlbldudjk5YUotc29zR1lsRzJ1OExHNWE1N2JfOGM4aTBmc3JJMW9LdTJrQm9pN2dpS1NmN1J5TnJsQnlTRFZ3dTBIc1BaZndIVkt2QkxMaGdPU2ItY1Q3ejF2eXR3cnNJYVNZdnJDcWVuM1FKVUNSUXJqaElvdXpES3NzM0RPTjNzNnJhcFNoc1JDeVZ4bDFRWDRLazhDWk1XWnpDa0x5aEFKQXZrT0tmV2JfT3o2R2U1d2c0Y05SU2V6cGxKQ0E4T3FMa2J4SXpqdWRn?oc=5",
+   "source": "Presse",
+   "category": "offering",
+   "label": "Émission annoncée",
+   "company": "JCDecaux SE",
+   "ticker": "DEC.PA",
+   "title": "JCDecaux lance une émission d'OCEANE pour 400 MEUR",
+   "date": "2026-12-21",
+   "tracked": false,
+   "terms": {},
+   "pitch": "JCDecaux SE operates as an outdoor advertising company worldwide. It operates through three segments: Street Furniture, Transport, and Billboard.",
+   "sector": "Communication Services",
+   "market_cap_usd": 6332379750.400001,
+   "website": "https://www.jcdecaux.com",
+   "ticker_yahoo": "DEC.PA",
+   "links": [
+    {
+     "label": "Article (Bourse Direct)",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTzNHb0hIWVVsbzhXRXpfYVlvdWp1VU9pdTdXbDBmR2lHQ3ptMThNcTRfTUtlbldudjk5YUotc29zR1lsRzJ1OExHNWE1N2JfOGM4aTBmc3JJMW9LdTJrQm9pN2dpS1NmN1J5TnJsQnlTRFZ3dTBIc1BaZndIVkt2QkxMaGdPU2ItY1Q3ejF2eXR3cnNJYVNZdnJDcWVuM1FKVUNSUXJqaElvdXpES3NzM0RPTjNzNnJhcFNoc1JDeVZ4bDFRWDRLazhDWk1XWnpDa0x5aEFKQXZrT0tmV2JfT3o2R2U1d2c0Y05SU2V6cGxKQ0E4T3FMa2J4SXpqdWRn?oc=5"
+    },
+    {
+     "label": "Site de l'entreprise",
+     "url": "https://www.jcdecaux.com"
+    },
+    {
+     "label": "Plus de presse",
+     "url": "https://news.google.com/search?q=JCDecaux+SE+convertible"
+    }
+   ],
+   "new": true
+  },
+  {
+   "key": "press:https://news.google.com/rss/articles/CBMi8AFBVV95cUxObm5ONHYtN091anI2NTdWbEg4UXJ5NjRNS1JwYkZZaDRRaGVHMkpFZFNIU1RLdHpmajBwOXp2TWcwVU14Y3kwTnhGM3JmQ2xZQXZhNGpON2FIaWVUeUdTeElLWjZLU3duQlN3cHE3OXVocVpyeUlXaV9HU2hBR2FFOTViTVBlSW5ORndRdVBjeFRsdm9Rcl93V1RHbHJPdlo5TmZLS3FjeDZIaVFoU0NCQU1fUFJxWnZzWFpobUt0YWRYbHFiM0xxZkZnREsyWkpQSlg4eVNSTC1QZUhQVHFHaHJQV2NHX21QbEtFMTM2Q1E?oc=5",
    "source": "Presse",
    "category": "pricing",
    "label": "Émission placée",
@@ -378,8 +477,8 @@
    "ticker_yahoo": "MTX.DE",
    "links": [
     {
-     "label": "Article (Zonebourse Suisse)",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaXZqeEdaNHlBWFpKMmYzNTZfUHBfN0JMUWtTUHJKRjhnQkNFb1hmZEpvbTcyd2RPODR5d3YxX0FPN2J2QmlNMDRZLXF3a1ZZbmMwQmVOZHdIUXJvaE5xdHBWWU9DRlNrU2tMLVJrRDRVS2dnZFlrMDNZdTJsbFZ6azJuVXZmcl9STTN1bWROQ2Iwb0YwSkNaQ1c4V3l5TUlpVUNBd3NJcml2am9QQ3g3UVZPaWRIMTYtT1QzSzhOazNSR1FRa3dRb2kyeTM3LV9XTW0xMW1xT2F1M1oyZHpXZm5pSllLY0lzU0dQNHR3RQ?oc=5"
+     "label": "Article (Zonebourse)",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxObm5ONHYtN091anI2NTdWbEg4UXJ5NjRNS1JwYkZZaDRRaGVHMkpFZFNIU1RLdHpmajBwOXp2TWcwVU14Y3kwTnhGM3JmQ2xZQXZhNGpON2FIaWVUeUdTeElLWjZLU3duQlN3cHE3OXVocVpyeUlXaV9HU2hBR2FFOTViTVBlSW5ORndRdVBjeFRsdm9Rcl93V1RHbHJPdlo5TmZLS3FjeDZIaVFoU0NCQU1fUFJxWnZzWFpobUt0YWRYbHFiM0xxZkZnREsyWkpQSlg4eVNSTC1QZUhQVHFHaHJQV2NHX21QbEtFMTM2Q1E?oc=5"
     },
     {
      "label": "Site de l'entreprise",
@@ -390,7 +489,7 @@
      "url": "https://news.google.com/search?q=MTU+Aero+Engines+AG+convertible"
     }
    ],
-   "new": false
+   "new": true
   },
   {
    "key": "press:https://news.google.com/rss/articles/CBMidkFVX3lxTE9nZFlLZmp5UzQ5SHlWWnJ4OWZHcjZWWi1wMlh4M2xxTHBkTnpnY2UtdWMwVU81UEY4X2Mza3Fuc2s2cXJSbW5GYV94VV8tZy05U01nUFBYdV9STFZ2cnFkS2stUmg5WG8yOUw5bTQ0YzNxY0plTlE?oc=5",
@@ -458,8 +557,8 @@
    "Anheuser-Busch InBev",
    "EUR",
    70.16,
-   70.16,
-   "2026-12-21"
+   69.52,
+   "2026-12-18"
   ],
   [
    "ABNB",
@@ -481,17 +580,17 @@
    "AC.PA",
    "Accor",
    "EUR",
-   49.78,
    49.57,
-   "2026-12-21"
+   49.56,
+   "2026-12-18"
   ],
   [
    "ACA.PA",
    "Crédit Agricole",
    "EUR",
-   15.385,
    15.235,
-   "2026-12-21"
+   14.91,
+   "2026-12-18"
   ],
   [
    "ACGL",
@@ -513,9 +612,9 @@
    "AD.AS",
    "Ahold Delhaize",
    "EUR",
-   35.7,
    35.67,
-   "2026-12-21"
+   35.28,
+   "2026-12-18"
   ],
   [
    "ADBE",
@@ -553,9 +652,9 @@
    "ADS.DE",
    "Adidas",
    "EUR",
-   161.15,
    162.7,
-   "2026-12-21"
+   157.8,
+   "2026-12-18"
   ],
   [
    "ADSK",
@@ -569,9 +668,9 @@
    "ADYEN.AS",
    "Adyen",
    "EUR",
-   839.6,
    817.1,
-   "2026-12-21"
+   804.5,
+   "2026-12-18"
   ],
   [
    "AEE",
@@ -601,9 +700,9 @@
    "AI.PA",
    "Air Liquide",
    "EUR",
-   182.26,
    182.18,
-   "2026-12-21"
+   181.44,
+   "2026-12-18"
   ],
   [
    "AIG",
@@ -617,9 +716,9 @@
    "AIR.PA",
    "Airbus",
    "EUR",
-   207.25,
    199.48,
-   "2026-12-21"
+   196.82,
+   "2026-12-18"
   ],
   [
    "AIZ",
@@ -681,9 +780,9 @@
    "ALV.DE",
    "Allianz",
    "EUR",
-   467.3,
    463.1,
-   "2026-12-21"
+   454.0,
+   "2026-12-18"
   ],
   [
    "AMAT",
@@ -841,17 +940,17 @@
    "ARGX.BR",
    "Argenx",
    "EUR",
-   1067.0,
    1059.5,
-   "2026-12-21"
+   1064.0,
+   "2026-12-18"
   ],
   [
    "ASML.AS",
    "ASML Holding",
    "EUR",
-   1295.4,
    1322.6,
-   "2026-12-21"
+   1299.0,
+   "2026-12-18"
   ],
   [
    "ATO",
@@ -866,7 +965,7 @@
    "Broadcom",
    "USD",
    399.79,
-   391.05,
+   390.33,
    "2026-12-21"
   ],
   [
@@ -937,9 +1036,9 @@
    "BAS.DE",
    "BASF",
    "EUR",
-   49.675,
    49.44,
-   "2026-12-21"
+   48.99,
+   "2026-12-18"
   ],
   [
    "BAX",
@@ -953,17 +1052,17 @@
    "BAYN.DE",
    "Bayer",
    "EUR",
-   54.6,
    54.4,
-   "2026-12-21"
+   54.16,
+   "2026-12-18"
   ],
   [
    "BBVA.MC",
    "BBVA",
    "EUR",
-   21.29,
    20.91,
-   "2026-12-21"
+   20.74,
+   "2026-12-18"
   ],
   [
    "BBY",
@@ -1049,9 +1148,9 @@
    "BMW.DE",
    "BMW",
    "EUR",
-   60.0,
    58.54,
-   "2026-12-21"
+   58.26,
+   "2026-12-18"
   ],
   [
    "BMY",
@@ -1065,17 +1164,17 @@
    "BN.PA",
    "Danone",
    "EUR",
-   65.9,
    65.7,
-   "2026-12-21"
+   65.76,
+   "2026-12-18"
   ],
   [
    "BNP.PA",
    "BNP Paribas",
    "EUR",
-   93.27,
    92.29,
-   "2026-12-21"
+   90.92,
+   "2026-12-18"
   ],
   [
    "BNY",
@@ -1121,9 +1220,9 @@
    "BVI.PA",
    "Bureau Veritas",
    "EUR",
-   32.32,
    32.13,
-   "2026-12-21"
+   32.28,
+   "2026-12-18"
   ],
   [
    "BX",
@@ -1153,9 +1252,9 @@
    "CA.PA",
    "Carrefour",
    "EUR",
-   13.07,
    13.085,
-   "2026-12-21"
+   12.985,
+   "2026-12-18"
   ],
   [
    "CAH",
@@ -1169,9 +1268,9 @@
    "CAP.PA",
    "Capgemini",
    "EUR",
-   127.65,
    127.9,
-   "2026-12-21"
+   123.2,
+   "2026-12-18"
   ],
   [
    "CARR",
@@ -1513,9 +1612,9 @@
    "CS.PA",
    "Axa",
    "EUR",
-   47.2,
    47.01,
-   "2026-12-21"
+   46.39,
+   "2026-12-18"
   ],
   [
    "CSCO",
@@ -1537,7 +1636,7 @@
    "CSX",
    "CSX Corporation",
    "USD",
-   48.095,
+   48.1,
    48.13,
    "2026-12-21"
   ],
@@ -1609,17 +1708,17 @@
    "DB1.DE",
    "Deutsche Börse",
    "EUR",
-   313.8,
    312.4,
-   "2026-12-21"
+   306.2,
+   "2026-12-18"
   ],
   [
    "DBK.DE",
    "Deutsche Bank",
    "EUR",
-   29.76,
    29.265,
-   "2026-12-21"
+   29.105,
+   "2026-12-18"
   ],
   [
    "DD",
@@ -1673,9 +1772,9 @@
    "DG.PA",
    "Vinci",
    "EUR",
-   113.0,
    117.4,
-   "2026-12-21"
+   116.6,
+   "2026-12-18"
   ],
   [
    "DGX",
@@ -1697,9 +1796,9 @@
    "DHL.DE",
    "Deutsche Post",
    "EUR",
-   57.02,
    56.94,
-   "2026-12-21"
+   56.1,
+   "2026-12-18"
   ],
   [
    "DHR",
@@ -1777,25 +1876,25 @@
    "DSY.PA",
    "Dassault Systèmes",
    "EUR",
-   23.64,
    23.43,
-   "2026-12-21"
+   22.95,
+   "2026-12-18"
   ],
   [
    "DTE",
    "DTE Energy",
    "USD",
    133.11,
-   134.67,
+   133.425,
    "2026-12-21"
   ],
   [
    "DTE.DE",
    "Deutsche Telekom",
    "EUR",
-   28.47,
    27.95,
-   "2026-12-21"
+   27.36,
+   "2026-12-18"
   ],
   [
    "DUK",
@@ -1897,9 +1996,9 @@
    "EL.PA",
    "EssilorLuxottica",
    "EUR",
-   156.25,
    157.4,
-   "2026-12-21"
+   159.35,
+   "2026-12-18"
   ],
   [
    "ELV",
@@ -1929,49 +2028,49 @@
    "EN.PA",
    "Bouygues",
    "EUR",
-   47.04,
    46.84,
-   "2026-12-21"
+   45.86,
+   "2026-12-18"
   ],
   [
    "ENEL.MI",
    "Enel",
    "EUR",
-   9.938,
    9.843,
-   "2026-12-21"
+   9.991,
+   "2026-12-18"
   ],
   [
    "ENGI.PA",
    "Engie",
    "EUR",
-   25.93,
    25.94,
-   "2026-12-21"
+   25.78,
+   "2026-12-18"
   ],
   [
    "ENI.MI",
    "Eni",
    "EUR",
-   24.14,
    23.63,
-   "2026-12-21"
+   23.2,
+   "2026-12-18"
   ],
   [
    "ENR.DE",
    "Siemens Energy",
    "EUR",
-   133.96,
    131.04,
-   "2026-12-21"
+   130.8,
+   "2026-12-18"
   ],
   [
    "ENX.PA",
    "Euronext",
    "EUR",
-   175.2,
    173.3,
-   "2026-12-21"
+   170.5,
+   "2026-12-18"
   ],
   [
    "EOG",
@@ -2001,9 +2100,9 @@
    "ERF.PA",
    "Eurofins Scientific",
    "EUR",
-   92.88,
    92.6,
-   "2026-12-21"
+   92.34,
+   "2026-12-18"
   ],
   [
    "ERIE",
@@ -2185,9 +2284,9 @@
    "FGR.PA",
    "Eiffage",
    "EUR",
-   109.9,
    112.35,
-   "2026-12-21"
+   109.65,
+   "2026-12-18"
   ],
   [
    "FICO",
@@ -2361,9 +2460,9 @@
    "GLE.PA",
    "Société Générale",
    "EUR",
-   68.34,
    67.37,
-   "2026-12-21"
+   65.83,
+   "2026-12-18"
   ],
   [
    "GLW",
@@ -2513,9 +2612,9 @@
    "HO.PA",
    "Thales",
    "EUR",
-   278.0,
    268.7,
-   "2026-12-21"
+   264.7,
+   "2026-12-18"
   ],
   [
    "HON",
@@ -2529,7 +2628,7 @@
    "HONA",
    "Honeywell Aerospace",
    "USD",
-   171.525,
+   171.53,
    171.37,
    "2026-12-21"
   ],
@@ -2673,9 +2772,9 @@
    "IFX.DE",
    "Infineon Technologies",
    "EUR",
-   49.795,
    50.0,
-   "2026-12-21"
+   47.96,
+   "2026-12-18"
   ],
   [
    "ILMN",
@@ -2697,9 +2796,9 @@
    "INGA.AS",
    "ING Group",
    "EUR",
-   26.79,
    26.375,
-   "2026-12-21"
+   26.065,
+   "2026-12-18"
   ],
   [
    "INTC",
@@ -2761,9 +2860,9 @@
    "ISP.MI",
    "Intesa Sanpaolo",
    "EUR",
-   5.661,
    5.611,
-   "2026-12-21"
+   5.545,
+   "2026-12-18"
   ],
   [
    "ISRG",
@@ -2793,9 +2892,9 @@
    "ITX.MC",
    "Inditex",
    "EUR",
-   58.94,
    59.16,
-   "2026-12-21"
+   58.24,
+   "2026-12-18"
   ],
   [
    "IVZ",
@@ -2834,7 +2933,7 @@
    "Johnson Controls",
    "USD",
    141.57,
-   142.39,
+   141.99,
    "2026-12-21"
   ],
   [
@@ -2873,9 +2972,9 @@
    "KER.PA",
    "Kering",
    "EUR",
-   154.4,
    149.96,
-   "2026-12-21"
+   152.5,
+   "2026-12-18"
   ],
   [
    "KEY",
@@ -3057,9 +3156,9 @@
    "LR.PA",
    "Legrand",
    "EUR",
-   136.0,
    135.85,
-   "2026-12-21"
+   134.4,
+   "2026-12-18"
   ],
   [
    "LRCX",
@@ -3145,17 +3244,17 @@
    "MBG.DE",
    "Mercedes-Benz Group",
    "EUR",
-   38.04,
    36.865,
-   "2026-12-21"
+   36.415,
+   "2026-12-18"
   ],
   [
    "MC.PA",
    "LVMH",
    "EUR",
-   369.8,
    368.05,
-   "2026-12-21"
+   362.95,
+   "2026-12-18"
   ],
   [
    "MCD",
@@ -3241,9 +3340,9 @@
    "ML.PA",
    "Michelin",
    "EUR",
-   32.33,
    31.88,
-   "2026-12-21"
+   31.65,
+   "2026-12-18"
   ],
   [
    "MLM",
@@ -3369,9 +3468,9 @@
    "MT.AS",
    "ArcelorMittal",
    "EUR",
-   56.14,
    53.4,
-   "2026-12-21"
+   53.1,
+   "2026-12-18"
   ],
   [
    "MTB",
@@ -3401,9 +3500,9 @@
    "MUV2.DE",
    "Munich Re",
    "EUR",
-   581.0,
    578.2,
-   "2026-12-21"
+   568.6,
+   "2026-12-18"
   ],
   [
    "NCLH",
@@ -3417,9 +3516,9 @@
    "NDA-FI.HE",
    "Nordea",
    "EUR",
-   15.76,
    15.6,
-   "2026-12-21"
+   15.455,
+   "2026-12-18"
   ],
   [
    "NDAQ",
@@ -3489,9 +3588,9 @@
    "NOKIA.HE",
    "Nokia",
    "EUR",
-   7.79,
    7.696,
-   "2026-12-21"
+   7.576,
+   "2026-12-18"
   ],
   [
    "NOW",
@@ -3633,17 +3732,17 @@
    "OR.PA",
    "L'Oréal",
    "EUR",
-   450.75,
    451.65,
-   "2026-12-21"
+   447.2,
+   "2026-12-18"
   ],
   [
    "ORA.PA",
    "Orange",
    "EUR",
-   16.805,
    16.88,
-   "2026-12-21"
+   16.71,
+   "2026-12-18"
   ],
   [
    "ORCL",
@@ -3873,9 +3972,9 @@
    "PRX.AS",
    "Prosus",
    "EUR",
-   33.53,
    32.635,
-   "2026-12-21"
+   32.285,
+   "2026-12-18"
   ],
   [
    "PSA",
@@ -3905,9 +4004,9 @@
    "PUB.PA",
    "Publicis",
    "EUR",
-   103.9,
    101.7,
-   "2026-12-21"
+   101.35,
+   "2026-12-18"
   ],
   [
    "PWR",
@@ -3945,9 +4044,9 @@
    "RACE.MI",
    "Ferrari",
    "EUR",
-   377.0,
    371.75,
-   "2026-12-21"
+   363.35,
+   "2026-12-18"
   ],
   [
    "RCL",
@@ -3969,7 +4068,7 @@
    "REG",
    "Regency Centers",
    "USD",
-   72.555,
+   72.56,
    72.72,
    "2026-12-21"
   ],
@@ -3993,17 +4092,17 @@
    "RHM.DE",
    "Rheinmetall",
    "EUR",
-   791.5,
    776.4,
-   "2026-12-21"
+   787.3,
+   "2026-12-18"
   ],
   [
    "RI.PA",
    "Pernod Ricard",
    "EUR",
-   67.28,
    68.4,
-   "2026-12-21"
+   68.46,
+   "2026-12-18"
   ],
   [
    "RJF",
@@ -4041,17 +4140,17 @@
    "RMS.PA",
    "Hermès",
    "EUR",
-   1185.5,
    1172.0,
-   "2026-12-21"
+   1164.0,
+   "2026-12-18"
   ],
   [
    "RNO.PA",
    "Renault",
    "EUR",
-   28.28,
    27.06,
-   "2026-12-21"
+   26.68,
+   "2026-12-18"
   ],
   [
    "ROK",
@@ -4113,9 +4212,9 @@
    "SAF.PA",
    "Safran",
    "EUR",
-   321.4,
    313.2,
-   "2026-12-21"
+   309.5,
+   "2026-12-18"
   ],
   [
    "SAN.MC",
@@ -4129,17 +4228,17 @@
    "SAN.PA",
    "Sanofi",
    "EUR",
-   97.62,
    96.92,
-   "2026-12-21"
+   96.44,
+   "2026-12-18"
   ],
   [
    "SAP.DE",
    "SAP",
    "EUR",
-   190.16,
    187.2,
-   "2026-12-21"
+   183.34,
+   "2026-12-18"
   ],
   [
    "SBAC",
@@ -4169,9 +4268,9 @@
    "SGO.PA",
    "Saint-Gobain",
    "EUR",
-   71.78,
    71.12,
-   "2026-12-21"
+   70.08,
+   "2026-12-18"
   ],
   [
    "SHW",
@@ -4185,9 +4284,9 @@
    "SIE.DE",
    "Siemens",
    "EUR",
-   257.95,
    255.75,
-   "2026-12-21"
+   254.65,
+   "2026-12-18"
   ],
   [
    "SJM",
@@ -4305,9 +4404,9 @@
    "STLAP.PA",
    "Stellantis",
    "EUR",
-   2.8325,
    2.6875,
-   "2026-12-21"
+   2.629,
+   "2026-12-18"
   ],
   [
    "STLD",
@@ -4321,9 +4420,9 @@
    "STMPA.PA",
    "STMicroelectronics",
    "EUR",
-   43.405,
    43.4,
-   "2026-12-21"
+   42.845,
+   "2026-12-18"
   ],
   [
    "STT",
@@ -4353,9 +4452,9 @@
    "SU.PA",
    "Schneider Electric",
    "EUR",
-   231.5,
    230.8,
-   "2026-12-21"
+   229.65,
+   "2026-12-18"
   ],
   [
    "SW",
@@ -4577,9 +4676,9 @@
    "TTE.PA",
    "TotalEnergies",
    "EUR",
-   77.95,
    76.57,
-   "2026-12-21"
+   75.31,
+   "2026-12-18"
   ],
   [
    "TTWO",
@@ -4641,9 +4740,9 @@
    "UCG.MI",
    "UniCredit",
    "EUR",
-   80.17,
    79.22,
-   "2026-12-21"
+   78.27,
+   "2026-12-18"
   ],
   [
    "UDR",
@@ -4705,9 +4804,9 @@
    "URW.PA",
    "Unibail-Rodamco-Westfield",
    "EUR",
-   94.1,
    95.24,
-   "2026-12-21"
+   94.28,
+   "2026-12-18"
   ],
   [
    "USB",
@@ -4745,9 +4844,9 @@
    "VIE.PA",
    "Veolia",
    "EUR",
-   35.24,
    35.86,
-   "2026-12-21"
+   35.62,
+   "2026-12-18"
   ],
   [
    "VLO",
@@ -5072,7 +5171,7 @@
  ],
  "fx_to_eur": {
   "EUR": 1.0,
-  "USD": 0.9344000220298767
+  "USD": 0.9352999925613403
  },
  "errors": [],
  "notified": 0
