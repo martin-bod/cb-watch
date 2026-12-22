@@ -14,7 +14,9 @@
   "sec:0001104659-26-139729",
   "press:https://news.google.com/rss/articles/CBMigAJBVV95cUxPTzNHb0hIWVVsbzhXRXpfYVlvdWp1VU9pdTdXbDBmR2lHQ3ptMThNcTRfTUtlbldudjk5YUotc29zR1lsRzJ1OExHNWE1N2JfOGM4aTBmc3JJMW9LdTJrQm9pN2dpS1NmN1J5TnJsQnlTRFZ3dTBIc1BaZndIVkt2QkxMaGdPU2ItY1Q3ejF2eXR3cnNJYVNZdnJDcWVuM1FKVUNSUXJqaElvdXpES3NzM0RPTjNzNnJhcFNoc1JDeVZ4bDFRWDRLazhDWk1XWnpDa0x5aEFKQXZrT0tmV2JfT3o2R2U1d2c0Y05SU2V6cGxKQ0E4T3FMa2J4SXpqdWRn?oc=5",
   "press:https://news.google.com/rss/articles/CBMi8AFBVV95cUxObm5ONHYtN091anI2NTdWbEg4UXJ5NjRNS1JwYkZZaDRRaGVHMkpFZFNIU1RLdHpmajBwOXp2TWcwVU14Y3kwTnhGM3JmQ2xZQXZhNGpON2FIaWVUeUdTeElLWjZLU3duQlN3cHE3OXVocVpyeUlXaV9HU2hBR2FFOTViTVBlSW5ORndRdVBjeFRsdm9Rcl93V1RHbHJPdlo5TmZLS3FjeDZIaVFoU0NCQU1fUFJxWnZzWFpobUt0YWRYbHFiM0xxZkZnREsyWkpQSlg4eVNSTC1QZUhQVHFHaHJQV2NHX21QbEtFMTM2Q1E?oc=5",
-  "press:https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFNaWlU1SjcwWEdjalBNSlA0cl9uamNINkRPbjh5eXNiMjB1aWtVUklScDJuUzFINElGTDRTTkFlS2UyQnNNdWNKekwyMkFPTlFUbDVqRTI2TnZSVE96WEpjdE8xRXEyZjBQRWxQV280SGFZMXhKb00zdDMxT0Y0Qk5xMjVUYjk2MVFBd3JzTGFwUzNrdUlSRG9BSnpfWUdtbWFV?oc=5"
+  "press:https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFNaWlU1SjcwWEdjalBNSlA0cl9uamNINkRPbjh5eXNiMjB1aWtVUklScDJuUzFINElGTDRTTkFlS2UyQnNNdWNKekwyMkFPTlFUbDVqRTI2TnZSVE96WEpjdE8xRXEyZjBQRWxQV280SGFZMXhKb00zdDMxT0Y0Qk5xMjVUYjk2MVFBd3JzTGFwUzNrdUlSRG9BSnpfWUdtbWFV?oc=5",
+  "sec:0001213900-26-131621",
+  "sec:0001552781-26-000582"
  ],
  "profiles": {
   "komico": {
@@ -97,6 +99,15 @@
    "sector": "Technology",
    "market_cap_usd": 6099566018.56,
    "website": "https://www.kinwong.com"
+  },
+  "lars": {},
+  "omer": {
+   "name": "Omeros Corporation",
+   "ticker": "OMER",
+   "pitch": "Omeros Corporation, a clinical-stage biopharmaceutical company, discovers, develops, and commercializes small-molecule and protein therapeutics, and orphan indications targeting immunologic diseases.",
+   "sector": "Healthcare",
+   "market_cap_usd": 1076743168.0,
+   "website": "https://www.omeros.com"
   }
  },
  "documents": {
@@ -111,6 +122,12 @@
    "title": "2.2 Initial Exercise Price; Exercise of Rights; Detachment of Rights 17"
   },
   "0001104659-26-139636": {},
-  "0001104659-26-139729": {}
+  "0001104659-26-139729": {},
+  "0001213900-26-131621": {},
+  "0001552781-26-000582": {
+   "amount": "$7.5 million",
+   "coupon": "9.50%",
+   "maturity": "2029"
+  }
  }
 }
