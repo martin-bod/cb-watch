@@ -13,7 +13,8 @@
   "press:https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOWkyTVZ5Z2h3V2lHcE45WHJ0bm8wZW1vdmp2NVNrRWhQeTNzdjh4TVowellZT191NWlSaGJpc28zanFqeTcxbUNlWEJvWTNPeE04a3EtQkFHcURfaFZGXzFHM2lBTUU2dHhaQ0d2eFpvMWMyU2lPNzZPMmhsWmRoUVRRUXVtY0Y3eldZVlIzaEFleTFRY0tnX09NWkpWUHo5VktQVVVjeEZSeDhBbVVyclRoMWlwT1pZMVR0U29xVExMRVJiYlB4bw?oc=5",
   "sec:0001104659-26-139729",
   "press:https://news.google.com/rss/articles/CBMigAJBVV95cUxPTzNHb0hIWVVsbzhXRXpfYVlvdWp1VU9pdTdXbDBmR2lHQ3ptMThNcTRfTUtlbldudjk5YUotc29zR1lsRzJ1OExHNWE1N2JfOGM4aTBmc3JJMW9LdTJrQm9pN2dpS1NmN1J5TnJsQnlTRFZ3dTBIc1BaZndIVkt2QkxMaGdPU2ItY1Q3ejF2eXR3cnNJYVNZdnJDcWVuM1FKVUNSUXJqaElvdXpES3NzM0RPTjNzNnJhcFNoc1JDeVZ4bDFRWDRLazhDWk1XWnpDa0x5aEFKQXZrT0tmV2JfT3o2R2U1d2c0Y05SU2V6cGxKQ0E4T3FMa2J4SXpqdWRn?oc=5",
-  "press:https://news.google.com/rss/articles/CBMi8AFBVV95cUxObm5ONHYtN091anI2NTdWbEg4UXJ5NjRNS1JwYkZZaDRRaGVHMkpFZFNIU1RLdHpmajBwOXp2TWcwVU14Y3kwTnhGM3JmQ2xZQXZhNGpON2FIaWVUeUdTeElLWjZLU3duQlN3cHE3OXVocVpyeUlXaV9HU2hBR2FFOTViTVBlSW5ORndRdVBjeFRsdm9Rcl93V1RHbHJPdlo5TmZLS3FjeDZIaVFoU0NCQU1fUFJxWnZzWFpobUt0YWRYbHFiM0xxZkZnREsyWkpQSlg4eVNSTC1QZUhQVHFHaHJQV2NHX21QbEtFMTM2Q1E?oc=5"
+  "press:https://news.google.com/rss/articles/CBMi8AFBVV95cUxObm5ONHYtN091anI2NTdWbEg4UXJ5NjRNS1JwYkZZaDRRaGVHMkpFZFNIU1RLdHpmajBwOXp2TWcwVU14Y3kwTnhGM3JmQ2xZQXZhNGpON2FIaWVUeUdTeElLWjZLU3duQlN3cHE3OXVocVpyeUlXaV9HU2hBR2FFOTViTVBlSW5ORndRdVBjeFRsdm9Rcl93V1RHbHJPdlo5TmZLS3FjeDZIaVFoU0NCQU1fUFJxWnZzWFpobUt0YWRYbHFiM0xxZkZnREsyWkpQSlg4eVNSTC1QZUhQVHFHaHJQV2NHX21QbEtFMTM2Q1E?oc=5",
+  "press:https://news.google.com/rss/articles/CBMiowFBVV95cUxNTFNaWlU1SjcwWEdjalBNSlA0cl9uamNINkRPbjh5eXNiMjB1aWtVUklScDJuUzFINElGTDRTTkFlS2UyQnNNdWNKekwyMkFPTlFUbDVqRTI2TnZSVE96WEpjdE8xRXEyZjBQRWxQV280SGFZMXhKb00zdDMxT0Y0Qk5xMjVUYjk2MVFBd3JzTGFwUzNrdUlSRG9BSnpfWUdtbWFV?oc=5"
  ],
  "profiles": {
   "komico": {
@@ -88,6 +89,14 @@
    "sector": "Communication Services",
    "market_cap_usd": 6332379750.400001,
    "website": "https://www.jcdecaux.com"
+  },
+  "kinwong": {
+   "name": "Shenzhen Kinwong Electronic Co., Ltd.",
+   "ticker": "3228.HK",
+   "pitch": "Shenzhen Kinwong Electronic Co., Ltd. engages in research, development, production, and sale of printed circuit boards (PCB) and electronic materials in China and internationally.",
+   "sector": "Technology",
+   "market_cap_usd": 6099566018.56,
+   "website": "https://www.kinwong.com"
   }
  },
  "documents": {
