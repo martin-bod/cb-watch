@@ -1,7 +1,7 @@
 {
  "active_alerts": [
   "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
-  "stock-move:ASTS_1.625_2034:2026-12-24"
+  "stock-move:ASTS_1.625_2034:2026-12-25"
  ],
  "seen": [
   "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
@@ -19,7 +19,8 @@
   "sec:0001552781-26-000582",
   "sec:0001193125-26-506831",
   "press:https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMkJqeEZCVUdVdHlxYTRzbmtaWVJmSE1OMXRubEJLTnJEdUt5N2lrNlFXU2dDME9aV2lRSThtRlRVZEF4SmZtOXhxWEZSQzI3YkRFbjQzT0VvXzZzSXB3WFpIazc1bDQzTlhKOVprTDk1bV9LYzExZjVJYmFxU0UxT1VCZ2RUUzF6Rkd5SXg0VURKTUpvSTZrd3phQWhaQVM1NkY3c3I1OFVIMUZLRnRDVHVSNDVNOW8yX0FHSGJXNmZLUlNUNERrSkRfLWhXdzYxb1JFZ1dvVWdsNmktekZwR0FxTnJpZEYw?oc=5",
-  "sec:0001104659-26-140649"
+  "sec:0001104659-26-140649",
+  "press:https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZHIzNkE4WDV1eXh0MDFEaVVEeE81eDdCWGY2U1N1cEVFNmxOVjBCT1A1UTllTmNDOHJBbXB1MnBQUWR4RExlcnRENFFXcDFPd1dXTlU5VXFzczUxTjJwSFNEZzVqSk5TN1JPNzFnOWZEbXE4N1pVb1M1Q1NOOUFselJWZkdkZWZCZ0ZqSGR2WEpzeURIcFNTX3hMNkVWRlp0c0xTRFByZkVuZlJ3WGVxQ0p6RHFNdWlsM0VkQmZoZ2hGWi1PeXVMWWk1RWdYdlB4Y1FvcXhRc2lkWXRTN0E?oc=5"
  ],
  "profiles": {
   "komico": {
@@ -128,7 +129,15 @@
    "market_cap_usd": 394324512.0,
    "website": "https://www.cerence.com"
   },
-  "jingwang electronics (03228)": {}
+  "jingwang electronics (03228)": {},
+  "sungho electronics": {
+   "name": "Sungho Electronics Corp.",
+   "ticker": "043260.KQ",
+   "pitch": "",
+   "sector": "",
+   "market_cap_usd": 913973622.8659201,
+   "website": ""
+  }
  },
  "documents": {
   "0000876523-26-000117": {
