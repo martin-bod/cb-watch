@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T13:51:52+00:00",
- "date": "2026-12-25",
+ "generated": "2026-12-26T01:30:23+00:00",
+ "date": "2026-12-26",
  "markets": [
   {
    "name": "S&P 500",
@@ -50,23 +50,23 @@
    "name": "EUR/USD",
    "kind": "yahoo",
    "symbol": "EURUSD=X",
-   "value": 1.0716,
+   "value": 1.0675,
    "decimals": 4,
-   "date": "2026-12-25",
+   "date": "2026-12-24",
    "unit": "",
-   "change": 0.0041,
-   "change_pct": 0.39
+   "change": -0.0028,
+   "change_pct": -0.26
   },
   {
    "name": "Bitcoin",
    "kind": "yahoo",
    "symbol": "BTC-USD",
-   "value": 49788.0,
+   "value": 49974.0,
    "decimals": 0,
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "unit": "",
-   "change": 600.0,
-   "change_pct": 1.22
+   "change": 787.0,
+   "change_pct": 1.6
   },
   {
    "name": "Or",
@@ -140,39 +140,39 @@
  ],
  "headlines": [
   {
+   "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZXQ1NnbUd3NHBOOWJ2cl9DeGprbDMtdTQwYXF4OG9QTjZhc3BkS1BVbjVON2R3UTVpSkZqNnVnemJXV29XYlMyU3B3cHhmZjJCY2xKWURxU3Vsalk2eTlycEd2cUhwM1AtSVhObDd1QnZ6RTZXWkxTYXJnUXgwOExpSFhrdw?oc=5",
+   "published": "2026-12-25T20:02+00:00"
+  },
+  {
+   "title": "Argentine: Javier Milei prédit une \"fin inévitable\" de l’inflation et défend son bilan économique à dix mois des élections présidentielles de 2027",
+   "source": "BFM",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSXlnX2RaVzJxdFBkNTMyQVRsWjR3a2lFMHRTNW1JMTMyekZ5elZzV0FaSE05ZnhKOEw4X0s2Wm5naVh4ZnBmM0I0bk5VMmhVQk1wdHZWTEdDdG5hRVNDVi1UU0NxR2dpRmJ5eVUzcE5NaDRCaFJfXzY1Uk5CcTIzejFaMUM2UGRkdTZ1UVVvenIyMjNHOE9CaWFKcDRSNEQ4TVZBWmN4LXhkSTVHVDBrcWZVMW1fZkZkQWw3TXVhZnlfTkE1YzItZzRVY0hwQW83S0NDSzRzUVNmZVhRTmJmY2U0SWxLZUNUbzM4U2JQZUFjV1dPWjRURFNydWVOV1ZFQnBrWmNpaDd4WTBSSlQtRm9rMms0aVVnZXBuejV4enhMaWo5bVdhX08ydXduMUs3UTJF?oc=5",
+   "published": "2026-12-25T19:18+00:00"
+  },
+  {
    "title": "Watch Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
    "source": "Bloomberg.com",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjA2MmRaRHBERlFOUk54eHB3dmlZTjRKUmtOa3BKbXI4MW9CYWZKaXY4empBMUthOExaa0luZkIxU3dtYmZjUFhncnA5dHJ2YzZaLUcwamJGdVhiREJFRXJ6UzJVVmp1dmVWb0doX29CemxTVG9WemdDWG84aGpDTjZGQnhoSmtIaGF4cFMxLUlOYWM2OWxpWl9QLTJhVzZTSXAw?oc=5",
    "published": "2026-12-25T11:12+00:00"
   },
   {
+   "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+   "source": "Barron's",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnV0VkdJNVU3dTFCNk9rcXd2NVRYLU81Y2pCdzVRWnZkNVVNVlhzUzhJTDRYSGNMTHFHbGtuTXJEaVJ2WXFZOEFYRENSWDdDMjBZMGpuUDNueUtkaG81V0kyVmdUTjJveWZGLUpyd3RqWlNaX05xTG41aEVWblpxNC12TFNpYUl0RXF6NTZCcU8tZlJLZms4VjdaQ201d0xlanZHa1BB?oc=5",
+   "published": "2026-12-25T08:31+00:00"
+  },
+  {
    "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
    "source": "Reuters",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
    "published": "2026-12-25T05:04+00:00"
-  },
-  {
-   "title": "Core inflation in Japan's capital hits 1-1/2 year high, cements case for more BOJ hikes",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSEJJOVlfaHZPS0tDRkdlWGp1a3NITDVWRGtrUFVJUEhhNVRNUHlpclNvalF4WkdySzdrWDVScjg2M3V1RlVYSlAxSUNkeFZZSFJfOGpLanY5NTltd2FaRlJkOS1Mc29xTjc3WS02VlVPTmx3VVJkWDZqVW9hMnV2eVdCTlhLUVk0REpNSW03NUpTbHZRc2lSd2NxdGlRc01wSGh1dU5nUUlfNDFLNUlvWmF0SjJYRWhQZ3c?oc=5",
-   "published": "2026-12-25T00:42+00:00"
-  },
-  {
-   "title": "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMGRwTlpBbkdLaXNxaWFWT0RYM2xROE12RzVZQUg2UzdRNUhhVmhIU0hjRERxT0F5VDI2X2YyMG1Hei1pVGVHN1ZiS0tva1RUTUtZTGVSWjBBaXYtcW5kaWpKOGhBSjF1V0N2SnVGTzdTbGZTb083SV9Tc0p6cm4tZHhLMndNRm10ajhhTUVabWhUaDZwSTZsek1qNEw1ZEpUdk9UdjBqM0hhdlFmWk9CbjBB?oc=5",
-   "published": "2026-12-25T00:12+00:00"
-  },
-  {
-   "title": "Will America beat inflation?",
-   "source": "The Economist",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWUt5cm9PbHpKMFR6RUJUZ0syTmJnUGd1cDlXOF94cklkUXBZRjZJTmNjQlloSkFjaUFReG1wSlhUV2w3c0M2UFdUZHFRZHM5elJobW53ZmpDUWpVblNycFNtWHNqVVRJQnhyMzVSRVFMaWtVOUVLOGF5RkthUzlkUHl3VjhkcGptYWhsRTNveTQtY2I0Yzlv?oc=5",
-   "published": "2026-12-25T00:00+00:00"
   }
  ],
  "alerts": [
   {
-   "key": "stock-move:MSTR_0_2030:2026-12-25",
+   "key": "stock-move:MSTR_0_2030:2026-12-26",
    "level": "warn",
    "title": "MSTR 0 % 2030 : action +7.3 %",
    "body": "Mouvement du sous-jacent supérieur à 5 % sur la séance.",
@@ -183,7 +183,7 @@
   {
    "key": "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
    "level": "info",
-   "title": "MSTR 0 % 2030 : ouverture du soft call dans 70 j",
+   "title": "MSTR 0 % 2030 : ouverture du soft call dans 69 j",
    "body": "Ouverture du soft call le 2027-03-05.",
    "group": "CB",
    "url": "",
@@ -204,10 +204,10 @@
    "spot_date": "2026-12-24",
    "spot": 65.9,
    "spot_change_pct": 7.31,
-   "model_price": 90.8,
+   "model_price": 90.82,
    "parity": 15.2,
    "delta": 0.028,
-   "premium_pct": 497.2,
+   "premium_pct": 497.3,
    "volatility": 0.8591,
    "credit_spread": 0.0395,
    "market_price": null,
@@ -319,38 +319,6 @@
  ],
  "deals": [
   {
-   "key": "press:https://news.google.com/rss/articles/CBMigAJBVV95cUxPTzNHb0hIWVVsbzhXRXpfYVlvdWp1VU9pdTdXbDBmR2lHQ3ptMThNcTRfTUtlbldudjk5YUotc29zR1lsRzJ1OExHNWE1N2JfOGM4aTBmc3JJMW9LdTJrQm9pN2dpS1NmN1J5TnJsQnlTRFZ3dTBIc1BaZndIVkt2QkxMaGdPU2ItY1Q3ejF2eXR3cnNJYVNZdnJDcWVuM1FKVUNSUXJqaElvdXpES3NzM0RPTjNzNnJhcFNoc1JDeVZ4bDFRWDRLazhDWk1XWnpDa0x5aEFKQXZrT0tmV2JfT3o2R2U1d2c0Y05SU2V6cGxKQ0E4T3FMa2J4SXpqdWRn?oc=5",
-   "source": "Presse",
-   "category": "offering",
-   "label": "Émission annoncée",
-   "company": "JCDecaux SE",
-   "ticker": "DEC.PA",
-   "title": "JCDecaux lance une émission d'OCEANE pour 400 MEUR",
-   "date": "2026-12-24",
-   "tracked": false,
-   "terms": {},
-   "pitch": "JCDecaux SE operates as an outdoor advertising company worldwide. It operates through three segments: Street Furniture, Transport, and Billboard.",
-   "sector": "Communication Services",
-   "market_cap_usd": 6332379750.400001,
-   "website": "https://www.jcdecaux.com",
-   "ticker_yahoo": "DEC.PA",
-   "links": [
-    {
-     "label": "Article (Bourse Direct)",
-     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTzNHb0hIWVVsbzhXRXpfYVlvdWp1VU9pdTdXbDBmR2lHQ3ptMThNcTRfTUtlbldudjk5YUotc29zR1lsRzJ1OExHNWE1N2JfOGM4aTBmc3JJMW9LdTJrQm9pN2dpS1NmN1J5TnJsQnlTRFZ3dTBIc1BaZndIVkt2QkxMaGdPU2ItY1Q3ejF2eXR3cnNJYVNZdnJDcWVuM1FKVUNSUXJqaElvdXpES3NzM0RPTjNzNnJhcFNoc1JDeVZ4bDFRWDRLazhDWk1XWnpDa0x5aEFKQXZrT0tmV2JfT3o2R2U1d2c0Y05SU2V6cGxKQ0E4T3FMa2J4SXpqdWRn?oc=5"
-    },
-    {
-     "label": "Site de l'entreprise",
-     "url": "https://www.jcdecaux.com"
-    },
-    {
-     "label": "Plus de presse",
-     "url": "https://news.google.com/search?q=JCDecaux+SE+convertible"
-    }
-   ],
-   "new": false
-  },
-  {
    "key": "sec:0001104659-26-140649",
    "source": "SEC",
    "category": "redemption",
@@ -394,111 +362,6 @@
     {
      "label": "Article (Legal Desire)",
      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMkJqeEZCVUdVdHlxYTRzbmtaWVJmSE1OMXRubEJLTnJEdUt5N2lrNlFXU2dDME9aV2lRSThtRlRVZEF4SmZtOXhxWEZSQzI3YkRFbjQzT0VvXzZzSXB3WFpIazc1bDQzTlhKOVprTDk1bV9LYzExZjVJYmFxU0UxT1VCZ2RUUzF6Rkd5SXg0VURKTUpvSTZrd3phQWhaQVM1NkY3c3I1OFVIMUZLRnRDVHVSNDVNOW8yX0FHSGJXNmZLUlNUNERrSkRfLWhXdzYxb1JFZ1dvVWdsNmktekZwR0FxTnJpZEYw?oc=5"
-    }
-   ],
-   "new": false
-  },
-  {
-   "key": "sec:0001213900-26-131621",
-   "source": "SEC",
-   "category": "redemption",
-   "label": "Remboursement anticipé",
-   "company": "Laris Growth Acquisition Corp.",
-   "ticker": "LARS",
-   "title": "Laris Growth Acquisition Corp. : remboursement anticipé",
-   "date": "2026-12-22",
-   "tracked": false,
-   "terms": {},
-   "links": [
-    {
-     "label": "Communiqué officiel (pièce du 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026131621/ea031564101ex4-1.htm"
-    },
-    {
-     "label": "Dépôt 8-K à la SEC",
-     "url": "https://www.sec.gov/Archives/edgar/data/2140589/000121390026131621/0001213900-26-131621-index.htm"
-    },
-    {
-     "label": "Presse",
-     "url": "https://news.google.com/search?q=Laris+Growth+Acquisition+Corp.+convertible"
-    }
-   ],
-   "new": false
-  },
-  {
-   "key": "sec:0001193125-26-506831",
-   "source": "SEC",
-   "category": "redemption",
-   "label": "Remboursement anticipé",
-   "company": "BOYD GAMING CORP",
-   "ticker": "BYD",
-   "title": "BOYD GAMING CORP : remboursement anticipé",
-   "date": "2026-12-22",
-   "tracked": false,
-   "terms": {
-    "maturity": "2034"
-   },
-   "pitch": "Boyd Gaming Corporation operates as a multi-jurisdictional gaming and hospitality company in the United States. The company operates through four segments: Las Vegas Locals, Downtown Las Vegas, Midwest & South, and Online.",
-   "sector": "Consumer Cyclical",
-   "market_cap_usd": 5369234432.0,
-   "website": "https://www.boydgaming.com",
-   "ticker_yahoo": "BYD",
-   "links": [
-    {
-     "label": "Communiqué officiel (pièce du 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/906553/000119312526506831/d233314dex41.htm"
-    },
-    {
-     "label": "Dépôt 8-K à la SEC",
-     "url": "https://www.sec.gov/Archives/edgar/data/906553/000119312526506831/0001193125-26-506831-index.htm"
-    },
-    {
-     "label": "Site de l'entreprise",
-     "url": "https://www.boydgaming.com"
-    },
-    {
-     "label": "Presse",
-     "url": "https://news.google.com/search?q=BOYD+GAMING+CORP+convertible"
-    }
-   ],
-   "new": false
-  },
-  {
-   "key": "sec:0001552781-26-000582",
-   "source": "SEC",
-   "category": "repurchase",
-   "label": "Rachat / échange",
-   "company": "OMEROS CORP",
-   "ticker": "OMER",
-   "title": "OMEROS CORP : rachat",
-   "date": "2026-12-22",
-   "tracked": false,
-   "terms": {
-    "amount": "$7.5 million",
-    "coupon": "9.50%",
-    "maturity": "2029"
-   },
-   "pitch": "Omeros Corporation, a clinical-stage biopharmaceutical company, discovers, develops, and commercializes small-molecule and protein therapeutics, and orphan indications targeting immunologic diseases.",
-   "sector": "Healthcare",
-   "market_cap_usd": 1076743168.0,
-   "website": "https://www.omeros.com",
-   "ticker_yahoo": "OMER",
-   "links": [
-    {
-     "label": "Communiqué officiel (pièce du 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1285819/000155278126000582/e26475_omer-8k.htm"
-    },
-    {
-     "label": "Dépôt 8-K à la SEC",
-     "url": "https://www.sec.gov/Archives/edgar/data/1285819/000155278126000582/0001552781-26-000582-index.htm"
-    },
-    {
-     "label": "Site de l'entreprise",
-     "url": "https://www.omeros.com"
-    },
-    {
-     "label": "Presse",
-     "url": "https://news.google.com/search?q=OMEROS+CORP+convertible"
     }
    ],
    "new": false
@@ -5149,7 +5012,7 @@
  ],
  "fx_to_eur": {
   "EUR": 1.0,
-  "USD": 0.9332000017166138
+  "USD": 0.9368000030517578
  },
  "errors": [],
  "notified": 0
