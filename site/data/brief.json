@@ -1,105 +1,105 @@
 {
- "generated": "2026-12-26T01:30:23+00:00",
- "date": "2026-12-26",
+ "generated": "2026-12-28T16:45:05+00:00",
+ "date": "2026-12-28",
  "markets": [
   {
    "name": "S&P 500",
    "kind": "yahoo",
    "symbol": "^GSPC",
-   "value": 7430.93,
+   "value": 7397.75,
    "decimals": 2,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "unit": "",
-   "change": 52.49,
-   "change_pct": 0.71
+   "change": -33.18,
+   "change_pct": -0.45
   },
   {
    "name": "Nasdaq 100",
    "kind": "yahoo",
    "symbol": "^NDX",
-   "value": 28003.51,
+   "value": 27779.5,
    "decimals": 2,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "unit": "",
-   "change": 138.47,
-   "change_pct": 0.5
+   "change": -224.01,
+   "change_pct": -0.8
   },
   {
    "name": "Euro Stoxx 50",
    "kind": "yahoo",
    "symbol": "^STOXX50E",
-   "value": 6257.19,
+   "value": 6284.25,
    "decimals": 2,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "unit": "",
-   "change": 15.69,
-   "change_pct": 0.25
+   "change": 42.75,
+   "change_pct": 0.68
   },
   {
    "name": "VIX",
    "kind": "yahoo",
    "symbol": "^VIX",
-   "value": 14.82,
+   "value": 16.18,
    "decimals": 2,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "unit": "",
-   "change": -0.86,
-   "change_pct": -5.48
+   "change": 1.36,
+   "change_pct": 9.18
   },
   {
    "name": "EUR/USD",
    "kind": "yahoo",
    "symbol": "EURUSD=X",
-   "value": 1.0675,
+   "value": 1.0673,
    "decimals": 4,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "unit": "",
-   "change": -0.0028,
-   "change_pct": -0.26
+   "change": -0.0001,
+   "change_pct": -0.01
   },
   {
    "name": "Bitcoin",
    "kind": "yahoo",
    "symbol": "BTC-USD",
-   "value": 49974.0,
+   "value": 48337.0,
    "decimals": 0,
-   "date": "2026-12-26",
+   "date": "2026-12-28",
    "unit": "",
-   "change": 787.0,
-   "change_pct": 1.6
+   "change": -900.0,
+   "change_pct": -1.83
   },
   {
    "name": "Or",
    "kind": "yahoo",
    "symbol": "GC=F",
-   "value": 3647.0,
+   "value": 3601.0,
    "decimals": 0,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "unit": "",
-   "change": 28.0,
-   "change_pct": 0.78
+   "change": -45.0,
+   "change_pct": -1.24
   },
   {
    "name": "Brent",
    "kind": "yahoo",
    "symbol": "BZ=F",
-   "value": 90.8,
+   "value": 87.45,
    "decimals": 2,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "unit": "",
-   "change": 0.15,
-   "change_pct": 0.17
+   "change": -3.35,
+   "change_pct": -3.69
   },
   {
    "name": "High yield (HYG)",
    "kind": "yahoo",
    "symbol": "HYG",
-   "value": 76.37,
+   "value": 76.31,
    "decimals": 2,
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "unit": "",
-   "change": 0.17,
-   "change_pct": 0.22
+   "change": -0.06,
+   "change_pct": -0.08
   },
   {
    "name": "US 2 ans",
@@ -140,41 +140,50 @@
  ],
  "headlines": [
   {
-   "title": "Opinion | The Cost of Auto Tariffs: $103 Billion",
-   "source": "WSJ",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZXQ1NnbUd3NHBOOWJ2cl9DeGprbDMtdTQwYXF4OG9QTjZhc3BkS1BVbjVON2R3UTVpSkZqNnVnemJXV29XYlMyU3B3cHhmZjJCY2xKWURxU3Vsalk2eTlycEd2cUhwM1AtSVhObDd1QnZ6RTZXWkxTYXJnUXgwOExpSFhrdw?oc=5",
-   "published": "2026-12-25T20:02+00:00"
+   "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+   "source": "MarketWatch",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkVTdWpVREV3WmVvcXRUM0dRcnpIdm9sMkpGTm1WRUprYTUyUzRSdFpnSllnOEVkbGtLQkZtc2Vsb0pYYXhJbWFraDFBeFd3Qy01dmozWktjVTN3OUxHUG1ZQ0wtQjZia05FRjBET0ZneFNFM2VnSXpkTjNGWG5yQ2I5NGxSaDQ2c2FRU0pMOW5yaTl2RG1yTGRNNzd5c0lTYmppMTRyRUUzM2Etd2NHUG9ob2NlQQ?oc=5",
+   "published": "2026-12-28T15:01+00:00"
   },
   {
-   "title": "Argentine: Javier Milei prédit une \"fin inévitable\" de l’inflation et défend son bilan économique à dix mois des élections présidentielles de 2027",
-   "source": "BFM",
-   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQSXlnX2RaVzJxdFBkNTMyQVRsWjR3a2lFMHRTNW1JMTMyekZ5elZzV0FaSE05ZnhKOEw4X0s2Wm5naVh4ZnBmM0I0bk5VMmhVQk1wdHZWTEdDdG5hRVNDVi1UU0NxR2dpRmJ5eVUzcE5NaDRCaFJfXzY1Uk5CcTIzejFaMUM2UGRkdTZ1UVVvenIyMjNHOE9CaWFKcDRSNEQ4TVZBWmN4LXhkSTVHVDBrcWZVMW1fZkZkQWw3TXVhZnlfTkE1YzItZzRVY0hwQW83S0NDSzRzUVNmZVhRTmJmY2U0SWxLZUNUbzM4U2JQZUFjV1dPWjRURFNydWVOV1ZFQnBrWmNpaDd4WTBSSlQtRm9rMms0aVVnZXBuejV4enhMaWo5bVdhX08ydXduMUs3UTJF?oc=5",
-   "published": "2026-12-25T19:18+00:00"
-  },
-  {
-   "title": "Watch Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-   "source": "Bloomberg.com",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjA2MmRaRHBERlFOUk54eHB3dmlZTjRKUmtOa3BKbXI4MW9CYWZKaXY4empBMUthOExaa0luZkIxU3dtYmZjUFhncnA5dHJ2YzZaLUcwamJGdVhiREJFRXJ6UzJVVmp1dmVWb0doX29CemxTVG9WemdDWG84aGpDTjZGQnhoSmtIaGF4cFMxLUlOYWM2OWxpWl9QLTJhVzZTSXAw?oc=5",
-   "published": "2026-12-25T11:12+00:00"
-  },
-  {
-   "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
-   "source": "Barron's",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnV0VkdJNVU3dTFCNk9rcXd2NVRYLU81Y2pCdzVRWnZkNVVNVlhzUzhJTDRYSGNMTHFHbGtuTXJEaVJ2WXFZOEFYRENSWDdDMjBZMGpuUDNueUtkaG81V0kyVmdUTjJveWZGLUpyd3RqWlNaX05xTG41aEVWblpxNC12TFNpYUl0RXF6NTZCcU8tZlJLZms4VjdaQ201d0xlanZHa1BB?oc=5",
-   "published": "2026-12-25T08:31+00:00"
-  },
-  {
-   "title": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+   "title": "Gold slides over 1% as strong dollar, Fed hike bets weigh",
    "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWphYURCLU93bWx4YWhhN1Vib1JmSy1ZSmRBTExEdnFDcFA4U2VjSmJNNVd6bkNncWptbXBvN0lGUHIwWEl5ZF94U0JJYVJmTmdscFB3RTlrOWdrOXVWWDdvM3VmQkdCejFGTTRObHo4WENsMHVydEtmUFo0US1qY21OV0J6OVVad1JicUxBNk5sLWtmQ3dUOHZyRmh2QW1ORVg3X1MyeTZyMWhER05EYmNYTldrWDNYOFZpOUxWaTI?oc=5",
-   "published": "2026-12-25T05:04+00:00"
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOYkdWMmhTeWFpN0YyUVVyTVBZd1BZbUhSVGxRNUVaN0pHemVLQ1JjY1FpamZCTVVLd2FDZkxMYWpVeU43QVFGSlJJQXhZc0NVdHZiZGFUNi1Vck4yd3ZCVWFyQlVQRGJXa0pFQmt2YUI2X3ktQXFodnpydDZtcWhIMnZUV20wRzE0MF8zTHprMFFQMkJuY2hGQ2dodw?oc=5",
+   "published": "2026-12-28T14:37+00:00"
+  },
+  {
+   "title": "Pire que la Chine ou la Russie ? Trump accuse la Fed d'être « le plus dangereux ennemi » de l'Amérique",
+   "source": "Les Echos",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRG94cTdFcFNCUHpOUHhULVlhVW4zUVlPSWRwZDZqVDFjNUxJM2U3b2NFMXVxd1QxUmt6R1pJNWJZNm1HbWpiYkZXYTVqZ0ZxUEduRjJ1dlZIbDlVQ2U0cTY3Yktjak5TUXczUWN0T29DSWFWYmdlUElYNTdxVGpwQlR3RVlmbHRsbHFrU2tNdTZDNXlSb3FDQ0xsWGEyVnFScElmeUxSYnNrcWRER2R0b1l2TEh6QjdyM3J3dy01YlhZT19MN1MzUGFoMmhzTUNtS2txVlZkNWV4Mm1JOWhBWURSME9SOVpEVHg5VmJCcmFNUVU?oc=5",
+   "published": "2026-12-28T14:13+00:00"
+  },
+  {
+   "title": "Corporate America’s Pricing Habits Pose a Challenge for the Fed",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQm9sSVV5N2pYcVY3ZFNqWUc5STFNamRzQzhmU1Bfdl9Db0RmYXRTb01NZ1V6UmZIcUMxeUczQlMwV1B5ZVJFUlpqNUIyekl6dWNyYU5YcHU4cXZFU1RIX2NsOUNLTndNZDg1YjM3aG1aRFA5V2xHN3JPRXd3Zy1VamxBaENmRl9CZTRQbFhKX3BaN3hud1RiQmgxNTdiampLcVQyU2NVcld6UFRiNl9N?oc=5",
+   "published": "2026-12-28T13:34+00:00"
+  },
+  {
+   "title": "Jusqu'à 700 euros? En 2027, le Livret A rapportera beaucoup plus que cette année",
+   "source": "RMC",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWkwtcUdwUWphYzFfUEZhTGpHU1ExLUgwYURoTVZIQTM4MHdFRG1RRXZ2N0hIQll5eE05d2xOUkx6NWRKZEhpeTRZSWFRT094MzZrU1FZUW9RVUhPMlE3dUJhOWo4TWNkaE1zeFJ2VHNiVjN6Ynh6LWtYNTEySFRtMURQbzJpZmUxa1hfTjhJaFZiSW9Sa2hTMnpRMFlZNEczUVo4emlDWWp6Q3gtRHpXY1R5aGdpV1JiSE1HRWVGOVl0d3RCdUlXMHNTVG9IMW5SYnNjc2hfa29UMEZuZTNqSg?oc=5",
+   "published": "2026-12-28T13:19+00:00"
   }
  ],
  "alerts": [
   {
-   "key": "stock-move:MSTR_0_2030:2026-12-26",
+   "key": "stock-move:MSTR_0_2030:2026-12-28",
    "level": "warn",
-   "title": "MSTR 0 % 2030 : action +7.3 %",
+   "title": "MSTR 0 % 2030 : action -5.0 %",
+   "body": "Mouvement du sous-jacent supérieur à 5 % sur la séance.",
+   "group": "CB",
+   "url": "",
+   "new": true
+  },
+  {
+   "key": "stock-move:ASTS_1.625_2034:2026-12-28",
+   "level": "warn",
+   "title": "ASTS 1.625 % 2034 : action -5.8 %",
    "body": "Mouvement du sous-jacent supérieur à 5 % sur la séance.",
    "group": "CB",
    "url": "",
@@ -183,7 +192,7 @@
   {
    "key": "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
    "level": "info",
-   "title": "MSTR 0 % 2030 : ouverture du soft call dans 69 j",
+   "title": "MSTR 0 % 2030 : ouverture du soft call dans 67 j",
    "body": "Ouverture du soft call le 2027-03-05.",
    "group": "CB",
    "url": "",
@@ -201,13 +210,13 @@
    "maturity": "2030-03-01",
    "coupon": 0.0,
    "snapshot_date": "2026-12-21",
-   "spot_date": "2026-12-24",
-   "spot": 65.9,
-   "spot_change_pct": 7.31,
-   "model_price": 90.82,
-   "parity": 15.2,
-   "delta": 0.028,
-   "premium_pct": 497.3,
+   "spot_date": "2026-12-28",
+   "spot": 62.58,
+   "spot_change_pct": -5.04,
+   "model_price": 90.78,
+   "parity": 14.44,
+   "delta": 0.125,
+   "premium_pct": 528.7,
    "volatility": 0.8591,
    "credit_spread": 0.0395,
    "market_price": null,
@@ -226,13 +235,13 @@
    "maturity": "2030-01-15",
    "coupon": 0.0075,
    "snapshot_date": "2026-12-21",
-   "spot_date": "2026-12-24",
-   "spot": 274.21,
-   "spot_change_pct": 0.35,
-   "model_price": 104.72,
-   "parity": 80.36,
-   "delta": 0.585,
-   "premium_pct": 30.3,
+   "spot_date": "2026-12-28",
+   "spot": 273.29,
+   "spot_change_pct": -0.34,
+   "model_price": 104.56,
+   "parity": 80.09,
+   "delta": 0.582,
+   "premium_pct": 30.5,
    "volatility": 0.3532,
    "credit_spread": 0.0059,
    "market_price": null,
@@ -251,13 +260,13 @@
    "maturity": "2032-09-15",
    "coupon": 0.0,
    "snapshot_date": "2026-12-21",
-   "spot_date": "2026-12-24",
-   "spot": 85.29,
-   "spot_change_pct": 0.2,
-   "model_price": 87.77,
-   "parity": 44.56,
-   "delta": 0.326,
-   "premium_pct": 97.0,
+   "spot_date": "2026-12-28",
+   "spot": 83.25,
+   "spot_change_pct": -2.39,
+   "model_price": 87.44,
+   "parity": 43.5,
+   "delta": 0.406,
+   "premium_pct": 101.0,
    "volatility": 0.4317,
    "credit_spread": 0.0082,
    "market_price": null,
@@ -276,13 +285,13 @@
    "maturity": "2034-02-01",
    "coupon": 0.01625,
    "snapshot_date": "2026-12-21",
-   "spot_date": "2026-12-24",
-   "spot": 27.83,
-   "spot_change_pct": -2.56,
-   "model_price": 87.04,
-   "parity": 34.97,
-   "delta": 0.863,
-   "premium_pct": 148.9,
+   "spot_date": "2026-12-28",
+   "spot": 26.23,
+   "spot_change_pct": -5.77,
+   "model_price": 85.32,
+   "parity": 32.96,
+   "delta": 0.857,
+   "premium_pct": 158.9,
    "volatility": 0.9558,
    "credit_spread": 0.042,
    "market_price": null,
@@ -301,13 +310,13 @@
    "maturity": "2030-02-18",
    "coupon": 0.007,
    "snapshot_date": "2026-12-21",
-   "spot_date": "2026-12-24",
-   "spot": 116.6,
-   "spot_change_pct": 0.39,
-   "model_price": 101.57,
-   "parity": 89.6,
-   "delta": 0.471,
-   "premium_pct": 13.4,
+   "spot_date": "2026-12-28",
+   "spot": 116.65,
+   "spot_change_pct": 0.04,
+   "model_price": 101.59,
+   "parity": 89.64,
+   "delta": 0.472,
+   "premium_pct": 13.3,
    "volatility": 0.2393,
    "credit_spread": 0.0069,
    "market_price": null,
@@ -317,4703 +326,4656 @@
    }
   }
  ],
- "deals": [
-  {
-   "key": "sec:0001104659-26-140649",
-   "source": "SEC",
-   "category": "redemption",
-   "label": "Remboursement anticipé",
-   "company": "Kartoon Studios Acquisition Corp",
-   "ticker": "KACQ",
-   "title": "Kartoon Studios Acquisition Corp : remboursement anticipé",
-   "date": "2026-12-23",
-   "tracked": false,
-   "terms": {},
-   "links": [
-    {
-     "label": "Communiqué officiel (pièce du 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926140649/tm2627415d26_ex99-1.htm"
-    },
-    {
-     "label": "Dépôt 8-K à la SEC",
-     "url": "https://www.sec.gov/Archives/edgar/data/2160422/000110465926140649/0001104659-26-140649-index.htm"
-    },
-    {
-     "label": "Presse",
-     "url": "https://news.google.com/search?q=Kartoon+Studios+Acquisition+Corp+convertible"
-    }
-   ],
-   "new": false
-  },
-  {
-   "key": "press:https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMkJqeEZCVUdVdHlxYTRzbmtaWVJmSE1OMXRubEJLTnJEdUt5N2lrNlFXU2dDME9aV2lRSThtRlRVZEF4SmZtOXhxWEZSQzI3YkRFbjQzT0VvXzZzSXB3WFpIazc1bDQzTlhKOVprTDk1bV9LYzExZjVJYmFxU0UxT1VCZ2RUUzF6Rkd5SXg0VURKTUpvSTZrd3phQWhaQVM1NkY3c3I1OFVIMUZLRnRDVHVSNDVNOW8yX0FHSGJXNmZLUlNUNERrSkRfLWhXdzYxb1JFZ1dvVWdsNmktekZwR0FxTnJpZEYw?oc=5",
-   "source": "Presse",
-   "category": "repurchase",
-   "label": "Rachat / échange",
-   "company": "Latham",
-   "ticker": "",
-   "title": "Latham Advises on Kanzhun Limited’s US$495 Million Convertible Senior Notes Offering and US$180 Million Concurrent Delta Repurchase",
-   "date": "2026-12-23",
-   "tracked": false,
-   "terms": {
-    "amount": "USD 495 m"
-   },
-   "links": [
-    {
-     "label": "Article (Legal Desire)",
-     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMkJqeEZCVUdVdHlxYTRzbmtaWVJmSE1OMXRubEJLTnJEdUt5N2lrNlFXU2dDME9aV2lRSThtRlRVZEF4SmZtOXhxWEZSQzI3YkRFbjQzT0VvXzZzSXB3WFpIazc1bDQzTlhKOVprTDk1bV9LYzExZjVJYmFxU0UxT1VCZ2RUUzF6Rkd5SXg0VURKTUpvSTZrd3phQWhaQVM1NkY3c3I1OFVIMUZLRnRDVHVSNDVNOW8yX0FHSGJXNmZLUlNUNERrSkRfLWhXdzYxb1JFZ1dvVWdsNmktekZwR0FxTnJpZEYw?oc=5"
-    }
-   ],
-   "new": false
-  }
- ],
+ "deals": [],
  "edgar": "ok",
  "quotes": [
   [
    "A",
    "Agilent Technologies",
    "USD",
+   185.31,
    185.35,
-   183.83,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AAPL",
    "Apple Inc.",
    "USD",
+   343.74,
    345.67,
-   342.43,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ABBV",
    "AbbVie",
    "USD",
+   293.95,
    292.62,
-   290.74,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ABI.BR",
    "Anheuser-Busch InBev",
    "EUR",
+   70.34,
    70.44,
-   70.72,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ABNB",
    "Airbnb",
    "USD",
+   181.81,
    184.62,
-   183.6,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ABT",
    "Abbott Laboratories",
    "USD",
+   107.77,
    108.03,
-   106.77,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AC.PA",
    "Accor",
    "EUR",
+   50.1,
    50.48,
-   49.81,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ACA.PA",
    "Crédit Agricole",
    "EUR",
+   15.805,
    15.72,
-   15.65,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ACGL",
    "Arch Capital Group",
    "USD",
+   103.94,
    103.32,
-   102.37,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ACN",
    "Accenture",
    "USD",
+   228.75,
    225.76,
-   223.89,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AD.AS",
    "Ahold Delhaize",
    "EUR",
+   36.44,
    36.52,
-   36.23,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ADBE",
    "Adobe Inc.",
    "USD",
+   207.61,
    209.3,
-   205.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ADI",
    "Analog Devices",
    "USD",
+   358.4,
    359.32,
-   362.62,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ADM",
    "Archer Daniels Midland",
    "USD",
+   62.256,
    61.89,
-   61.35,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ADP",
    "Automatic Data Processing",
    "USD",
+   319.91,
    317.59,
-   312.5,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ADS.DE",
    "Adidas",
    "EUR",
+   164.85,
    162.65,
-   161.7,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "ADSK",
    "Autodesk",
    "USD",
+   217.16,
    218.67,
-   215.8,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ADYEN.AS",
    "Adyen",
    "EUR",
+   848.8,
    846.4,
-   844.6,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AEE",
    "Ameren",
    "USD",
+   109.88,
    109.73,
-   108.6,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AEP",
    "American Electric Power",
    "USD",
+   127.18,
    126.73,
-   125.46,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AFL",
    "Aflac",
    "USD",
+   117.05,
    116.3,
-   115.27,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AI.PA",
    "Air Liquide",
    "EUR",
+   186.1,
    186.0,
-   184.88,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AIG",
    "American International Group",
    "USD",
+   77.81,
    77.43,
-   76.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AIR.PA",
    "Airbus",
    "EUR",
+   209.6,
    210.2,
-   210.35,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AIZ",
    "Assurant",
    "USD",
+   305.99,
    305.41,
-   303.78,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AJG",
    "Arthur J. Gallagher & Co.",
    "USD",
+   288.94,
    286.67,
-   282.68,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AKAM",
    "Akamai Technologies",
    "USD",
+   116.45,
    118.59,
-   117.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ALB",
    "Albemarle Corporation",
    "USD",
+   81.645,
    82.71,
-   82.54,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ALGN",
    "Align Technology",
    "USD",
+   146.42,
    147.23,
-   146.45,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ALL",
    "Allstate",
    "USD",
+   264.3451,
    264.27,
-   260.9,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ALLE",
    "Allegion",
    "USD",
+   182.905,
    182.76,
-   180.92,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ALV.DE",
    "Allianz",
    "EUR",
+   484.9,
    482.6,
-   475.1,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "AMAT",
    "Applied Materials",
    "USD",
+   299.63,
    297.52,
-   302.12,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AMCR",
    "Amcor",
    "USD",
+   41.3,
    41.39,
-   41.01,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AMD",
    "Advanced Micro Devices",
    "USD",
+   470.79,
    481.1,
-   487.62,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AME",
    "Ametek",
    "USD",
+   241.765,
    241.45,
-   241.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AMGN",
    "Amgen",
    "USD",
+   476.29,
    476.44,
-   473.88,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AMP",
    "Ameriprise Financial",
    "USD",
+   482.88,
    484.98,
-   478.6,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AMT",
    "American Tower",
    "USD",
+   205.14,
    204.29,
-   201.18,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AMZN",
    "Amazon",
    "USD",
+   273.2899,
    274.21,
-   273.24,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ANET",
    "Arista Networks",
    "USD",
+   233.55,
    234.54,
-   231.83,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AON",
    "Aon plc",
    "USD",
+   330.67,
    328.8,
-   324.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AOS",
    "A. O. Smith",
    "USD",
+   61.715,
    61.64,
-   61.24,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "APA",
    "APA Corporation",
    "USD",
+   42.28,
    41.91,
-   41.57,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "APD",
    "Air Products",
    "USD",
+   297.3722,
    296.16,
-   293.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "APH",
    "Amphenol",
    "USD",
+   78.27,
    78.47,
-   78.31,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "APO",
    "Apollo Global Management",
    "USD",
+   116.6,
    116.71,
-   115.67,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "APP",
    "AppLovin",
    "USD",
+   498.0,
    505.65,
-   496.49,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "APTV",
    "Aptiv",
    "USD",
+   37.26,
    37.58,
-   37.31,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ARE",
    "Alexandria Real Estate Equities",
    "USD",
+   40.135,
    40.16,
-   39.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ARES",
    "Ares Management",
    "USD",
+   130.99,
    132.31,
-   130.69,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ARGX.BR",
    "Argenx",
    "EUR",
+   1089.0,
    1088.5,
-   1081.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ASML.AS",
    "ASML Holding",
    "EUR",
+   1293.0,
    1271.8,
-   1262.2,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ATO",
    "Atmos Energy",
    "USD",
+   167.495,
    166.95,
-   165.46,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AVGO",
    "Broadcom",
    "USD",
+   397.46,
    398.38,
-   399.65,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AVY",
    "Avery Dennison",
    "USD",
+   176.02,
    176.04,
-   173.58,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AWK",
    "American Water Works",
    "USD",
+   154.33,
    153.79,
-   152.28,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AXON",
    "Axon Enterprise",
    "USD",
+   429.16,
    440.53,
-   423.93,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AXP",
    "American Express",
    "USD",
+   307.01,
    306.66,
-   302.54,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "AZO",
    "AutoZone",
    "USD",
+   3074.5701,
    3055.0601,
-   2978.76,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BA",
    "Boeing",
    "USD",
+   160.63,
    162.22,
-   161.19,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BAC",
    "Bank of America",
    "USD",
+   47.1501,
    47.45,
-   46.89,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BALL",
    "Ball Corporation",
    "USD",
+   65.445,
    64.78,
-   63.98,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BAS.DE",
    "BASF",
    "EUR",
+   50.61,
    50.15,
-   49.94,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "BAX",
    "Baxter International",
    "USD",
+   26.45,
    26.43,
-   26.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BAYN.DE",
    "Bayer",
    "EUR",
+   55.9,
    55.84,
-   55.44,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "BBVA.MC",
    "BBVA",
    "EUR",
+   21.85,
    21.81,
-   21.68,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BBY",
    "Best Buy",
    "USD",
+   94.73,
    92.65,
-   92.47,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BDX",
    "Becton Dickinson",
    "USD",
+   213.43,
    212.41,
-   210.63,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BE",
    "Bloom Energy",
    "USD",
+   209.54,
    212.42,
-   217.51,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BEN",
    "Franklin Resources",
    "USD",
+   31.47,
    31.39,
-   31.24,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BF-B",
    "Brown–Forman",
    "USD",
+   27.64,
    27.75,
-   27.35,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BG",
    "Bunge Global",
    "USD",
+   88.605,
    87.81,
-   87.41,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BIIB",
    "Biogen",
    "USD",
+   304.3,
    304.43,
-   300.63,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BKNG",
    "Booking Holdings",
    "USD",
+   151.49,
    153.0,
-   151.22,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BKR",
    "Baker Hughes",
    "USD",
+   48.755,
    48.82,
-   48.28,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BLK",
    "BlackRock",
    "USD",
+   1138.03,
    1142.03,
-   1129.72,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BMW.DE",
    "BMW",
    "EUR",
+   62.14,
    62.7,
-   61.3,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "BMY",
    "Bristol Myers Squibb",
    "USD",
+   56.755,
    56.53,
-   56.1,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BN.PA",
    "Danone",
    "EUR",
+   67.06,
    66.84,
-   66.56,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BNP.PA",
    "BNP Paribas",
    "EUR",
+   96.35,
    95.51,
-   95.3,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BNY",
    "BNY Mellon",
    "USD",
+   142.165,
    142.04,
-   141.28,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BR",
    "Broadridge Financial Solutions",
    "USD",
+   198.39,
    198.3,
-   196.99,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BRK-B",
    "Berkshire Hathaway",
    "USD",
+   590.4218,
    587.84,
-   585.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BRO",
    "Brown & Brown",
    "USD",
+   74.77,
    74.2,
-   73.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BSX",
    "Boston Scientific",
    "USD",
+   46.91,
    47.05,
-   46.53,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BVI.PA",
    "Bureau Veritas",
    "EUR",
+   32.83,
    32.79,
-   32.65,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BX",
    "Blackstone Inc.",
    "USD",
+   115.29,
    115.67,
-   113.54,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BXP",
    "BXP, Inc.",
    "USD",
+   64.315,
    63.85,
-   63.24,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "C",
    "Citigroup",
    "USD",
+   111.425,
    112.22,
-   111.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CA.PA",
    "Carrefour",
    "EUR",
+   13.34,
    13.375,
-   13.25,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CAH",
    "Cardinal Health",
    "USD",
+   280.21,
    278.85,
-   278.11,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CAP.PA",
    "Capgemini",
    "EUR",
+   129.95,
    129.75,
-   128.95,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CARR",
    "Carrier Global",
    "USD",
+   50.665,
    50.98,
-   50.56,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CASY",
    "Casey's",
    "USD",
+   778.86,
    783.73,
-   792.37,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CAT",
    "Caterpillar Inc.",
    "USD",
+   586.125,
    588.78,
-   586.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CB",
    "Chubb Limited",
    "USD",
+   364.75,
    362.98,
-   360.47,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CBOE",
    "Cboe Global Markets",
    "USD",
+   376.205,
    373.37,
-   373.1,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CBRE",
    "CBRE Group",
    "USD",
+   139.96,
    139.8,
-   137.75,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CCI",
    "Crown Castle",
    "USD",
+   91.9,
    91.89,
-   90.51,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CCL",
    "Carnival Corporation",
    "USD",
+   29.815,
    30.51,
-   30.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CDNS",
    "Cadence Design Systems",
    "USD",
+   278.855,
    279.62,
-   278.68,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CDW",
    "CDW Corporation",
    "USD",
+   187.62,
    188.06,
-   184.87,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CEG",
    "Constellation Energy",
    "USD",
+   274.22,
    280.655,
-   281.66,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CF",
    "CF Industries",
    "USD",
+   110.95,
    110.72,
-   109.59,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CFG",
    "Citizens Financial Group",
    "USD",
+   55.785,
    55.92,
-   55.31,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CHD",
    "Church & Dwight",
    "USD",
+   109.8,
    110.75,
-   110.19,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CHRW",
    "C.H. Robinson",
    "USD",
+   147.1,
    147.33,
-   147.37,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CHTR",
    "Charter Communications",
    "USD",
+   186.21,
    184.47,
-   179.18,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CI",
    "Cigna",
    "USD",
+   265.235,
    264.71,
-   262.76,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CIEN",
    "Ciena",
    "USD",
+   263.12,
    267.35,
-   274.38,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CINF",
    "Cincinnati Financial",
    "USD",
+   181.42,
    180.55,
-   178.65,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CL",
    "Colgate-Palmolive",
    "USD",
+   96.46,
    96.31,
-   95.81,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CLX",
    "Clorox",
    "USD",
+   104.0,
    105.84,
-   103.7,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CMCSA",
    "Comcast",
    "USD",
+   27.585,
    27.36,
-   27.1,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CME",
    "CME Group",
    "USD",
+   321.98,
    321.96,
-   319.65,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CMG",
    "Chipotle Mexican Grill",
    "USD",
+   37.185,
    37.17,
-   37.04,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CMI",
    "Cummins",
    "USD",
+   452.76,
    456.52,
-   452.29,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CMS",
    "CMS Energy",
    "USD",
+   71.29,
    70.95,
-   70.17,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CNC",
    "Centene Corporation",
    "USD",
+   63.77,
    64.35,
-   63.93,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CNP",
    "CenterPoint Energy",
    "USD",
+   40.94,
    40.84,
-   40.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "COF",
    "Capital One",
    "USD",
+   171.05,
    171.88,
-   170.83,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "COHR",
    "Coherent Corp.",
    "USD",
+   250.68,
    257.4,
-   261.73,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "COIN",
    "Coinbase",
    "USD",
+   97.25,
    101.72,
-   98.23,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "COO",
    "Cooper Companies (The)",
    "USD",
+   58.83,
    59.07,
-   59.14,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "COP",
    "ConocoPhillips",
    "USD",
+   137.51,
    136.24,
-   135.37,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "COR",
    "Cencora",
    "USD",
+   365.92,
    363.28,
-   360.89,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "COST",
    "Costco",
    "USD",
+   1055.6949,
    1051.8101,
-   1046.5699,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CPAY",
    "Corpay",
    "USD",
+   470.2825,
    470.85,
-   465.88,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CPRT",
    "Copart",
    "USD",
+   33.975,
    34.14,
-   33.83,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CPT",
    "Camden Property Trust",
    "USD",
+   102.13,
    101.76,
-   100.18,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CRH",
    "CRH plc",
    "USD",
+   88.545,
    88.5,
-   87.7,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CRL",
    "Charles River Laboratories",
    "USD",
+   361.77,
    360.28,
-   352.73,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CRM",
    "Salesforce",
    "USD",
+   155.16,
    156.67,
-   153.8,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CRWD",
    "CrowdStrike",
    "USD",
+   256.5,
    259.64,
-   257.07,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CS.PA",
    "Axa",
    "EUR",
+   48.86,
    48.73,
-   48.5,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CSCO",
    "Cisco",
    "USD",
+   132.14,
    133.23,
-   131.09,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CSGP",
    "CoStar Group",
    "USD",
+   31.95,
    32.16,
-   31.36,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CSX",
    "CSX Corporation",
    "USD",
+   49.8,
    49.51,
-   49.09,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CTAS",
    "Cintas",
    "USD",
+   230.215,
    228.32,
-   225.12,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CTSH",
    "Cognizant",
    "USD",
+   60.98,
    60.64,
-   59.72,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CVNA",
    "Carvana",
    "USD",
+   79.855,
    80.65,
-   81.49,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CVS",
    "CVS Health",
    "USD",
+   80.08,
    80.43,
-   79.34,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "CVX",
    "Chevron Corporation",
    "USD",
+   212.14,
    209.73,
-   208.5,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "D",
    "Dominion Energy",
    "USD",
+   67.24,
    66.98,
-   66.64,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DAL",
    "Delta Air Lines",
    "USD",
+   83.425,
    84.25,
-   83.6,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DASH",
    "DoorDash",
    "USD",
+   174.405,
    177.34,
-   174.54,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DB1.DE",
    "Deutsche Börse",
    "EUR",
+   325.6,
    324.7,
-   319.8,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "DBK.DE",
    "Deutsche Bank",
    "EUR",
+   30.815,
    30.52,
-   30.095,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "DD",
    "DuPont",
    "USD",
+   153.26,
    151.87,
-   151.11,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DDOG",
    "Datadog",
    "USD",
+   193.1,
    196.83,
-   195.2,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DE",
    "Deere & Company",
    "USD",
+   637.5,
    641.24,
-   638.08,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DECK",
    "Deckers Brands",
    "USD",
+   75.35,
    76.37,
-   75.37,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DELL",
    "Dell Technologies",
    "USD",
+   352.49,
    369.71,
-   360.77,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DG",
    "Dollar General",
    "USD",
+   142.535,
    139.51,
-   140.65,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DG.PA",
    "Vinci",
    "EUR",
+   116.65,
    116.6,
-   116.15,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DGX",
    "Quest Diagnostics",
    "USD",
+   271.935,
    271.21,
-   270.49,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DHI",
    "D. R. Horton",
    "USD",
+   131.31,
    131.49,
-   131.24,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DHL.DE",
    "Deutsche Post",
    "EUR",
+   58.86,
    58.56,
-   57.76,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "DHR",
    "Danaher Corporation",
    "USD",
+   238.89,
    239.49,
-   236.64,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DIS",
    "Walt Disney Company (The)",
    "USD",
+   134.99,
    136.27,
-   134.94,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DLR",
    "Digital Realty",
    "USD",
+   174.865,
    174.65,
-   173.76,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DLTR",
    "Dollar Tree",
    "USD",
+   153.59,
    147.31,
-   148.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DOC",
    "Healthpeak Properties",
    "USD",
+   20.985,
    20.99,
-   20.67,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DOV",
    "Dover Corporation",
    "USD",
+   196.54,
    196.19,
-   195.38,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DOW",
    "Dow Inc.",
    "USD",
+   26.33,
    26.06,
-   25.73,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DPZ",
    "Domino's",
    "USD",
+   381.51,
    378.61,
-   372.15,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DRI",
    "Darden Restaurants",
    "USD",
+   246.1,
    244.86,
-   243.34,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DSY.PA",
    "Dassault Systèmes",
    "EUR",
+   23.64,
    23.47,
-   23.46,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DTE",
    "DTE Energy",
    "USD",
+   138.01,
    137.79,
-   136.13,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DTE.DE",
    "Deutsche Telekom",
    "EUR",
+   29.36,
    29.17,
-   28.87,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "DUK",
    "Duke Energy",
    "USD",
+   129.86,
    129.14,
-   127.59,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DVA",
    "DaVita",
    "USD",
+   165.8,
    165.17,
-   163.18,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DVN",
    "Devon Energy",
    "USD",
+   43.545,
    43.59,
-   42.86,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "DXCM",
    "Dexcom",
    "USD",
+   81.51,
    81.62,
-   80.56,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EBAY",
    "eBay Inc.",
    "USD",
+   97.95,
    98.54,
-   98.3,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ECHO",
    "EchoStar",
    "USD",
+   100.26,
    102.89,
-   103.05,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ECL",
    "Ecolab",
    "USD",
+   307.22,
    306.82,
-   304.65,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ED",
    "Consolidated Edison",
    "USD",
+   118.45,
    118.09,
-   116.59,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EFX",
    "Equifax",
    "USD",
+   173.84,
    173.16,
-   170.62,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EG",
    "Everest Group",
    "USD",
+   406.22,
    403.25,
-   397.74,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EIX",
    "Edison International",
    "USD",
+   65.19,
    64.84,
-   64.36,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EL",
    "Estée Lauder Companies (The)",
    "USD",
+   102.28,
    104.07,
-   104.96,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EL.PA",
    "EssilorLuxottica",
    "EUR",
+   158.0,
    158.75,
-   158.7,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ELV",
    "Elevance Health",
    "USD",
+   388.06,
    387.53,
-   383.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EME",
    "Emcor",
    "USD",
+   689.63,
    690.09,
-   691.94,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EMR",
    "Emerson Electric",
    "USD",
+   164.72,
    164.39,
-   164.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EN.PA",
    "Bouygues",
    "EUR",
+   48.35,
    48.55,
-   48.27,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ENEL.MI",
    "Enel",
    "EUR",
+   10.102,
    10.078,
-   9.995,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "ENGI.PA",
    "Engie",
    "EUR",
+   26.74,
    26.61,
-   26.54,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ENI.MI",
    "Eni",
    "EUR",
+   24.665,
    24.47,
-   24.53,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "ENR.DE",
    "Siemens Energy",
    "EUR",
+   137.92,
    136.84,
-   132.7,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "ENX.PA",
    "Euronext",
    "EUR",
+   180.5,
    179.7,
-   180.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EOG",
    "EOG Resources",
    "USD",
+   148.67,
    147.72,
-   146.37,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EQIX",
    "Equinix",
    "USD",
+   1076.885,
    1072.96,
-   1061.9301,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EQT",
    "EQT Corporation",
    "USD",
+   47.81,
    48.75,
-   48.24,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ERF.PA",
    "Eurofins Scientific",
    "EUR",
+   94.48,
    94.14,
-   94.14,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ERIE",
    "Erie Indemnity",
    "USD",
+   257.0,
    254.04,
-   250.84,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ES",
    "Eversource Energy",
    "USD",
+   70.55,
    70.31,
-   69.27,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ESS",
    "Essex Property Trust",
    "USD",
+   282.64,
    282.1,
-   278.26,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ETN",
    "Eaton Corporation",
    "USD",
+   335.495,
    335.28,
-   335.89,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ETR",
    "Entergy",
    "USD",
+   106.91,
    106.73,
-   105.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EVRG",
    "Evergy",
    "USD",
+   84.92,
    84.62,
-   83.8,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EW",
    "Edwards Lifesciences",
    "USD",
+   105.695,
    106.12,
-   105.77,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EXC",
    "Exelon",
    "USD",
+   44.185,
    44.05,
-   43.69,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EXE",
    "Expand Energy",
    "USD",
+   84.67,
    86.14,
-   85.2,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EXPD",
    "Expeditors International",
    "USD",
+   204.47,
    202.91,
-   201.35,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EXPE",
    "Expedia Group",
    "USD",
+   231.555,
    235.88,
-   233.08,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "EXR",
    "Extra Space Storage",
    "USD",
+   159.21,
    159.13,
-   157.73,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "F",
    "Ford Motor Company",
    "USD",
+   12.505,
    12.75,
-   12.59,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FANG",
    "Diamondback Energy",
    "USD",
+   176.28,
    174.95,
-   172.18,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FAST",
    "Fastenal",
    "USD",
+   52.545,
    52.43,
-   52.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FCX",
    "Freeport-McMoRan",
    "USD",
+   50.88,
    51.18,
-   51.53,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FDS",
    "FactSet",
    "USD",
+   313.08,
    310.44,
-   303.12,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FDX",
    "FedEx",
    "USD",
+   314.8,
    311.5,
-   309.44,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FDXF",
    "FedEx Freight",
    "USD",
+   125.405,
    124.74,
-   124.21,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FE",
    "FirstEnergy",
    "USD",
+   46.02,
    45.8,
-   45.43,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FERG",
    "Ferguson Enterprises",
    "USD",
+   243.06,
    241.89,
-   241.35,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FFIV",
    "F5, Inc.",
    "USD",
+   446.2401,
    450.1,
-   448.04,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FGR.PA",
    "Eiffage",
    "EUR",
-   113.2,
    112.95,
-   "2026-12-24"
+   113.2,
+   "2026-12-28"
   ],
   [
    "FICO",
    "Fair Isaac",
    "USD",
+   637.53,
    635.17,
-   625.23,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FIS",
    "Fidelity National Information Services",
    "USD",
+   25.305,
    25.01,
-   24.6,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FISV",
    "Fiserv",
    "USD",
+   50.8,
    50.65,
-   50.58,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FITB",
    "Fifth Third Bancorp",
    "USD",
+   47.205,
    47.27,
-   46.88,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FIX",
    "Comfort Systems USA",
    "USD",
+   1181.36,
    1191.33,
-   1207.88,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FLEX",
    "Flex Ltd.",
    "USD",
+   84.3101,
    85.31,
-   85.27,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FOX",
    "Fox Corporation (Class B)",
    "USD",
+   66.02,
    66.17,
-   65.04,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FOXA",
    "Fox Corporation (Class A)",
    "USD",
+   74.035,
    74.13,
-   72.78,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FRT",
    "Federal Realty Investment Trust",
    "USD",
+   111.045,
    110.4,
-   109.49,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FSLR",
    "First Solar",
    "USD",
+   149.605,
    149.78,
-   150.71,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FTNT",
    "Fortinet",
    "USD",
+   201.5,
    202.14,
-   199.41,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "FTV",
    "Fortive",
    "USD",
+   65.01,
    65.05,
-   64.68,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GD",
    "General Dynamics",
    "USD",
+   381.11,
    381.32,
-   379.17,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GDDY",
    "GoDaddy",
    "USD",
+   104.115,
    105.16,
-   102.85,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GE",
    "GE Aerospace",
    "USD",
+   359.065,
    360.12,
-   356.07,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GEHC",
    "GE HealthCare",
    "USD",
+   79.94,
    79.63,
-   79.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GEN",
    "Gen Digital",
    "USD",
+   32.425,
    32.82,
-   32.23,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GEV",
    "GE Vernova",
    "USD",
+   807.315,
    813.74,
-   814.77,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GILD",
    "Gilead Sciences",
    "USD",
+   165.3,
    163.33,
-   161.97,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GIS",
    "General Mills",
    "USD",
+   31.4,
    30.93,
-   30.25,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GL",
    "Globe Life",
    "USD",
+   142.55,
    142.88,
-   141.79,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GLE.PA",
    "Société Générale",
    "EUR",
+   70.38,
    69.98,
-   69.79,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GLW",
    "Corning Inc.",
    "USD",
+   106.305,
    107.11,
-   109.1,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GM",
    "General Motors",
    "USD",
+   90.71,
    91.67,
-   90.61,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GNRC",
    "Generac",
    "USD",
+   241.73,
    239.55,
-   225.12,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GOOG",
    "Alphabet Inc. (Class C)",
    "USD",
+   284.42,
    289.2,
-   285.5,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GOOGL",
    "Alphabet Inc. (Class A)",
    "USD",
+   288.6024,
    292.91,
-   289.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GPC",
    "Genuine Parts Company",
    "USD",
+   119.23,
    119.51,
-   118.44,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GPN",
    "Global Payments",
    "USD",
+   90.52,
    90.33,
-   89.46,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GRMN",
    "Garmin",
    "USD",
+   285.18,
    285.71,
-   281.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GS",
    "Goldman Sachs",
    "USD",
+   815.3932,
    819.19,
-   815.61,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "GWW",
    "W. W. Grainger",
    "USD",
+   1426.96,
    1433.16,
-   1426.35,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HAL",
    "Halliburton",
    "USD",
+   31.19,
    31.01,
-   30.51,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HAS",
    "Hasbro",
    "USD",
+   108.655,
    107.53,
-   107.45,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HBAN",
    "Huntington Bancshares",
    "USD",
+   13.495,
    13.59,
-   13.39,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HCA",
    "HCA Healthcare",
    "USD",
+   516.22,
    515.47,
-   509.41,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HD",
    "Home Depot (The)",
    "USD",
+   331.85,
    332.4,
-   331.41,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HIG",
    "Hartford (The)",
    "USD",
+   129.95,
    129.28,
-   127.76,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HII",
    "Huntington Ingalls Industries",
    "USD",
+   319.895,
    322.18,
-   317.3,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HLT",
    "Hilton Worldwide",
    "USD",
+   357.76,
    357.28,
-   351.93,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HO.PA",
    "Thales",
    "EUR",
+   286.5,
    283.1,
-   283.2,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HON",
    "Honeywell Technologies",
    "USD",
+   235.21,
    234.48,
-   231.82,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HONA",
    "Honeywell Aerospace",
    "USD",
+   172.42,
    174.0,
-   173.29,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HOOD",
    "Robinhood Markets",
    "USD",
+   73.94,
    76.64,
-   75.76,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HPE",
    "Hewlett Packard Enterprise",
    "USD",
+   49.72,
    50.92,
-   49.95,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HPQ",
    "HP Inc.",
    "USD",
+   32.135,
    32.94,
-   32.02,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HRL",
    "Hormel Foods",
    "USD",
+   18.89,
    18.73,
-   18.5,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HSIC",
    "Henry Schein",
    "USD",
+   86.0175,
    86.53,
-   85.94,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HST",
    "Host Hotels & Resorts",
    "USD",
+   24.085,
    23.99,
-   24.04,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HSY",
    "Hershey Company (The)",
    "USD",
+   180.8,
    174.74,
-   172.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HUBB",
    "Hubbell Incorporated",
    "USD",
+   447.59,
    444.82,
-   443.03,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HUM",
    "Humana",
    "USD",
+   435.965,
    435.11,
-   433.875,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "HWM",
    "Howmet Aerospace",
    "USD",
+   248.37,
    249.84,
-   247.61,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IBE.MC",
    "Iberdrola",
    "EUR",
+   23.91,
    23.9,
-   23.88,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IBKR",
    "Interactive Brokers",
    "USD",
+   81.425,
    82.87,
-   82.13,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IBM",
    "IBM",
    "USD",
+   281.98,
    284.53,
-   280.08,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ICE",
    "Intercontinental Exchange",
    "USD",
+   182.17,
    181.88,
-   180.26,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IDXX",
    "Idexx Laboratories",
    "USD",
+   732.28,
    732.14,
-   724.43,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IEX",
    "IDEX Corporation",
    "USD",
+   230.8,
    231.42,
-   230.11,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IFF",
    "International Flavors & Fragrances",
    "USD",
+   78.47,
    78.81,
-   78.51,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IFX.DE",
    "Infineon Technologies",
    "EUR",
+   49.25,
    49.22,
-   48.675,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "ILMN",
    "Illumina, Inc.",
    "USD",
+   231.54,
    232.75,
-   231.91,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "INCY",
    "Incyte",
    "USD",
+   114.045,
    114.94,
-   114.28,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "INGA.AS",
    "ING Group",
    "EUR",
+   27.53,
    27.435,
-   27.285,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "INTC",
    "Intel",
    "USD",
+   56.905,
    57.07,
-   58.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "INTU",
    "Intuit",
    "USD",
+   280.57,
    284.41,
-   279.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "INVH",
    "Invitation Homes",
    "USD",
+   28.2101,
    28.29,
-   27.75,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IP",
    "International Paper",
    "USD",
+   30.03,
    30.1,
-   29.55,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IQV",
    "IQVIA",
    "USD",
+   276.91,
    276.67,
-   272.32,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IR",
    "Ingersoll Rand",
    "USD",
+   85.185,
    85.41,
-   85.22,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IRM",
    "Iron Mountain",
    "USD",
+   115.235,
    115.56,
-   115.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ISP.MI",
    "Intesa Sanpaolo",
    "EUR",
+   5.792,
    5.785,
-   5.705,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "ISRG",
    "Intuitive Surgical",
    "USD",
+   437.4391,
    438.28,
-   436.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IT",
    "Gartner",
    "USD",
+   174.27,
    175.25,
-   171.26,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ITW",
    "Illinois Tool Works",
    "USD",
+   282.82,
    281.11,
-   278.79,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ITX.MC",
    "Inditex",
    "EUR",
+   59.84,
    59.7,
-   59.44,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "IVZ",
    "Invesco",
    "USD",
+   28.085,
    28.3,
-   28.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "J",
    "Jacobs Solutions",
    "USD",
+   147.91,
    147.57,
-   146.11,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "JBHT",
    "J.B. Hunt",
    "USD",
+   225.1225,
    224.32,
-   224.59,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "JBL",
    "Jabil",
    "USD",
+   298.18,
    300.94,
-   302.65,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "JCI",
    "Johnson Controls",
    "USD",
+   142.585,
    142.37,
-   142.66,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "JKHY",
    "Jack Henry & Associates",
    "USD",
+   160.21,
    158.8,
-   155.95,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "JNJ",
    "Johnson & Johnson",
    "USD",
+   259.12,
    257.76,
-   256.17,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "JPM",
    "JPMorgan Chase",
    "USD",
+   311.06,
    311.5,
-   308.99,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KDP",
    "Keurig Dr Pepper",
    "USD",
+   33.495,
    33.41,
-   33.16,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KER.PA",
    "Kering",
    "EUR",
+   151.34,
    151.14,
-   150.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KEY",
    "KeyCorp",
    "USD",
+   18.125,
    18.17,
-   18.05,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KEYS",
    "Keysight Technologies",
    "USD",
+   304.895,
    307.63,
-   312.86,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KHC",
    "Kraft Heinz",
    "USD",
+   24.7226,
    24.57,
-   23.9,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KIM",
    "Kimco Realty",
    "USD",
+   25.19,
    25.04,
-   24.85,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KKR",
    "KKR & Co.",
    "USD",
+   93.33,
    94.18,
-   93.0,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KLAC",
    "KLA Corporation",
    "USD",
+   138.57,
    138.6,
-   140.57,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KMB",
    "Kimberly-Clark",
    "USD",
+   103.5001,
    103.35,
-   101.52,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KMI",
    "Kinder Morgan",
    "USD",
+   33.975,
    34.06,
-   33.58,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KO",
    "Coca-Cola Company (The)",
    "USD",
+   95.0595,
    94.07,
-   93.59,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "KR",
    "Kroger",
    "USD",
+   69.85,
    69.17,
-   68.28,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "L",
    "Loews Corporation",
    "USD",
+   106.515,
    106.36,
-   105.45,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LDOS",
    "Leidos",
    "USD",
+   138.665,
    139.63,
-   139.44,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LEN",
    "Lennar",
    "USD",
+   64.02,
    63.16,
-   63.32,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LH",
    "Labcorp",
    "USD",
+   382.42,
    381.27,
-   379.71,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LHX",
    "L3Harris",
    "USD",
+   273.59,
    274.75,
-   274.41,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LII",
    "Lennox International",
    "USD",
+   354.55,
    356.58,
-   352.25,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LIN",
    "Linde plc",
    "USD",
+   510.755,
    508.25,
-   504.7,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LITE",
    "Lumentum",
    "USD",
+   622.16,
    632.33,
-   643.99,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LLY",
    "Lilly (Eli)",
    "USD",
+   1349.22,
    1349.8101,
-   1329.23,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LMT",
    "Lockheed Martin",
    "USD",
+   625.14,
    624.79,
-   620.56,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LNT",
    "Alliant Energy",
    "USD",
+   71.59,
    71.31,
-   70.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LOW",
    "Lowe's",
    "USD",
+   219.89,
    219.4,
-   218.14,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LR.PA",
    "Legrand",
    "EUR",
    138.05,
-   137.2,
-   "2026-12-24"
+   138.05,
+   "2026-12-28"
   ],
   [
    "LRCX",
    "Lam Research",
    "USD",
+   181.86,
    179.05,
-   181.28,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LULU",
    "Lululemon Athletica",
    "USD",
+   98.05,
    96.18,
-   95.47,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LUV",
    "Southwest Airlines",
    "USD",
+   43.17,
    43.65,
-   43.01,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LVS",
    "Las Vegas Sands",
    "USD",
+   36.48,
    36.61,
-   35.21,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LYB",
    "LyondellBasell",
    "USD",
+   47.365,
    47.13,
-   46.8,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "LYV",
    "Live Nation Entertainment",
    "USD",
+   195.965,
    197.5,
-   195.89,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MA",
    "Mastercard",
    "USD",
+   684.34,
    685.49,
-   673.37,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MAA",
    "Mid-America Apartment Communities",
    "USD",
+   123.46,
    123.54,
-   121.38,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MAR",
    "Marriott International",
    "USD",
+   405.85,
    403.45,
-   399.05,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MAS",
    "Masco",
    "USD",
+   77.25,
    77.62,
-   77.17,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MBG.DE",
    "Mercedes-Benz Group",
    "EUR",
+   39.52,
    39.78,
-   39.015,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "MC.PA",
    "LVMH",
    "EUR",
+   375.05,
    373.2,
-   372.3,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MCD",
    "McDonald's",
    "USD",
+   288.64,
    287.03,
-   284.84,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MCHP",
    "Microchip Technology",
    "USD",
+   66.87,
    67.3,
-   66.85,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MCK",
    "McKesson",
    "USD",
+   1096.87,
    1092.86,
-   1086.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MCO",
    "Moody's Corporation",
    "USD",
+   485.815,
    485.5,
-   481.99,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MDLZ",
    "Mondelez International",
    "USD",
+   64.33,
    63.89,
-   63.27,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MDT",
    "Medtronic",
    "USD",
+   94.115,
    94.26,
-   93.34,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MET",
    "MetLife",
    "USD",
+   92.57,
    92.18,
-   91.29,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "META",
    "Meta Platforms",
    "USD",
+   726.5,
    736.89,
-   730.22,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MGM",
    "MGM Resorts",
    "USD",
+   33.03,
    33.26,
-   32.87,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MKC",
    "McCormick & Company",
    "USD",
+   48.06,
    48.09,
-   47.51,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ML.PA",
    "Michelin",
    "EUR",
+   33.02,
    33.14,
-   32.94,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MLM",
    "Martin Marietta Materials",
    "USD",
+   566.33,
    566.03,
-   563.74,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MMM",
    "3M",
    "USD",
+   188.315,
    186.99,
-   185.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MNST",
    "Monster Beverage",
    "USD",
+   44.425,
    44.52,
-   44.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MO",
    "Altria",
    "USD",
+   77.43,
    77.42,
-   76.83,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MOS",
    "Mosaic Company (The)",
    "USD",
+   21.785,
    22.42,
-   22.52,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MPC",
    "Marathon Petroleum",
    "USD",
+   365.98,
    366.14,
-   364.73,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MPWR",
    "Monolithic Power Systems",
    "USD",
+   1418.6,
    1435.27,
-   1449.62,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MRK",
    "Merck & Co.",
    "USD",
+   138.01,
    138.86,
-   137.88,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MRNA",
    "Moderna",
    "USD",
+   230.21,
    250.86,
-   252.12,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MRSH",
    "Marsh McLennan",
    "USD",
+   215.4575,
    214.29,
-   211.73,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MRVL",
    "Marvell Technology",
    "USD",
+   158.16,
    160.61,
-   164.58,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MS",
    "Morgan Stanley",
    "USD",
+   167.6575,
    168.66,
-   167.72,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MSCI",
    "MSCI",
    "USD",
+   653.23,
    654.05,
-   643.56,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MSFT",
    "Microsoft",
    "USD",
+   464.9,
    466.63,
-   460.21,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MSI",
    "Motorola Solutions",
    "USD",
+   570.32,
    568.7,
-   564.58,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MT.AS",
    "ArcelorMittal",
    "EUR",
+   57.2,
    57.36,
-   57.02,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MTB",
    "M&T Bank",
    "USD",
+   191.81,
    192.07,
-   190.53,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MTD",
    "Mettler Toledo",
    "USD",
+   1692.12,
    1692.52,
-   1670.86,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MU",
    "Micron Technology",
    "USD",
+   737.93,
    760.19,
-   771.03,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MUV2.DE",
    "Munich Re",
    "EUR",
+   600.4,
    595.8,
-   590.0,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "NCLH",
    "Norwegian Cruise Line Holdings",
    "USD",
+   17.73,
    18.45,
-   18.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NDA-FI.HE",
    "Nordea",
    "EUR",
+   16.085,
    15.985,
-   15.85,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "NDAQ",
    "Nasdaq, Inc.",
    "USD",
+   114.85,
    115.11,
-   114.24,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NDSN",
    "Nordson Corporation",
    "USD",
+   325.05,
    326.45,
-   324.53,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NEE",
    "NextEra Energy",
    "USD",
+   84.205,
    83.95,
-   83.53,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NEM",
    "Newmont",
    "USD",
+   107.195,
    108.69,
-   107.8,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NFLX",
    "Netflix",
    "USD",
+   64.555,
    65.59,
-   64.75,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NI",
    "NiSource",
    "USD",
+   43.72,
    43.65,
-   43.18,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NKE",
    "Nike, Inc.",
    "USD",
+   33.37,
    33.29,
-   33.01,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NOC",
    "Northrop Grumman",
    "USD",
+   582.23,
    582.24,
-   578.61,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NOKIA.HE",
    "Nokia",
    "EUR",
+   7.728,
    7.746,
-   7.612,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "NOW",
    "ServiceNow",
    "USD",
+   79.59,
    80.26,
-   78.08,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NRG",
    "NRG Energy",
    "USD",
+   107.38,
    109.45,
-   108.79,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NSC",
    "Norfolk Southern",
    "USD",
+   334.33,
    332.45,
-   329.78,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NTAP",
    "NetApp",
    "USD",
+   201.1638,
    206.18,
-   202.83,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NTRS",
    "Northern Trust",
    "USD",
+   157.32,
    156.54,
-   155.74,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NUE",
    "Nucor",
    "USD",
+   278.0,
    275.76,
-   274.08,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NVDA",
    "Nvidia",
    "USD",
+   140.51,
    141.83,
-   140.81,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NVR",
    "NVR, Inc.",
    "USD",
+   4845.9551,
    4857.21,
-   4828.5898,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NWS",
    "News Corp (Class B)",
    "USD",
+   30.545,
    30.42,
-   30.14,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NWSA",
    "News Corp (Class A)",
    "USD",
+   26.99,
    26.87,
-   26.66,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "NXPI",
    "NXP Semiconductors",
    "USD",
+   267.61,
    267.52,
-   269.74,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "O",
    "Realty Income",
    "USD",
+   60.24,
    59.93,
-   59.1,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ODFL",
    "Old Dominion",
    "USD",
+   172.45,
    172.2,
-   172.02,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "OKE",
    "Oneok",
    "USD",
+   95.14,
    94.9,
-   93.24,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "OKTA",
    "Okta, Inc.",
    "USD",
+   228.465,
    230.47,
-   231.07,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "OMC",
    "Omnicom Group",
    "USD",
+   91.12,
    91.25,
-   89.52,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ON",
    "ON Semiconductor",
    "USD",
+   67.98,
    68.99,
-   69.32,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "OR.PA",
    "L'Oréal",
    "EUR",
+   455.9,
    456.0,
-   453.75,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ORA.PA",
    "Orange",
    "EUR",
+   17.23,
    17.255,
-   17.245,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ORCL",
    "Oracle Corporation",
    "USD",
+   116.5,
    120.04,
-   117.82,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ORLY",
    "O'Reilly Automotive",
    "USD",
+   90.47,
    89.67,
-   88.65,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "OTIS",
    "Otis Worldwide",
    "USD",
+   71.5,
    71.34,
-   71.11,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "OXY",
    "Occidental Petroleum",
    "USD",
+   53.02,
    52.54,
-   51.93,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "P",
    "Everpure",
    "USD",
+   136.605,
    140.69,
-   139.19,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PANW",
    "Palo Alto Networks",
    "USD",
+   497.33,
    500.95,
-   496.6,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PAYX",
    "Paychex",
    "USD",
+   114.25,
    112.92,
-   110.8,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PCAR",
    "Paccar",
    "USD",
+   107.48,
    107.53,
-   106.28,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PCG",
    "PG&E Corporation",
    "USD",
+   14.975,
    15.01,
-   14.79,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PEG",
    "Public Service Enterprise Group",
    "USD",
+   75.75,
    75.58,
-   75.02,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PEP",
    "PepsiCo",
    "USD",
+   142.24,
    141.93,
-   139.7,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PFE",
    "Pfizer",
    "USD",
+   26.705,
    26.71,
-   26.45,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PFG",
    "Principal Financial Group",
    "USD",
+   99.43,
    99.48,
-   97.92,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PG",
    "Procter & Gamble",
    "USD",
+   176.04,
    176.49,
-   175.13,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PGR",
    "Progressive Corporation",
    "USD",
+   231.41,
    230.46,
-   227.47,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PH",
    "Parker Hannifin",
    "USD",
+   957.52,
    955.7,
-   954.22,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PHM",
    "PulteGroup",
    "USD",
+   113.63,
    113.93,
-   113.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PKG",
    "Packaging Corporation of America",
    "USD",
+   231.385,
    232.89,
-   230.23,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PLD",
    "Prologis",
    "USD",
+   133.48,
    133.04,
-   131.7,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PLTR",
    "Palantir Technologies",
    "USD",
+   205.67,
    208.16,
-   207.83,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PM",
    "Philip Morris International",
    "USD",
+   185.8,
    184.37,
-   182.27,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PNC",
    "PNC Financial Services",
    "USD",
+   202.78,
    203.0,
-   201.47,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PNR",
    "Pentair",
    "USD",
+   66.64,
    66.57,
-   65.78,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PNW",
    "Pinnacle West Capital",
    "USD",
+   100.32,
    99.77,
-   98.79,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PODD",
    "Insulet Corporation",
    "USD",
+   143.37,
    143.9,
-   141.85,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PPG",
    "PPG Industries",
    "USD",
+   117.56,
    116.98,
-   116.04,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PPL",
    "PPL Corporation",
    "USD",
+   33.485,
    33.46,
-   33.23,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PRU",
    "Prudential Financial",
    "USD",
+   111.83,
    111.3,
-   110.05,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PRX.AS",
    "Prosus",
    "EUR",
+   34.13,
    34.63,
-   34.435,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PSA",
    "Public Storage",
    "USD",
+   327.68,
    327.18,
-   325.7,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PSX",
    "Phillips 66",
    "USD",
+   254.23,
    252.81,
-   251.76,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PTC",
    "PTC Inc.",
    "USD",
+   196.89,
    196.94,
-   196.43,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PUB.PA",
    "Publicis",
    "EUR",
+   105.5,
    105.75,
-   104.85,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PWR",
    "Quanta Services",
    "USD",
+   667.44,
    667.85,
-   664.85,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "PYPL",
    "PayPal",
    "USD",
+   56.83,
    57.17,
-   56.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "Q",
    "Qnity Electronics",
    "USD",
+   108.2925,
    107.67,
-   109.25,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "QCOM",
    "Qualcomm",
    "USD",
+   161.765,
    164.86,
-   164.19,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RACE.MI",
    "Ferrari",
    "EUR",
+   387.45,
    385.35,
-   383.9,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "RCL",
    "Royal Caribbean Group",
    "USD",
+   303.1396,
    309.44,
-   308.11,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RDDT",
    "Reddit",
    "USD",
+   111.24,
    115.27,
-   115.46,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "REG",
    "Regency Centers",
    "USD",
+   73.72,
    73.57,
-   72.95,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "REGN",
    "Regeneron Pharmaceuticals",
    "USD",
+   1047.875,
    1049.51,
-   1043.34,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RF",
    "Regions Financial Corporation",
    "USD",
+   24.5701,
    24.55,
-   24.34,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RHM.DE",
    "Rheinmetall",
    "EUR",
+   855.9,
    824.3,
-   796.0,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "RI.PA",
    "Pernod Ricard",
    "EUR",
+   67.7,
    68.08,
-   68.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RJF",
    "Raymond James Financial",
    "USD",
+   154.575,
    154.88,
-   153.73,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RKT",
    "Rocket Companies",
    "USD",
+   15.585,
    15.64,
-   15.36,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RL",
    "Ralph Lauren Corporation",
    "USD",
+   383.52,
    380.82,
-   379.07,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RMD",
    "ResMed",
    "USD",
+   242.92,
    243.21,
-   241.81,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RMS.PA",
    "Hermès",
    "EUR",
+   1208.5,
    1207.0,
-   1193.5,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RNO.PA",
    "Renault",
    "EUR",
+   28.9,
    29.2,
-   28.61,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ROK",
    "Rockwell Automation",
    "USD",
+   404.495,
    404.33,
-   402.88,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ROL",
    "Rollins, Inc.",
    "USD",
+   38.8,
    38.67,
-   38.3,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ROP",
    "Roper Technologies",
    "USD",
+   456.32,
    452.13,
-   446.64,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ROST",
    "Ross Stores",
    "USD",
+   195.41,
    193.74,
-   196.16,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RSG",
    "Republic Services",
    "USD",
+   251.17,
    248.44,
-   246.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RTX",
    "RTX Corporation",
    "USD",
+   210.65,
    211.38,
-   209.39,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "RVTY",
    "Revvity",
    "USD",
+   158.01,
    158.55,
-   157.83,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SAF.PA",
    "Safran",
    "EUR",
+   329.7,
    331.2,
-   328.9,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SAN.MC",
    "Banco Santander",
    "EUR",
+   10.69,
    10.74,
-   10.634,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SAN.PA",
    "Sanofi",
    "EUR",
+   100.96,
    100.8,
-   100.66,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SAP.DE",
    "SAP",
    "EUR",
+   191.48,
    189.72,
-   187.48,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "SBAC",
    "SBA Communications",
    "USD",
+   193.105,
    192.57,
-   189.05,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SBUX",
    "Starbucks",
    "USD",
+   108.015,
    106.66,
-   105.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SCHW",
    "Charles Schwab Corporation",
    "USD",
+   95.27,
    95.54,
-   95.33,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SGO.PA",
    "Saint-Gobain",
    "EUR",
+   73.38,
    73.66,
-   73.16,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SHW",
    "Sherwin-Williams",
    "USD",
+   346.24,
    346.83,
-   344.29,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SIE.DE",
    "Siemens",
    "EUR",
+   264.6,
    263.55,
-   259.7,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "SJM",
    "J.M. Smucker Company (The)",
    "USD",
+   131.295,
    129.93,
-   127.74,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SKYD",
    "Skydance",
    "USD",
+   8.71,
    8.77,
-   8.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SLB",
    "Schlumberger",
    "USD",
+   47.25,
    47.03,
-   46.38,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SMCI",
    "Supermicro",
    "USD",
+   26.685,
    27.68,
-   27.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SN",
    "SharkNinja",
    "USD",
+   248.15,
    245.93,
-   244.66,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SNA",
    "Snap-on",
    "USD",
+   352.97,
    352.31,
-   349.95,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SNDK",
    "Sandisk",
    "USD",
+   86.27,
    87.46,
-   87.315,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SNPS",
    "Synopsys",
    "USD",
+   419.06,
    425.73,
-   422.41,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SO",
    "Southern Company",
    "USD",
+   94.78,
    94.38,
-   93.43,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SOLV",
    "Solventum",
    "USD",
+   90.07,
    90.23,
-   88.77,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SPG",
    "Simon Property Group",
    "USD",
+   224.76,
    223.62,
-   222.38,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SPGI",
    "S&P Global",
    "USD",
+   470.705,
    470.15,
-   468.76,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SRE",
    "Sempra",
    "USD",
+   78.995,
    79.34,
-   78.77,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "STE",
    "Steris",
    "USD",
+   252.44,
    252.4,
-   250.5,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "STLAP.PA",
    "Stellantis",
    "EUR",
+   2.9035,
    2.9765,
-   2.934,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "STLD",
    "Steel Dynamics",
    "USD",
+   224.25,
    222.76,
-   222.39,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "STMPA.PA",
    "STMicroelectronics",
    "EUR",
+   41.955,
    42.475,
-   41.92,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "STT",
    "State Street Corporation",
    "USD",
+   158.585,
    158.82,
-   157.51,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "STX",
    "Seagate Technology",
    "USD",
+   596.63,
    601.03,
-   606.11,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "STZ",
    "Constellation Brands",
    "USD",
+   130.81,
    133.89,
-   134.63,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SU.PA",
    "Schneider Electric",
    "EUR",
+   236.1,
    235.85,
-   235.85,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SW",
    "Smurfit Westrock",
    "USD",
+   39.075,
    39.17,
-   38.33,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SWK",
    "Stanley Black & Decker",
    "USD",
+   102.08,
    102.17,
-   101.32,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SWKS",
    "Skyworks Solutions",
    "USD",
+   78.71,
    78.44,
-   78.12,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SYF",
    "Synchrony Financial",
    "USD",
+   63.84,
    64.11,
-   63.49,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SYK",
    "Stryker Corporation",
    "USD",
+   300.08,
    298.98,
-   295.44,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "SYY",
    "Sysco",
    "USD",
+   78.965,
    78.58,
-   78.29,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "T",
    "AT&T",
    "USD",
+   24.645,
    24.44,
-   24.18,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TDG",
    "TransDigm Group",
    "USD",
+   1302.3,
    1298.29,
-   1292.21,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TDY",
    "Teledyne Technologies",
    "USD",
+   667.235,
    667.25,
-   669.94,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TEL",
    "TE Connectivity",
    "USD",
+   221.03,
    220.36,
-   218.13,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TER",
    "Teradyne",
    "USD",
+   222.41,
    220.35,
-   226.39,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TFC",
    "Truist Financial",
    "USD",
+   42.81,
    42.85,
-   42.44,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TGT",
    "Target Corporation",
    "USD",
+   161.95,
    157.95,
-   160.39,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TJX",
    "TJX Companies",
    "USD",
+   140.62,
    139.58,
-   138.94,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TKO",
    "TKO Group Holdings",
    "USD",
+   225.635,
    227.05,
-   223.87,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TMO",
    "Thermo Fisher Scientific",
    "USD",
+   727.09,
    728.27,
-   719.78,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TMUS",
    "T-Mobile US",
    "USD",
+   172.6,
    172.89,
-   169.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TPL",
    "Texas Pacific Land Corporation",
    "USD",
+   280.375,
    279.17,
-   275.78,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TPR",
    "Tapestry, Inc.",
    "USD",
+   130.74,
    129.87,
-   122.76,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TRGP",
    "Targa Resources",
    "USD",
+   317.195,
    316.52,
-   311.17,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TRMB",
    "Trimble Inc.",
    "USD",
+   57.41,
    58.29,
-   56.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TROW",
    "T. Rowe Price",
    "USD",
+   95.215,
    95.12,
-   93.97,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TRV",
    "Travelers Companies (The)",
    "USD",
+   386.94,
    385.98,
-   383.15,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TSCO",
    "Tractor Supply",
    "USD",
+   37.14,
    36.53,
-   35.36,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TSLA",
    "Tesla, Inc.",
    "USD",
+   381.55,
    393.52,
-   394.02,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TSN",
    "Tyson Foods",
    "USD",
+   64.1,
    63.68,
-   63.1,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TT",
    "Trane Technologies",
    "USD",
+   394.7493,
    397.33,
-   397.47,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TTE.PA",
    "TotalEnergies",
    "EUR",
+   79.61,
    78.89,
-   79.03,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TTWO",
    "Take-Two Interactive",
    "USD",
+   210.33,
    211.25,
-   211.3,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TWLO",
    "Twilio",
    "USD",
+   173.29,
    176.22,
-   174.3,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TXN",
    "Texas Instruments",
    "USD",
+   292.16,
    293.69,
-   293.7,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TXT",
    "Textron",
    "USD",
+   82.26,
    82.41,
-   82.39,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "TYL",
    "Tyler Technologies",
    "USD",
+   410.085,
    409.25,
-   405.11,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "UAL",
    "United Airlines Holdings",
    "USD",
+   107.35,
    108.29,
-   107.3,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "UBER",
    "Uber",
    "USD",
+   60.535,
    61.67,
-   61.22,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "UCG.MI",
    "UniCredit",
    "EUR",
+   82.06,
    81.77,
-   80.45,
-   "2026-12-23"
+   "2026-12-28"
   ],
   [
    "UDR",
    "UDR, Inc.",
    "USD",
+   38.72,
    38.71,
-   37.97,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "UHS",
    "Universal Health Services",
    "USD",
+   199.66,
    198.05,
-   195.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ULTA",
    "Ulta Beauty",
    "USD",
+   603.25,
    612.46,
-   612.99,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "UNH",
    "UnitedHealth Group",
    "USD",
+   353.12,
    350.35,
-   346.31,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "UNP",
    "Union Pacific Corporation",
    "USD",
+   292.39,
    290.1,
-   288.9,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "UPS",
    "United Parcel Service",
    "USD",
+   115.15,
    115.13,
-   113.98,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "URI",
    "United Rentals",
    "USD",
+   1137.21,
    1139.3101,
-   1131.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "URW.PA",
    "Unibail-Rodamco-Westfield",
    "EUR",
+   96.7,
    96.16,
-   96.06,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "USB",
    "U.S. Bancorp",
    "USD",
+   53.435,
    53.56,
-   52.99,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "V",
    "Visa Inc.",
    "USD",
+   447.915,
    447.41,
-   440.76,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VEEV",
    "Veeva Systems",
    "USD",
+   277.58,
    274.38,
-   272.27,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VICI",
    "Vici Properties",
    "USD",
+   24.175,
    24.09,
-   23.77,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VIE.PA",
    "Veolia",
    "EUR",
    36.06,
-   35.97,
-   "2026-12-24"
+   36.06,
+   "2026-12-28"
   ],
   [
    "VLO",
    "Valero Energy",
    "USD",
+   364.68,
    365.52,
-   367.29,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VLTO",
    "Veralto",
    "USD",
+   118.3,
    117.65,
-   116.32,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VMC",
    "Vulcan Materials Company",
    "USD",
+   288.135,
    286.24,
-   283.45,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VMRK",
    "Vivmark Residential",
    "USD",
+   68.665,
    68.72,
-   67.56,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VRSK",
    "Verisk Analytics",
    "USD",
+   214.9,
    215.45,
-   212.48,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VRSN",
    "Verisign",
    "USD",
+   342.27,
    342.37,
-   338.05,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VRT",
    "Vertiv",
    "USD",
+   185.18,
    185.55,
-   186.97,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VRTX",
    "Vertex Pharmaceuticals",
    "USD",
+   522.55,
    525.41,
-   522.31,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VST",
    "Vistra Corp.",
    "USD",
+   146.5601,
    148.74,
-   147.92,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VTR",
    "Ventas",
    "USD",
+   92.85,
    93.13,
-   91.75,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VTRS",
    "Viatris",
    "USD",
+   19.525,
    19.58,
-   19.52,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VYLR",
    "Vylor",
    "USD",
+   67.46,
    67.68,
-   67.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "VZ",
    "Verizon",
    "USD",
+   51.46,
    51.29,
-   50.86,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WAB",
    "Wabtec",
    "USD",
+   290.455,
    290.83,
-   289.51,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WAT",
    "Waters Corporation",
    "USD",
+   484.825,
    486.12,
-   481.98,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WDAY",
    "Workday, Inc.",
    "USD",
+   166.365,
    167.04,
-   162.77,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WDC",
    "Western Digital",
    "USD",
+   353.34,
    359.77,
-   362.62,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WEC",
    "WEC Energy Group",
    "USD",
+   118.45,
    117.86,
-   116.63,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WELL",
    "Welltower",
    "USD",
+   267.0707,
    266.81,
-   262.81,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WFC",
    "Wells Fargo",
    "USD",
+   79.63,
    79.84,
-   79.41,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WM",
    "Waste Management",
    "USD",
+   243.225,
    241.52,
-   238.9,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WMB",
    "Williams Companies",
    "USD",
+   74.455,
    74.81,
-   73.83,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WMT",
    "Walmart",
    "USD",
+   124.62,
    124.71,
-   123.35,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WRB",
    "W. R. Berkley Corporation",
    "USD",
+   75.04,
    74.86,
-   73.98,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WSM",
    "Williams-Sonoma, Inc.",
    "USD",
+   174.63,
    177.08,
-   177.42,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WST",
    "West Pharmaceutical Services",
    "USD",
+   384.52,
    383.56,
-   378.84,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WTW",
    "Willis Towers Watson",
    "USD",
+   357.725,
    355.69,
-   350.1,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WY",
    "Weyerhaeuser",
    "USD",
+   19.386,
    19.36,
-   19.21,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "WYNN",
    "Wynn Resorts",
    "USD",
+   80.14,
    80.87,
-   78.89,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "XEL",
    "Xcel Energy",
    "USD",
+   79.91,
    80.22,
-   79.4,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "XOM",
    "ExxonMobil",
    "USD",
+   161.18,
    160.16,
-   159.18,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "XYL",
    "Xylem Inc.",
    "USD",
+   98.57,
    98.51,
-   97.35,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "XYZ",
    "Block, Inc.",
    "USD",
+   73.8,
    74.35,
-   73.88,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "YUM",
    "Yum! Brands",
    "USD",
+   167.835,
    167.88,
-   165.73,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ZBH",
    "Zimmer Biomet",
    "USD",
+   106.42,
    106.63,
-   106.03,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ZBRA",
    "Zebra Technologies",
    "USD",
+   328.255,
    325.92,
-   324.69,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ZTS",
    "Zoetis",
    "USD",
+   84.64,
    84.35,
-   82.91,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "MSTR",
    "MSTR",
    "USD",
+   62.58,
    65.9,
-   61.41,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "BABA",
    "BABA",
    "USD",
+   83.25,
    85.29,
-   85.12,
-   "2026-12-24"
+   "2026-12-28"
   ],
   [
    "ASTS",
    "ASTS",
    "USD",
+   26.225,
    27.83,
-   28.56,
-   "2026-12-24"
+   "2026-12-28"
   ]
  ],
  "fx_to_eur": {
   "EUR": 1.0,
-  "USD": 0.9368000030517578
+  "USD": 0.9369000196456909
  },
- "errors": [],
+ "errors": [
+  "EDGAR, requête offering '\"proposed offering\" \"convertible senior notes\"' : HTTP 500 ({\"message\": \"Internal server error\"})"
+ ],
  "notified": 0
 }

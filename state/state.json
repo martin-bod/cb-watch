@@ -1,7 +1,8 @@
 {
  "active_alerts": [
   "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
-  "stock-move:MSTR_0_2030:2026-12-26"
+  "stock-move:ASTS_1.625_2034:2026-12-28",
+  "stock-move:MSTR_0_2030:2026-12-28"
  ],
  "seen": [
   "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
@@ -145,6 +146,14 @@
    "sector": "Industrials",
    "market_cap_usd": 109350007.6032,
    "website": "https://www.orbitech.co.kr"
+  },
+  "cdc": {
+   "name": "VictoryShares US EQ Income Enhanced Volatility Wtd ETF",
+   "ticker": "CDC",
+   "pitch": "Under normal circumstances, the fund invests at least 80% of its net assets (plus the amount of borrowings, if any, for investment purposes) directly or indirectly in the securities included in the Nasdaq Victory U.S.",
+   "sector": "",
+   "market_cap_usd": null,
+   "website": ""
   }
  },
  "documents": {
