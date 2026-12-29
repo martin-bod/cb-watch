@@ -1,6 +1,7 @@
 {
  "active_alerts": [
-  "event:MSTR_0_2030:2027-03-05:Ouverture du soft call"
+  "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
+  "stock-move:ASTS_1.625_2034:2026-12-29"
  ],
  "seen": [
   "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
@@ -21,7 +22,8 @@
   "sec:0001104659-26-140649",
   "press:https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZHIzNkE4WDV1eXh0MDFEaVVEeE81eDdCWGY2U1N1cEVFNmxOVjBCT1A1UTllTmNDOHJBbXB1MnBQUWR4RExlcnRENFFXcDFPd1dXTlU5VXFzczUxTjJwSFNEZzVqSk5TN1JPNzFnOWZEbXE4N1pVb1M1Q1NOOUFselJWZkdkZWZCZ0ZqSGR2WEpzeURIcFNTX3hMNkVWRlp0c0xTRFByZkVuZlJ3WGVxQ0p6RHFNdWlsM0VkQmZoZ2hGWi1PeXVMWWk1RWdYdlB4Y1FvcXhRc2lkWXRTN0E?oc=5",
   "sec:0001213900-26-133105",
-  "sec:0001628280-26-081321"
+  "sec:0001628280-26-081321",
+  "sec:0001193125-26-510936"
  ],
  "profiles": {
   "komico": {
@@ -170,7 +172,8 @@
    "sector": "Financial Services",
    "market_cap_usd": 5426463744.0,
    "website": "https://www.terawulf.com"
-  }
+  },
+  "goldman sachs private credit corp.": {}
  },
  "documents": {
   "0000876523-26-000117": {
@@ -198,6 +201,7 @@
   "0001213900-26-133105": {},
   "0001628280-26-081321": {
    "maturity": "2031"
-  }
+  },
+  "0001193125-26-510936": {}
  }
 }
