@@ -22,7 +22,8 @@
   "press:https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZHIzNkE4WDV1eXh0MDFEaVVEeE81eDdCWGY2U1N1cEVFNmxOVjBCT1A1UTllTmNDOHJBbXB1MnBQUWR4RExlcnRENFFXcDFPd1dXTlU5VXFzczUxTjJwSFNEZzVqSk5TN1JPNzFnOWZEbXE4N1pVb1M1Q1NOOUFselJWZkdkZWZCZ0ZqSGR2WEpzeURIcFNTX3hMNkVWRlp0c0xTRFByZkVuZlJ3WGVxQ0p6RHFNdWlsM0VkQmZoZ2hGWi1PeXVMWWk1RWdYdlB4Y1FvcXhRc2lkWXRTN0E?oc=5",
   "sec:0001213900-26-133105",
   "sec:0001628280-26-081321",
-  "sec:0001193125-26-510936"
+  "sec:0001193125-26-510936",
+  "sec:0001493152-26-058703"
  ],
  "profiles": {
   "komico": {
@@ -173,7 +174,15 @@
    "website": "https://www.terawulf.com"
   },
   "goldman sachs private credit corp.": {},
-  "eoflow": {}
+  "eoflow": {},
+  "shaz": {
+   "name": "SharonAI Holdings Inc.",
+   "ticker": "SHAZ",
+   "pitch": "SharonAI Holdings Inc. operates as a computing company specializing in accelerated compute platforms, AI infrastructure, and cloud GPU environments. It operates through a hybrid model that combines deployment in data centers with the development of its data center facilities in strategic locations.",
+   "sector": "Technology",
+   "market_cap_usd": 1173973760.0,
+   "website": "https://www.sharonai.com"
+  }
  },
  "documents": {
   "0000876523-26-000117": {
@@ -202,6 +211,10 @@
   "0001628280-26-081321": {
    "maturity": "2031"
   },
-  "0001193125-26-510936": {}
+  "0001193125-26-510936": {},
+  "0001493152-26-058703": {
+   "coupon": "6.0%",
+   "maturity": "2031"
+  }
  }
 }
