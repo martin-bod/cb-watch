@@ -23,7 +23,8 @@
   "sec:0001213900-26-133105",
   "sec:0001628280-26-081321",
   "sec:0001193125-26-510936",
-  "sec:0001493152-26-058703"
+  "sec:0001493152-26-058703",
+  "sec:0000917251-26-000080"
  ],
  "profiles": {
   "komico": {
@@ -182,6 +183,30 @@
    "sector": "Technology",
    "market_cap_usd": 1173973760.0,
    "website": "https://www.sharonai.com"
+  },
+  "adc": {
+   "name": "Agree Realty Corporation",
+   "ticker": "ADC",
+   "pitch": "Agree Realty Corporation is a publicly traded real estate investment trust. The Firm is Rethinking Retail through the acquisition and development of properties net leased to industry-leading, omni-channel retail tenants.",
+   "sector": "Real Estate",
+   "market_cap_usd": 9483616256.0,
+   "website": "https://www.agreerealty.com"
+  },
+  "srxh": {
+   "name": "SRX Global Inc.",
+   "ticker": "SRXH",
+   "pitch": "SRX Global Inc. operates an AI-driven platform focused on generating long-term shareholder value through investments in high-conviction operating companies, strategic assets, and technology-enabled opportunities.",
+   "sector": "Consumer Defensive",
+   "market_cap_usd": 7139618.0,
+   "website": "https://www.srxglobalinc.com"
+  },
+  "skfg": {
+   "name": "Stark Focus Group, Inc.",
+   "ticker": "SKFG",
+   "pitch": "Stark Focus Group, Inc. engages in the drone/unmanned aerial vehicles business under the RevoluDrones brand name in the United States. Stark Focus Group, Inc. was incorporated in 2018 and is based in Dania Beach, Florida.",
+   "sector": "Consumer Cyclical",
+   "market_cap_usd": 24770246.0,
+   "website": ""
   }
  },
  "documents": {
@@ -215,6 +240,7 @@
   "0001493152-26-058703": {
    "coupon": "6.0%",
    "maturity": "2031"
-  }
+  },
+  "0000917251-26-000080": {}
  }
 }
