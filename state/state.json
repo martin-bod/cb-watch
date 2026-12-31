@@ -1,6 +1,7 @@
 {
  "active_alerts": [
-  "event:MSTR_0_2030:2027-03-05:Ouverture du soft call"
+  "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
+  "stock-move:MSTR_0_2030:2026-12-31"
  ],
  "seen": [
   "press:https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmd0YkRRZHpGdmlGMHREUUUzc2tBbmhkN3pmUzBpOXdUUkl0eXVudW95Mm5neWVoZ2htb3hDZ2FDbUJQSUdoanRTbmM3Y29ia3FZSjVBQWZDNUVDYlFWZDNsaVBnV1pYekEybzRma24xN0N0dTlNVkM3bGdOcFZWbnhmZmRpWVpRSnA0c09hd3ltNXpCWWswY2pKcm4tV2hmOWtKVG4zUW92bU5BSEZKckRzcGgyQ2tiTEt2cldDbkRQd2lON3BrQTZB?oc=5",
@@ -207,6 +208,15 @@
    "sector": "Consumer Cyclical",
    "market_cap_usd": 24770246.0,
    "website": ""
+  },
+  "sambu engineering & construction": {},
+  "agent ai": {
+   "name": "Agent AI Co.,Ltd.",
+   "ticker": "060900.KQ",
+   "pitch": "Agent AI Co.,Ltd. engages in the renewable energy business in South Korea. The company generates electricity from hydrogen, photovoltaic, and wind energy projects.",
+   "sector": "Utilities",
+   "market_cap_usd": 9581109.90336,
+   "website": "https://www.daehangreenpower.com"
   }
  },
  "documents": {
