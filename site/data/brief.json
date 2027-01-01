@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T11:37:51+00:00",
+ "generated": "2027-01-01T15:00:57+00:00",
  "date": "2027-01-01",
  "markets": [
   {
@@ -61,12 +61,12 @@
    "name": "Bitcoin",
    "kind": "yahoo",
    "symbol": "BTC-USD",
-   "value": 49473.0,
+   "value": 48896.0,
    "decimals": 0,
    "date": "2027-01-01",
    "unit": "",
-   "change": 150.0,
-   "change_pct": 0.3
+   "change": -428.0,
+   "change_pct": -0.87
   },
   {
    "name": "Or",
@@ -129,38 +129,7 @@
    "change_bp": 2.9
   }
  ],
- "headlines": [
-  {
-   "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-   "source": "Financial Times",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXhJZlYwRU5BWVNuZ1pNd2hUSGRpTV9NeGRFYmpGTXBKRXVFNi1SVVE4QzFWNWdwNDRVNElXZW5NR3BRY1VyanBHYk5XQXBHeXlVcTgzS2QwTWlXTHZ2Vk50S3lCNlFNdElwMDJ4aElvNVFFRkJhYzFpLU9sS19Va2hxbWw?oc=5",
-   "published": "2027-01-01T11:00+00:00"
-  },
-  {
-   "title": "US raises tariff on Canadian autos, intensifying trade war",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQlRfZzQ5Ul9ILUZDZWNlMWt1T3RkVEdzbWVWbmZINWctUGpwa05TR2ljR3A3TklhbjUyTWlRRTZnTGtqLU1GbkRFU2VNejlCTGZmb1huRGViTEZtR3p5bHpNYmdQMVhyLVhZWE52SzZodmhvRUszQnpEVHphaUlGVkNnZi1zRXBFVkk0NFBheGdPSGtQdFo4?oc=5",
-   "published": "2027-01-01T10:10+00:00"
-  },
-  {
-   "title": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWS1uX3dSM2RtMVowdkxaYVVNRGttV2ttUTNkcmtDbVFDMEp3VnRzTlkzeFpkWW16YVdFVVB3T1k2aVBlRlBLOXV2MmhfT2dON1E2ckFGVTlnMVlBUHQ1MlNBc1BIVzFreFViWGV6WnpFTFkwVGVWZlZTaTRZNEM0VTZIVFJBa25xRi11MTdmV3Q5NnNSR281Q1BwdWhwVjJ6M0kzaXhRNA?oc=5",
-   "published": "2027-01-01T06:00+00:00"
-  },
-  {
-   "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
-   "source": "Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1VGOUhuVVRZblhiLTJIRGx6ckRyRjZtTmxlQkhZSEtIck9hZUlEbzh2N0pBMFpZdmFtT2x1Wl9xd0FKalc1dUlFOU9PTlBLeDJGbkl1dTBDWEN1ZzVuTndTRi1saHdhYlFZTF9yOTBrM3dVUWlfQzd6YjFtamRGZGdOdTZ1bFJybkFfLWlfdzF2clQ0X0dTM2NjZ3BUWmxnaEJxS0tZbnM?oc=5",
-   "published": "2027-01-01T05:04+00:00"
-  },
-  {
-   "title": "US says tariffs on Canadian vehicles and auto parts to rise to 35%",
-   "source": "Le Monde.fr",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYmEzUnNlOFpxODQxdEpuX28tUGM4VS1vaTJHQnllUUZVdVV1cmRRVHlrcnVXQ0J4TXlGNDZsWVFqUEk2MmhIekl2YmdJNE9QNVpHTTRqN3hZeEQ1Zko2M0NDeWlWa2QwR2dMSnowZnlBN0RGT3ZGdGZ4dkZHU1h5SEd1SXlseGRSeWRzSVlfaDRVRFRiLVliMURlRkxWRHdkVTRnRHdSN2JJOEVhNXBhSGFpNkJDY0wtTHlZcTNhM05iRGtQWkdMVVM5QTFrLUE?oc=5",
-   "published": "2027-01-01T00:03+00:00"
-  }
- ],
+ "headlines": [],
  "alerts": [
   {
    "key": "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
@@ -4006,6 +3975,14 @@
    "2026-12-31"
   ],
   [
+   "RMD",
+   "ResMed",
+   "USD",
+   237.44,
+   237.79,
+   "2026-12-31"
+  ],
+  [
    "RMS.PA",
    "Hermès",
    "EUR",
@@ -5043,7 +5020,9 @@
   "USD": 0.947700023651123
  },
  "errors": [
-  "ust: HTTP Error 404: Not Found"
+  "ust: HTTP Error 404: Not Found",
+  "presse CB: HTTP Error 503: Service Unavailable",
+  "titres macro: HTTP Error 503: Service Unavailable"
  ],
  "notified": 0
 }
