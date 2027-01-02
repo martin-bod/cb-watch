@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T15:00:57+00:00",
- "date": "2027-01-01",
+ "generated": "2027-01-02T02:09:28+00:00",
+ "date": "2027-01-02",
  "markets": [
   {
    "name": "S&P 500",
@@ -50,23 +50,23 @@
    "name": "EUR/USD",
    "kind": "yahoo",
    "symbol": "EURUSD=X",
-   "value": 1.0552,
+   "value": 1.0597,
    "decimals": 4,
-   "date": "2027-01-01",
+   "date": "2026-12-31",
    "unit": "",
-   "change": -0.0045,
-   "change_pct": -0.43
+   "change": -0.0032,
+   "change_pct": -0.3
   },
   {
    "name": "Bitcoin",
    "kind": "yahoo",
    "symbol": "BTC-USD",
-   "value": 48896.0,
+   "value": 47217.0,
    "decimals": 0,
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "unit": "",
-   "change": -428.0,
-   "change_pct": -0.87
+   "change": -2106.0,
+   "change_pct": -4.27
   },
   {
    "name": "Or",
@@ -129,12 +129,43 @@
    "change_bp": 2.9
   }
  ],
- "headlines": [],
+ "headlines": [
+  {
+   "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada",
+   "source": "WSJ",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
+   "published": "2027-01-01T23:59+00:00"
+  },
+  {
+   "title": "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
+   "published": "2027-01-01T16:30+00:00"
+  },
+  {
+   "title": "PODCAST: British tobacco ban, Canada tariffs and AI hacking",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeWp0T2JfUnlFRnpKQkRKeGtVcHNEaTZ5NjF2bzB4UExOYkVSM1ZkTVVtZnNoTUtFVlpjTURZZDBfdnZnRWV2cWpyUFRzMXVuaWEzbmFLd1hrbjIyenlGV19ya2VfcXVLRVNSaVRLMHZISVdqSTY4RURWRmpCV2RGU3dPMVY4LXI0cXN6NWJTLXp4YVlN?oc=5",
+   "published": "2027-01-01T15:39+00:00"
+  },
+  {
+   "title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
+   "source": "Bloomberg.com",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDNpUEktdU83MnZUNmdrNFBIMmhWVmxjRWFqZkNOWjNLTHdHazY5cngwQjBnUW9vMkhRd083OWZJVkc5VHJmbHlSNDVQTnYxc0pNVXU1NjVpb0JGNkhEOE1Xc01STG1DdXh5NkQ4YWJhQ1FKaDVER3BJWEN6RjNXTDVOaUV3TGVaemIzYlVNZWszdUIyVXdZMmJ0LVpCcHRvUjgwSzFJSFBObWM5YUtPeWtn?oc=5",
+   "published": "2027-01-01T14:10+00:00"
+  },
+  {
+   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move",
+   "source": "AP News",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVlFmN2xyaktNeFBxVmk0TURmSnYxOWE3bm9lRDN0SkxIaVZkZXpfVjJCX0N0OU5LQzZ2OTVsWFpqVGt2S2w1SkM2ME9DbGNmdFJtdW9rWUNzd2gwei16YjlPbGpxS3lDMk0yeklvMXR2bjByNnB4bi05S1p5RVY0Ml90NU5WbGFUbWlZNWdyZw?oc=5",
+   "published": "2027-01-01T12:18+00:00"
+  }
+ ],
  "alerts": [
   {
    "key": "event:MSTR_0_2030:2027-03-05:Ouverture du soft call",
    "level": "info",
-   "title": "MSTR 0 % 2030 : ouverture du soft call dans 63 j",
+   "title": "MSTR 0 % 2030 : ouverture du soft call dans 62 j",
    "body": "Ouverture du soft call le 2027-03-05.",
    "group": "CB",
    "url": "",
@@ -151,16 +182,16 @@
    "conversion_price": 433.43,
    "maturity": "2030-03-01",
    "coupon": 0.0,
-   "snapshot_date": "2026-12-21",
+   "snapshot_date": "2026-12-31",
    "spot_date": "2026-12-31",
    "spot": 64.1,
    "spot_change_pct": 2.69,
-   "model_price": 90.9,
+   "model_price": 90.8,
    "parity": 14.79,
-   "delta": 0.17,
-   "premium_pct": 514.6,
-   "volatility": 0.8591,
-   "credit_spread": 0.0395,
+   "delta": 0.151,
+   "premium_pct": 514.0,
+   "volatility": 0.8381,
+   "credit_spread": 0.0383,
    "market_price": null,
    "next_event": {
     "date": "2027-03-05",
@@ -176,16 +207,16 @@
    "conversion_price": 341.23,
    "maturity": "2030-01-15",
    "coupon": 0.0075,
-   "snapshot_date": "2026-12-21",
+   "snapshot_date": "2026-12-31",
    "spot_date": "2026-12-31",
    "spot": 270.02,
    "spot_change_pct": -0.67,
-   "model_price": 103.99,
+   "model_price": 103.84,
    "parity": 79.13,
-   "delta": 0.574,
-   "premium_pct": 31.4,
-   "volatility": 0.3532,
-   "credit_spread": 0.0059,
+   "delta": 0.578,
+   "premium_pct": 31.2,
+   "volatility": 0.3559,
+   "credit_spread": 0.0058,
    "market_price": null,
    "next_event": {
     "date": "2029-10-15",
@@ -201,16 +232,16 @@
    "conversion_price": 191.39,
    "maturity": "2032-09-15",
    "coupon": 0.0,
-   "snapshot_date": "2026-12-21",
+   "snapshot_date": "2026-12-31",
    "spot_date": "2026-12-31",
    "spot": 82.19,
    "spot_change_pct": 0.75,
-   "model_price": 87.23,
+   "model_price": 87.12,
    "parity": 42.94,
-   "delta": 0.41,
-   "premium_pct": 103.1,
-   "volatility": 0.4317,
-   "credit_spread": 0.0082,
+   "delta": 0.304,
+   "premium_pct": 102.9,
+   "volatility": 0.4477,
+   "credit_spread": 0.0081,
    "market_price": null,
    "next_event": {
     "date": "2030-09-15",
@@ -226,16 +257,16 @@
    "conversion_price": 79.57,
    "maturity": "2034-02-01",
    "coupon": 0.01625,
-   "snapshot_date": "2026-12-21",
+   "snapshot_date": "2026-12-31",
    "spot_date": "2026-12-31",
    "spot": 24.83,
    "spot_change_pct": -1.43,
-   "model_price": 83.85,
+   "model_price": 83.81,
    "parity": 31.2,
-   "delta": 0.852,
-   "premium_pct": 168.7,
-   "volatility": 0.9558,
-   "credit_spread": 0.042,
+   "delta": 0.861,
+   "premium_pct": 168.6,
+   "volatility": 0.978,
+   "credit_spread": 0.0409,
    "market_price": null,
    "next_event": {
     "date": "2033-11-01",
@@ -251,16 +282,16 @@
    "conversion_price": 130.13,
    "maturity": "2030-02-18",
    "coupon": 0.007,
-   "snapshot_date": "2026-12-21",
+   "snapshot_date": "2026-12-31",
    "spot_date": "2026-12-31",
    "spot": 115.3,
    "spot_change_pct": -1.07,
-   "model_price": 101.12,
+   "model_price": 101.08,
    "parity": 88.6,
-   "delta": 0.458,
+   "delta": 0.462,
    "premium_pct": 14.1,
-   "volatility": 0.2393,
-   "credit_spread": 0.0069,
+   "volatility": 0.2395,
+   "credit_spread": 0.0068,
    "market_price": null,
    "next_event": {
     "date": "2030-02-18",
@@ -340,33 +371,6 @@
     {
      "label": "Presse",
      "url": "https://news.google.com/search?q=SharonAI+Holdings+Inc.+convertible"
-    }
-   ],
-   "new": false
-  },
-  {
-   "key": "sec:0001193125-26-510936",
-   "source": "SEC",
-   "category": "redemption",
-   "label": "Remboursement anticipé",
-   "company": "Goldman Sachs Private Credit Corp.",
-   "ticker": "",
-   "title": "Goldman Sachs Private Credit Corp. : remboursement anticipé",
-   "date": "2026-12-29",
-   "tracked": false,
-   "terms": {},
-   "links": [
-    {
-     "label": "Communiqué officiel (pièce du 8-K)",
-     "url": "https://www.sec.gov/Archives/edgar/data/1920145/000119312526510936/d182616dex102.htm"
-    },
-    {
-     "label": "Dépôt 8-K à la SEC",
-     "url": "https://www.sec.gov/Archives/edgar/data/1920145/000119312526510936/0001193125-26-510936-index.htm"
-    },
-    {
-     "label": "Presse",
-     "url": "https://news.google.com/search?q=Goldman+Sachs+Private+Credit+Corp.+convertible"
     }
    ],
    "new": false
@@ -5017,12 +5021,10 @@
  ],
  "fx_to_eur": {
   "EUR": 1.0,
-  "USD": 0.947700023651123
+  "USD": 0.9436500072479248
  },
  "errors": [
-  "ust: HTTP Error 404: Not Found",
-  "presse CB: HTTP Error 503: Service Unavailable",
-  "titres macro: HTTP Error 503: Service Unavailable"
+  "ust: HTTP Error 404: Not Found"
  ],
  "notified": 0
 }
